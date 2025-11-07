@@ -1,0 +1,2257 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html lang="en">
+ <head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <title>Childhood Immunization Status</title>
+  <style type="text/css">
+body {
+	color: rgb(26, 26, 26);
+	background-color: rgb(255,255,255);
+	font-family: Verdana, Tahoma, sans-serif;
+	font-size: 11px;
+    overflow-y: auto;
+}
+
+
+
+h1 {
+	font-size: 12pt;
+	font-weight: bold;
+}
+
+h2 {
+	font-size: 11pt;
+	font-weight: bold;
+}
+
+h3 {
+	font-size: 10pt;
+	font-weight: bold;
+}
+
+h4 {
+	font-size: 8pt;
+	font-weight: bold;
+}
+
+
+
+
+
+tr {
+	background-color: rgb(224,224,224);
+}
+
+td {
+	padding: 0.1cm 0.2cm;
+	vertical-align: top;
+}
+
+
+
+a {
+	/*color: rgb(0, 0, 255);
+	background-color: rgb(255,255,255);*/
+}
+
+table { 
+ line-height: 10pt; 
+ width: 80%; 
+ font-size: 11px; 
+ }
+
+/*div {
+	width: 80%;
+}*/
+
+.list-unstyled {
+    list-style-type: none;
+}
+
+.list-unstyled li {
+    padding-top: 5px;
+}
+
+.list-header {
+    font-size: 12px;
+    color: rgb(0, 0, 238);
+}
+
+.list-header:hover {
+    text-decoration: underline;
+}
+
+.code {
+    font-family: Consolas,Menlo,Monaco,Lucida Console,Liberation Mono,DejaVu Sans Mono,Bitstream Vera Sans Mono,Courier New,monospace,sans-serif;
+    color:black;
+    font-size: 12px;
+}
+
+.p-l-10 {
+    padding-left: 10px;
+}
+
+.section {
+    font-size: 10pt;
+    margin-top: 1em;
+    margin-bottom: 1em;
+    margin-right: 0.5em;
+    font-weight: 700;
+    display: inline-block;
+}
+
+.cql-keyword-new {
+    color: rgb(0, 0, 255);
+    font-weight: 700;
+}
+
+.cql-class, .cql-object {
+    color: rgb(25, 127, 157);
+}
+
+.cql_keyword {
+    color: rgb(127, 0, 85);
+    font-weight: 700;
+}
+.cql_function {
+    color: rgb(127, 0, 85);
+    font-weight: 700;
+}
+.cql_attribute {
+    color: rgb(127, 0, 85);
+    font-weight: 700;
+}
+.cql_string {
+    color: rgb(42, 0, 255);
+}
+.cql_identifier .cql_function {
+    color: rgb(60, 76, 114);
+}
+hr.style13 {
+	height: 10px;
+	border: 0;
+	box-shadow: 0 10px 10px -10px #8c8b8b inset;
+}
+
+
+.treeview:hover input ~ label:before,
+.treeview.hover input ~ label:before {
+  opacity: 1.0;
+  -webkit-transition-duration: 0.5s;
+  -moz-transition-duration: 0.5s;
+  -ms-transition-duration: 0.5s;
+  -o-transition-duration: 0.5s;
+  transition-duration: 0.5s;
+}
+
+.treeview ul {
+  -webkit-transition-duration: 1s;
+  -moz-transition-duration: 1s;
+  -ms-transition-duration: 1s;
+  -o-transition-duration: 1s;
+  transition-duration: 1s;
+  -webkit-transition-timing-function: ease;
+  -moz-transition-timing-function: ease;
+  -ms-transition-timing-function: ease;
+  -o-transition-timing-function: ease;
+  transition-timing-function: ease;
+  list-style: none;
+  padding-left: 1em;
+}
+.treeview ul li span {
+  -webkit-transition-property: color;
+  -moz-transition-property: color;
+  -ms-transition-property: color;
+  -o-transition-property: color;
+  transition-property: color;
+  -webkit-transition-duration: 1s;
+  -moz-transition-duration: 1s;
+  -ms-transition-duration: 1s;
+  -o-transition-duration: 1s;
+  transition-duration: 1s;
+  
+}
+
+.treeview input {
+  display: none;
+}
+
+.treeview input[type=checkbox]:checked ~ ul {
+  display: none;  
+}
+
+.treeview input[type=checkbox] ~ ul {
+  max-height: 100%;
+  margin-right: 20%;
+  opacity: 1;  
+}
+
+.treeview input ~ label {
+  cursor: pointer;
+}
+.treeview input ~ label:before {
+  content: '';
+  width: 0;
+  height: 0;
+  position: absolute;
+  margin-left: -1em;
+  margin-top: 0.25em;
+  border-width: 4px;
+  border-style: solid;
+  border-top-color: transparent;
+  border-right-color: rgb(0, 0, 238);
+  border-bottom-color: rgb(0, 0, 238);
+  border-left-color: transparent;
+  opacity: 0.0;
+  -webkit-transition-property: opacity;
+  -moz-transition-property: opacity;
+  -ms-transition-property: opacity;
+  -o-transition-property: opacity;
+  transition-property: opacity;
+  -webkit-transition-duration: 1s;
+  -moz-transition-duration: 1s;
+  -ms-transition-duration: 1s;
+  -o-transition-duration: 1s;
+  transition-duration: 1s;
+}
+.treeview input:checked ~ label:before {
+  margin-left: -0.8em;
+  border-width: 5px;
+  border-top-color: transparent;
+  border-right-color: transparent;
+  border-bottom-color: transparent;
+  border-left-color: rgb(0, 0, 238);
+}
+
+
+
+
+.h1center {
+	font-size: 12pt;
+	font-weight: bold;
+	text-align: center;
+	width: 80%;
+}
+
+.header_table{
+	border: 1pt inset rgb(0,0,0);
+}
+
+.narr_table {
+	width: 100%;
+}
+
+.narr_tr {
+	background-color: rgb(225,225,225);
+}
+
+pre {
+ overflow: auto; /* Use horizontal scroller if needed; for Firefox 2, not needed in Firefox 3 */
+ white-space: pre-wrap; /* css-3 */
+ white-space: -moz-pre-wrap !important; /* Mozilla, since 1999 */
+ white-space: -pre-wrap; /* Opera 4-6 */
+ white-space: -o-pre-wrap; /* Opera 7 */
+ word-wrap: break-word; /* Internet Explorer 5.5+ */
+ font-family: Verdana, Tahoma, sans-serif;
+ font-size: 11px;
+ text-align:left;
+ margin: 0px 0px 0px 0px;
+ padding:0px 0px 0px 0px;
+}
+.narr_th {
+	background-color: rgb(201,201,201);
+}
+
+.td_label{
+	font-weight: bold;
+	color: white;
+}
+
+.hll { background-color: #ffffcc }
+.c { color: #408080; font-style: italic } /* Comment */
+.err { border: 1px solid #FF0000 } /* Error */
+.k { color: #008000; font-weight: bold } /* Keyword */
+.o { color: #666666 } /* Operator */
+.cm { color: #408080; font-style: italic } /* Comment.Multiline */
+.cp { color: #BC7A00 } /* Comment.Preproc */
+.c1 { color: #408080; font-style: italic } /* Comment.Single */
+.cs { color: #408080; font-style: italic } /* Comment.Special */
+.gd { color: #A00000 } /* Generic.Deleted */
+.ge { font-style: italic } /* Generic.Emph */
+.gr { color: #FF0000 } /* Generic.Error */
+.gh { color: #000080; font-weight: bold } /* Generic.Heading */
+.gi { color: #00A000 } /* Generic.Inserted */
+.go { color: #888888 } /* Generic.Output */
+.gp { color: #000080; font-weight: bold } /* Generic.Prompt */
+.gs { font-weight: bold } /* Generic.Strong */
+.gu { color: #800080; font-weight: bold } /* Generic.Subheading */
+.gt { color: #0044DD } /* Generic.Traceback */
+.kc { color: #008000; font-weight: bold } /* Keyword.Constant */
+.kd { color: #008000; font-weight: bold } /* Keyword.Declaration */
+.kn { color: #008000; font-weight: bold } /* Keyword.Namespace */
+.kp { color: #008000 } /* Keyword.Pseudo */
+.kr { color: #008000; font-weight: bold } /* Keyword.Reserved */
+.kt { color: #B00040 } /* Keyword.Type */
+.m { color: #666666 } /* Literal.Number */
+.s { color: #BA2121 } /* Literal.String */
+.na { color: #7D9029 } /* Name.Attribute */
+.nb { color: #008000 } /* Name.Builtin */
+.nc { color: #0000FF; font-weight: bold } /* Name.Class */
+.no { color: #880000 } /* Name.Constant */
+.nd { color: #AA22FF } /* Name.Decorator */
+.ni { color: #999999; font-weight: bold } /* Name.Entity */
+.ne { color: #D2413A; font-weight: bold } /* Name.Exception */
+.nf { color: #0000FF } /* Name.Function */
+.nl { color: #A0A000 } /* Name.Label */
+.nn { color: #0000FF; font-weight: bold } /* Name.Namespace */
+.nt { color: #008000; font-weight: bold } /* Name.Tag */
+.nv { color: #19177C } /* Name.Variable */
+.ow { color: #AA22FF; font-weight: bold } /* Operator.Word */
+.w { color: #bbbbbb } /* Text.Whitespace */
+.mf { color: #666666 } /* Literal.Number.Float */
+.mh { color: #666666 } /* Literal.Number.Hex */
+.mi { color: #666666 } /* Literal.Number.Integer */
+.mo { color: #666666 } /* Literal.Number.Oct */
+.sb { color: #BA2121 } /* Literal.String.Backtick */
+.sc { color: #BA2121 } /* Literal.String.Char */
+.sd { color: #BA2121; font-style: italic } /* Literal.String.Doc */
+.s2 { color: #BA2121 } /* Literal.String.Double */
+.se { color: #BB6622; font-weight: bold } /* Literal.String.Escape */
+.sh { color: #BA2121 } /* Literal.String.Heredoc */
+.si { color: #BB6688; font-weight: bold } /* Literal.String.Interpol */
+.sx { color: #008000 } /* Literal.String.Other */
+.sr { color: #BB6688 } /* Literal.String.Regex */
+.s1 { color: #BA2121 } /* Literal.String.Single */
+.ss { color: #19177C } /* Literal.String.Symbol */
+.bp { color: #008000 } /* Name.Builtin.Pseudo */
+.vc { color: #19177C } /* Name.Variable.Class */
+.vg { color: #19177C } /* Name.Variable.Global */
+.vi { color: #19177C } /* Name.Variable.Instance */
+.il { color: #666666 } /* Literal.Number.Integer.Long */
+
+#nn-text
+{
+    text-align: center;
+    text-align: center;
+    color:lightgrey;
+    font-size:40px;
+}
+
+.cql-definition-body {
+	width:950px;
+	display: block;
+	word-wrap: break-word;
+}li {  padding-left: 15px;}	</style>
+ </head>
+ <body>
+  <table class="header_table">
+   <tbody>
+    <tr>
+     <td style="background-color:#656565; width:20%"><span class="td_label">eCQM Title</span></td>
+     <td style="width:80%" colspan="3"><h1 style="font-size:10px">Childhood Immunization Status</h1></td>
+    </tr>
+    <tr>
+     <td style="background-color:#656565; width:20%"><span class="td_label">eCQM Identifier (Measure Authoring Tool)</span></td>
+     <td style="width:30%">117</td>
+     <td style="background-color:#656565; width:20%"><span class="td_label">eCQM Version number</span></td>
+     <td style="width:30%">8.3.000</td>
+    </tr>
+    <tr>
+     <td style="background-color:#656565; width:20%"><span class="td_label">NQF Number</span></td>
+     <td style="width:30%">Not Applicable</td>
+     <td style="background-color:#656565; width:20%"><span class="td_label">GUID</span></td>
+     <td>b2802b7a-3580-4be8-9458-921aea62b78c</td>
+    </tr>
+    <tr>
+     <td style="background-color:#656565; width:20%"><span class="td_label">Measurement Period</span></td>
+     <td style="width:80%" colspan="3">January 1, 20XX through December 31, 20XX</td>
+    </tr>
+    <tr>
+     <td style="background-color:#656565; width:20%"><span class="td_label">Measure Steward</span></td>
+     <td style="width:80%" colspan="3">National Committee for Quality Assurance</td>
+    </tr>
+    <tr>
+     <td style="background-color:#656565; width:20%"><span class="td_label">Measure Developer</span></td>
+     <td style="width:80%" colspan="3">National Committee for Quality Assurance</td>
+    </tr>
+    <tr>
+     <td style="background-color:#656565; width:20%"><span class="td_label">Endorsed By</span></td>
+     <td style="width:80%" colspan="3">None</td>
+    </tr>
+    <tr>
+     <td style="background-color:#656565; width:20%"><span class="td_label">Description</span></td>
+     <td style="width:80%" colspan="3">
+      <div style="width:660px;overflow-x:hidden;overflow-y:auto">
+       <pre>Percentage of children 2 years of age who had four diphtheria, tetanus and acellular pertussis (DTaP); three polio (IPV), one measles, mumps and rubella (MMR); three or four H influenza type B (HiB); three hepatitis B (Hep B); one chicken pox (VZV); four pneumococcal conjugate (PCV); one hepatitis A (Hep A); two or three rotavirus (RV); and two influenza (flu) vaccines by their second birthday</pre>
+      </div></td>
+    </tr>
+    <tr>
+     <td style="background-color:#656565; width:20%"><span class="td_label">Copyright</span></td>
+     <td style="width:80%" colspan="3">
+      <div style="width:660px;overflow-x:hidden;overflow-y:auto">
+       <pre>This Physician Performance Measure (Measure) and related data specifications are owned and were developed by the National Committee for Quality Assurance (NCQA). NCQA is not responsible for any use of the Measure. NCQA makes no representations, warranties, or endorsement about the quality of any organization or physician that uses or reports performance measures and NCQA has no liability to anyone who relies on such measures or specifications. NCQA holds a copyright in the Measure. The Measure can be reproduced and distributed, without modification, for noncommercial purposes (eg, use by healthcare providers in connection with their practices) without obtaining approval from NCQA. Commercial use is defined as the sale, licensing, or distribution of the Measure for commercial gain, or incorporation of the Measure into a product or service that is sold, licensed or distributed for commercial gain. All commercial uses or requests for modification must be approved by NCQA and are subject to a license at the discretion of NCQA. (C) 2012-2019 National Committee for Quality Assurance. All Rights Reserved. 
+
+Limited proprietary coding is contained in the Measure specifications for user convenience. Users of proprietary code sets should obtain all necessary licenses from the owners of the code sets. NCQA disclaims all liability for use or accuracy of any third party codes contained in the specifications.
+
+CPT(R) contained in the Measure specifications is copyright 2004-2018 American Medical Association. LOINC(R) copyright 2004-2018 Regenstrief Institute, Inc. This material contains SNOMED Clinical Terms(R) (SNOMED CT[R]) copyright 2004-2018 International Health Terminology Standards Development Organisation. ICD-10 copyright 2018 World Health Organization. All Rights Reserved.</pre>
+      </div></td>
+    </tr>
+    <tr>
+     <td style="background-color:#656565; width:20%"><span class="td_label">Disclaimer</span></td>
+     <td style="width:80%" colspan="3">
+      <div style="width:660px;overflow-x:hidden;overflow-y:auto">
+       <pre>The performance Measure is not a clinical guideline and does not establish a standard of medical care, and has not been tested for all potential applications. THE MEASURE AND SPECIFICATIONS ARE PROVIDED "AS IS" WITHOUT WARRANTY OF ANY KIND.
+ 
+Due to technical limitations, registered trademarks are indicated by (R) or [R] and unregistered trademarks are indicated by (TM) or [TM].</pre>
+      </div></td>
+    </tr>
+    <tr>
+     <td style="background-color:#656565; width:20%"><span class="td_label">Measure Scoring</span></td>
+     <td style="width:80%" colspan="3">Proportion</td>
+    </tr>
+    <tr>
+     <td style="background-color:#656565; width:20%"><span class="td_label">Measure Type</span></td>
+     <td style="width:80%" colspan="3">Process</td>
+    </tr>
+    <tr>
+     <td style="background-color:#656565; width:20%"><span class="td_label">Stratification</span></td>
+     <td style="width:80%" colspan="3">
+      <div style="width:660px;overflow-x:hidden;overflow-y:auto">
+       <pre>None</pre>
+      </div></td>
+    </tr>
+    <tr>
+     <td style="background-color:#656565; width:20%"><span class="td_label">Risk Adjustment</span></td>
+     <td style="width:80%" colspan="3">
+      <div style="width:660px;overflow-x:hidden;overflow-y:auto">
+       <pre>None</pre>
+      </div></td>
+    </tr>
+    <tr>
+     <td style="background-color:#656565; width:20%"><span class="td_label">Rate Aggregation</span></td>
+     <td style="width:80%" colspan="3">
+      <div style="width:660px;overflow-x:hidden;overflow-y:auto">
+       <pre>None</pre>
+      </div></td>
+    </tr>
+    <tr>
+     <td style="background-color:#656565; width:20%"><span class="td_label">Rationale</span></td>
+     <td style="width:80%" colspan="3">
+      <div style="width:660px;overflow-x:hidden;overflow-y:auto">
+       <pre>Infants and toddlers are particularly vulnerable to infectious diseases because their immune systems have not built up the necessary defenses to fight infection (Centers for Disease Control and Prevention 2017a). Most childhood vaccines are between 90 and 99 percent effective in preventing diseases (HealthyChildren 2015). Vaccination of each U.S. birth cohort with the current childhood immunization schedule prevents approximately 42,000 deaths and 20 million cases of disease and saves nearly $14 billion in direct costs and $69 billion in societal costs each year (Zhou 2014). 
+
+Immunizing a child not only protects that child's health but also the health of the community, especially for those who are not immunized or are unable to be immunized due to other health complications (Centers for Disease Control and Prevention 2017b). When the majority of the community is immunized against a disease, other members of the community are also protected because herd immunity shields them. (National Institute of Allergy and Infectious Diseases 2014).</pre>
+      </div></td>
+    </tr>
+    <tr>
+     <td style="background-color:#656565; width:20%"><span class="td_label">Clinical Recommendation Statement</span></td>
+     <td style="width:80%" colspan="3">
+      <div style="width:660px;overflow-x:hidden;overflow-y:auto">
+       <pre>Advisory Committee on Immunization Practices (ACIP) Recommended Immunization Schedule for Children and Adolescents Aged 18 Years or Younger, United States, 2018 (Centers for Disease Control and Prevention 2018)
+
+Hepatitis B (HepB)
+"Minimum age: birth"
+"Birth Dose (Monovalent HepB vaccine only):
+-- Mother is HBsAg-Negative: 1 dose within 24 hours of birth for medically stable infants &gt;2,000 grams. Infants &lt;2,000 grams administer 1 dose at
+chronological age 1 month or hospital discharge.
+-- Mother is HBsAg-Positive: Give HepB vaccine and 0.5 mL of HBIG (at separate anatomic sites) within 12 hours of birth, regardless of birth weight. Test for HBsAg and anti-HBs at age 9–12 months. If HepB series is delayed, test 1–2 months after final dose.
+-- Mother’s HBsAg status is unknown: Give HepB vaccine within 12 hours of birth, regardless of birth weight. For infants &lt;2,000 grams, give 0.5 mL of HBIG in addition to HepB vaccine within 12 hours of birth. Determine mother’s HBsAg status as soon as possible. If mother is HBsAg-positive, give 0.5 mL of HBIG to infants &gt;2,000 grams as soon as possible, but no later than 7 days of age.
+Routine Series:
+-- A complete series is 3 doses at 0, 1–2, and 6–18 months. (Monovalent HepB vaccine should be used for doses given before age 6 weeks.)
+-- Infants who did not receive a birth dose should begin the series as soon as feasible.
+-- Administration of 4 doses is permitted when a combination vaccine containing HepB is used after the birth dose.
+-- Minimum age for the final (3rd or 4th) dose: 24 weeks.
+-- Minimum Intervals: Dose 1 to Dose 2: 4 weeks / Dose 2 to Dose 3: 8 weeks / Dose 1 to Dose 3: 16 weeks. (When 4 doses are given, substitute "Dose 4" for "Dose 3" in these calculations.) "
+
+Diptheria, tetanus, acellular pertussis vaccinations (DTap)
+"Minimum age: 6 weeks [4 years for Kinrix or Quadracel] "
+"Routine vaccination:
+-- 5-dose series at 2, 4, 6, and 15–18 months, and 4–6 years.
+Prospectively: A 4th dose may be given as early as age 12 months if at least 6 months have elapsed since the 3rd dose.
+Retrospectively: A 4th dose that was inadvertently given as early as 12 months may be counted if at least 4 months have elapsed since the 3rd dose. "
+
+Hib (Haemophilus influenzae type b)
+"Minimum age: 6 weeks"
+"Routine vaccination:
+-- ActHIB, Hiberix, or Pentacel: 4-dose series at 2, 4, 6, and 12–15 months.
+-- PedvaxHIB: 3-dose series at 2, 4, and 12–15 months."
+-- 
+
+Polio (IPV) 
+"Minimum age: 6 weeks"
+"Routine vaccination:
+-- 4-dose series at ages 2, 4, 6–18 months, and 4–6 years. Administer the final dose on or after the 4th birthday and at least 6 months after the previous dose."
+
+Measles, mumps, rubella (MMR)
+"Minimum age: 12 months for routine vaccination"
+"Routine vaccination:
+-- 2-dose series at 12–15 months and 4–6 years.
+-- The 2nd dose may be given as early as 4 weeks after the 1st dose. "
+
+Pneumococcal conjugate (PCV13)
+"Minimum age: 6 weeks [PCV13]"
+"Routine vaccination with PCV13:
+-- 4-dose series at 2, 4, 6, and 12–15 months. "
+
+Varicella (Var) 
+"Minimum age: 12 months"
+"Routine vaccination:
+-- 2-dose series: 12–15 months and 4–6 years.
+-- The 2nd dose may be given as early as 3 months after the 1st dose (a dose given after a 4-week interval may be counted)."
+
+Hepatitis A (HepA)
+"Minimum age: 12 months"
+"Routine vaccination:
+-- 2 doses, separated by 6-18 months, between the 1st and 2nd birthdays. (A series begun before the 2nd birthday should be completed even if the child turns 2 before the second dose is given.)"
+
+Rotavirus (RV) 
+"Minimum age: 6 weeks"
+"Routine vaccination:
+Rotarix: 2-dose series at 2 and 4 months.
+RotaTeq: 3-dose series at 2, 4, and 6 months.
+If any dose in the series is either RotaTeq or unknown, default to 3-dose series. "
+
+ 
+Influenza (inactivated influenza vaccine (IIV) 
+"Minimum age: 6 months"
+"Routine vaccination:
+-- Administer an age-appropriate formulation and dose of influenza vaccine annually. Children 6 months–8 years who did not receive at least 2 doses of influenza vaccine before July 1, 2017 should receive 2 doses separated by at least 4 weeks. "</pre>
+      </div></td>
+    </tr>
+    <tr>
+     <td style="background-color:#656565; width:20%"><span class="td_label">Improvement Notation</span></td>
+     <td style="width:80%" colspan="3">
+      <div style="width:660px;overflow-x:hidden;overflow-y:auto">
+       <pre>Higher score equals better quality</pre>
+      </div></td>
+    </tr>
+    <tr>
+     <td style="background-color:#656565; width:20%"><span class="td_label">Reference</span></td>
+     <td style="width:80%" colspan="3">
+      <div style="width:660px;overflow-x:hidden;overflow-y:auto">
+       <pre>Centers for Disease Control and Prevention. 2017a. "Infant Immunizations FAQs" https://www.cdc.gov/vaccines/parents/parent-questions.html</pre>
+      </div></td>
+    </tr>
+    <tr>
+     <td style="background-color:#656565; width:20%"><span class="td_label">Reference</span></td>
+     <td style="width:80%" colspan="3">
+      <div style="width:660px;overflow-x:hidden;overflow-y:auto">
+       <pre>HealthyChildren. 2015. "Safety &amp; Prevention: Why Immunize Your Child." https://www.healthychildren.org/english/safety-prevention/immunizations/Pages/Why-Immunize-Your-Child.aspx</pre>
+      </div></td>
+    </tr>
+    <tr>
+     <td style="background-color:#656565; width:20%"><span class="td_label">Reference</span></td>
+     <td style="width:80%" colspan="3">
+      <div style="width:660px;overflow-x:hidden;overflow-y:auto">
+       <pre>Zhou, F., A. Shefer, J. Wenger, et al. 2014. "Economic Evaluation of the Routine Childhood Immunization Program in the United States, 2009." Pediatrics "133(4). doi:10.1542/peds.2013-0698d.</pre>
+      </div></td>
+    </tr>
+    <tr>
+     <td style="background-color:#656565; width:20%"><span class="td_label">Reference</span></td>
+     <td style="width:80%" colspan="3">
+      <div style="width:660px;overflow-x:hidden;overflow-y:auto">
+       <pre>National Institute of Allergy and Infectious Diseases. 2014. " Vaccine Benefits" https://www.niaid.nih.gov/research/vaccine-benefits</pre>
+      </div></td>
+    </tr>
+    <tr>
+     <td style="background-color:#656565; width:20%"><span class="td_label">Reference</span></td>
+     <td style="width:80%" colspan="3">
+      <div style="width:660px;overflow-x:hidden;overflow-y:auto">
+       <pre>Centers for Disease Control and Prevention. 2018. "Recommended Immunization Schedule for Children and Adolescents Aged 18 Years or Younger, United States, 2018." https://www.cdc.gov/vaccines/schedules/downloads/child/0-18yrs-child-combined-schedule.pdf</pre>
+      </div></td>
+    </tr>
+    <tr>
+     <td style="background-color:#656565; width:20%"><span class="td_label">Reference</span></td>
+     <td style="width:80%" colspan="3">
+      <div style="width:660px;overflow-x:hidden;overflow-y:auto">
+       <pre>Centers for Disease Control and Prevention. 2017b. "Vaccines &amp; Immunizations: Why Are Childhood Vaccines So Important?" https://www.cdc.gov/vaccines/vac-gen/howvpd.htm</pre>
+      </div></td>
+    </tr>
+    <tr>
+     <td style="background-color:#656565; width:20%"><span class="td_label">Definition</span></td>
+     <td style="width:80%" colspan="3">
+      <div style="width:660px;overflow-x:hidden;overflow-y:auto">
+       <pre>Recommended vaccines: Vaccines and the schedule of vaccines as recommended by the Advisory Committee on Immunization Practices (ACIP) for children two years of age. The measure may differ slightly from the ACIP recommendations because the measure focuses on immunizations that are appropriate by age 2. Also, there may be small differences when there are shortages for a particular vaccine.</pre>
+      </div></td>
+    </tr>
+    <tr>
+     <td style="background-color:#656565; width:20%"><span class="td_label">Guidance</span></td>
+     <td style="width:80%" colspan="3">
+      <div style="width:660px;overflow-x:hidden;overflow-y:auto">
+       <pre>For the MMR, hepatitis B, VZV and hepatitis A vaccines, numerator inclusion criteria include: evidence of receipt of the recommended vaccine; documented history of the illness; or, a seropositive test result for the antigen. For the DTaP, IPV, HiB, pneumococcal conjugate, rotavirus, and influenza vaccines, numerator inclusion criteria include only evidence of receipt of the recommended vaccine. 
+
+Patients may be included in the numerator for a particular antigen if they had an anaphylactic reaction to the vaccine. Patients may be included in the numerator for the DTaP vaccine if they have encephalopathy. Patients may be included in the numerator for the IPV vaccine if they have had an anaphylactic reaction to streptomycin, polymyxin B, or neomycin. Patients may be included in the numerator for the influenza, MMR, or VZV vaccines if they have cancer of lymphoreticular or histiocytic tissue, multiple myeloma, leukemia, have had an anaphylactic reaction to neomycin, have Immunodefiency, or have HIV. Patients may be included in the numerator for the hepatitis B vaccine if they have had an anaphylactic reaction to common baker's yeast.
+
+The measure allows a grace period by measuring compliance with these recommendations between birth and age two.</pre>
+      </div></td>
+    </tr>
+    <tr>
+     <td style="background-color:#656565; width:20%"><span class="td_label">Transmission Format</span></td>
+     <td style="width:80%" colspan="3">
+      <div style="width:660px;overflow-x:hidden;overflow-y:auto">
+       <pre>TBD</pre>
+      </div></td>
+    </tr>
+    <tr>
+     <td style="background-color:#656565; width:20%"><span class="td_label">Initial Population</span></td>
+     <td style="width:80%" colspan="3">
+      <div style="width:660px;overflow-x:hidden;overflow-y:auto">
+       <pre>Children who turn 2 years of age during the measurement period and who have a visit during the measurement period</pre>
+      </div></td>
+    </tr>
+    <tr>
+     <td style="background-color:#656565; width:20%"><span class="td_label">Denominator</span></td>
+     <td style="width:80%" colspan="3">
+      <div style="width:660px;overflow-x:hidden;overflow-y:auto">
+       <pre>Equals Initial Population</pre>
+      </div></td>
+    </tr>
+    <tr>
+     <td style="background-color:#656565; width:20%"><span class="td_label">Denominator Exclusions</span></td>
+     <td style="width:80%" colspan="3">
+      <div style="width:660px;overflow-x:hidden;overflow-y:auto">
+       <pre>Exclude patients whose hospice care overlaps the measurement period</pre>
+      </div></td>
+    </tr>
+    <tr>
+     <td style="background-color:#656565; width:20%"><span class="td_label">Numerator</span></td>
+     <td style="width:80%" colspan="3">
+      <div style="width:660px;overflow-x:hidden;overflow-y:auto">
+       <pre>Children who have evidence showing they received recommended vaccines, had documented history of the illness, had a seropositive test result, or had an allergic reaction to the vaccine by their second birthday</pre>
+      </div></td>
+    </tr>
+    <tr>
+     <td style="background-color:#656565; width:20%"><span class="td_label">Numerator Exclusions</span></td>
+     <td style="width:80%" colspan="3">
+      <div style="width:660px;overflow-x:hidden;overflow-y:auto">
+       <pre>Not Applicable</pre>
+      </div></td>
+    </tr>
+    <tr>
+     <td style="background-color:#656565; width:20%"><span class="td_label">Denominator Exceptions</span></td>
+     <td style="width:80%" colspan="3">
+      <div style="width:660px;overflow-x:hidden;overflow-y:auto">
+       <pre>None</pre>
+      </div></td>
+    </tr>
+    <tr>
+     <td style="background-color:#656565; width:20%"><span class="td_label">Supplemental Data Elements</span></td>
+     <td style="width:80%" colspan="3">
+      <div style="width:660px;overflow-x:hidden;overflow-y:auto">
+       <pre>For every patient evaluated by this measure also identify payer, race, ethnicity and sex</pre>
+      </div></td>
+    </tr>
+   </tbody>
+  </table>
+  <h2><a name="toc">Table of Contents</a></h2>
+  <ul style="padding-left: 50px;">
+   <li><a href="#d1e405">Population Criteria</a></li>
+   <li><a href="#d1e649">Definitions</a></li>
+   <li><a href="#d1e650">Functions</a></li>
+   <li><a href="#d1e555">Terminology</a></li>
+   <li><a href="#d1e647">Data Criteria (QDM Data Elements)</a></li>
+   <li><a href="#d1e767">Supplemental Data Elements</a></li>
+   <li><a href="#d1e879">Risk Adjustment Variables</a></li>
+  </ul>
+  <div style="float:left; background:teal; height:3px; width:80%"></div>
+  <pre><br></pre>
+  <h3><a name="d1e405" href="#toc">Population Criteria</a></h3>
+  <div>
+   <ul style="list-style:none;padding-left:10px;">
+    <li class="list-unstyled" style="list-style:none;padding-left:0px;">
+     <div class="treeview hover p-l-10">
+      <ul class="list-unstyled">
+       <li class="list-unstyled"><input type="checkbox" id="test-initialPopulation_679"><label for="test-initialPopulation_679" class="list-header"><strong>Initial Population</strong></label>
+        <ul class="code">
+         <li class="list-unstyled">
+          <div class="treeview hover p-l-10">
+           <ul>
+            <li style="padding-left: 0px;">
+             <div>
+              <pre class="cql-definition-body">exists ( ["Patient Characteristic Birthdate": "Birth date"] BirthDate
+		where Global."CalendarAgeInYearsAt"(BirthDate.birthDatetime, start of "Measurement Period")&gt;= 1
+			and Global."CalendarAgeInYearsAt"(BirthDate.birthDatetime, 
+				end of "Measurement Period"
+			)= 2
+)
+	and exists ( "Qualifying Encounter" )</pre>
+             </div></li>
+           </ul>&nbsp;
+          </div></li>
+        </ul></li>
+      </ul>
+     </div></li>
+    <li class="list-unstyled" style="list-style:none;padding-left:0px;">
+     <div class="treeview hover p-l-10">
+      <ul class="list-unstyled">
+       <li class="list-unstyled"><input type="checkbox" id="test-denominator_653"><label for="test-denominator_653" class="list-header"><strong>Denominator</strong></label>
+        <ul class="code">
+         <li class="list-unstyled">
+          <div class="treeview hover p-l-10">
+           <ul>
+            <li style="padding-left: 0px;">
+             <div>
+              <pre class="cql-definition-body">"Initial Population"</pre>
+             </div></li>
+           </ul>&nbsp;
+          </div></li>
+        </ul></li>
+      </ul>
+     </div></li>
+    <li class="list-unstyled" style="list-style:none;padding-left:0px;">
+     <div class="treeview hover p-l-10">
+      <ul class="list-unstyled">
+       <li class="list-unstyled"><input type="checkbox" id="test-denominatorExclusions_123"><label for="test-denominatorExclusions_123" class="list-header"><strong>Denominator Exclusions</strong></label>
+        <ul class="code">
+         <li class="list-unstyled">
+          <div class="treeview hover p-l-10">
+           <ul>
+            <li style="padding-left: 0px;">
+             <div>
+              <pre class="cql-definition-body">Hospice."Has Hospice"</pre>
+             </div></li>
+           </ul>&nbsp;
+          </div></li>
+        </ul></li>
+      </ul>
+     </div></li>
+    <li class="list-unstyled" style="list-style:none;padding-left:0px;">
+     <div class="treeview hover p-l-10">
+      <ul class="list-unstyled">
+       <li class="list-unstyled"><input type="checkbox" id="test-numerator_635"><label for="test-numerator_635" class="list-header"><strong>Numerator</strong></label>
+        <ul class="code">
+         <li class="list-unstyled">
+          <div class="treeview hover p-l-10">
+           <ul>
+            <li style="padding-left: 0px;">
+             <div>
+              <pre class="cql-definition-body">( exists ( "Four DTaP Vaccinations" )
+		or exists ( "DTaP Numerator Inclusion Conditions" )
+)
+	and ( exists ( "Three Polio Vaccinations" )
+			or exists ( "Polio Numerator Inclusion Conditions" )
+	)
+	and ( exists ( "One MMR Vaccination" )
+			or exists ( "MMR Numerator Inclusion Conditions" )
+			or ( exists ( "Measles Indicators" )
+					and exists ( "Mumps Indicators" )
+					and exists ( "Rubella Indicators" )
+			)
+	)
+	and ( "Has Appropriate Number of HiB Immunizations"
+			or exists ( "HiB Numerator Inclusion Conditions" )
+	)
+	and ( exists ( "Three Hepatitis B Vaccinations" )
+			or exists ( "Hepatitis B Numerator Inclusion Conditions" )
+	)
+	and ( exists ( "One Chicken Pox Vaccination" )
+			or exists ( "Varicella Zoster Numerator Inclusion Conditions" )
+	)
+	and ( exists ( "Four Pneumococcal Conjugate Vaccinations" )
+			or exists ( "Pneumococcal Conjugate Numerator Inclusion Conditions" )
+	)
+	and ( exists ( "One Hepatitis A Vaccinations" )
+			or exists ( "Hepatitis A Numerator Inclusion Conditions" )
+	)
+	and ( exists ( "Rotavirus 2 Dose Vaccinations" )
+			or exists ( "Rotavirus Numerator Inclusion Conditions" )
+			or exists ( "Rotavirus 2 or 3 Dose Vaccinations" )
+			or exists ( "Rotavirus 3 Dose Vaccinations" )
+	)
+	and ( exists ( "Two Influenza Vaccinations" )
+			or exists ( "Influenza Numerator Inclusion Conditions" )
+	)</pre>
+             </div></li>
+           </ul>&nbsp;
+          </div></li>
+        </ul></li>
+      </ul>
+     </div></li>
+    <li class="list-unstyled" style="list-style:none;padding-left:0px;">
+     <div class="treeview hover p-l-10">
+      <ul class="list-unstyled">
+       <li class="list-unstyled"><input type="checkbox" id="test-numeratorExclusions_763"><label for="test-numeratorExclusions_763" class="list-header"><strong>Numerator Exclusions</strong></label>
+        <ul class="code">
+         <li>
+          <div id="test-None_118">
+           <strong class="cql-class">None</strong>
+          </div></li>
+        </ul></li>
+      </ul>
+     </div></li>
+    <li class="list-unstyled" style="list-style:none;padding-left:0px;">
+     <div class="treeview hover p-l-10">
+      <ul class="list-unstyled">
+       <li class="list-unstyled"><input type="checkbox" id="test-denominatorExceptions_85"><label for="test-denominatorExceptions_85" class="list-header"><strong>Denominator Exceptions</strong></label>
+        <ul class="code">
+         <li>
+          <div id="test-None_989">
+           <strong class="cql-class">None</strong>
+          </div></li>
+        </ul></li>
+      </ul>
+     </div></li>
+    <li class="list-unstyled" style="list-style:none;padding-left:0px;">
+     <div class="treeview hover p-l-10">
+      <ul class="list-unstyled">
+       <li class="list-unstyled"><input type="checkbox" id="test-stratum_864"><label for="test-stratum_864" class="list-header"><strong>Stratification</strong></label>
+        <ul class="code">
+         <li>
+          <div id="test-None_997">
+           <strong class="cql-class">None</strong>
+          </div></li>
+        </ul></li>
+      </ul>
+     </div></li>
+   </ul>
+  </div>
+  <h3><a name="d1e649" href="#toc">Definitions</a></h3>
+  <div>
+   <ul style="list-style:none;padding-left: 10px;">
+    <li class="list-unstyled" style="list-style:none;">
+     <div>
+      <ul class="list-unstyled" style="list-style:none;padding-left:0;">
+       <li class="list-unstyled">
+        <div class="treeview hover p-l-10">
+         <input type="checkbox" id="test-All_Hib_Vaccinations_340">
+         <label for="test-All_Hib_Vaccinations_340" class="list-header"><strong> All Hib Vaccinations</strong></label>
+         <ul class="code" style="margin-right: 20%; opacity: 1;">
+          <li class="list-unstyled">
+           <div>
+            <ul style="padding-left: 0px;">
+             <li style="padding-left: 0px;" class="list-unstyled">
+              <div>
+               <pre class="cql-definition-body">"HiB 3 or 4 Dose Immunizations" AllHiBDoses1
+	with "HiB 3 or 4 Dose Immunizations" AllHiBDoses2
+		such that AllHiBDoses1.authorDatetime more than 1 day before AllHiBDoses2.authorDatetime
+			or AllHiBDoses1.authorDatetime more than 1 day after AllHiBDoses2.authorDatetime</pre>
+              </div></li>
+            </ul>&nbsp;
+           </div></li>
+         </ul>
+        </div></li>
+      </ul>
+      <ul class="list-unstyled" style="list-style:none;padding-left:0;">
+       <li class="list-unstyled">
+        <div class="treeview hover p-l-10">
+         <input type="checkbox" id="test-Denominator_946">
+         <label for="test-Denominator_946" class="list-header"><strong> Denominator</strong></label>
+         <ul class="code" style="margin-right: 20%; opacity: 1;">
+          <li class="list-unstyled">
+           <div>
+            <ul style="padding-left: 0px;">
+             <li style="padding-left: 0px;" class="list-unstyled">
+              <div>
+               <pre class="cql-definition-body">"Initial Population"</pre>
+              </div></li>
+            </ul>&nbsp;
+           </div></li>
+         </ul>
+        </div></li>
+      </ul>
+      <ul class="list-unstyled" style="list-style:none;padding-left:0;">
+       <li class="list-unstyled">
+        <div class="treeview hover p-l-10">
+         <input type="checkbox" id="test-Denominator_Exclusions_209">
+         <label for="test-Denominator_Exclusions_209" class="list-header"><strong> Denominator Exclusions</strong></label>
+         <ul class="code" style="margin-right: 20%; opacity: 1;">
+          <li class="list-unstyled">
+           <div>
+            <ul style="padding-left: 0px;">
+             <li style="padding-left: 0px;" class="list-unstyled">
+              <div>
+               <pre class="cql-definition-body">Hospice."Has Hospice"</pre>
+              </div></li>
+            </ul>&nbsp;
+           </div></li>
+         </ul>
+        </div></li>
+      </ul>
+      <ul class="list-unstyled" style="list-style:none;padding-left:0;">
+       <li class="list-unstyled">
+        <div class="treeview hover p-l-10">
+         <input type="checkbox" id="test-DTaP_Immunizations_or_Procedures_26">
+         <label for="test-DTaP_Immunizations_or_Procedures_26" class="list-header"><strong> DTaP Immunizations or Procedures</strong></label>
+         <ul class="code" style="margin-right: 20%; opacity: 1;">
+          <li class="list-unstyled">
+           <div>
+            <ul style="padding-left: 0px;">
+             <li style="padding-left: 0px;" class="list-unstyled">
+              <div>
+               <pre class="cql-definition-body">( ["Immunization, Administered": "DTaP Vaccine"]
+	union ( ["Procedure, Performed": "DTaP Vaccine Administered"] DtapAdministration
+			return "Immunization, Administered" { authorDatetime: start of DtapAdministration.relevantPeriod }
+	) ) DTaPVaccination
+	where ( DTaPVaccination.authorDatetime during Interval[Patient.birthDatetime + 42 days, Patient.birthDatetime + 2 years])</pre>
+              </div></li>
+            </ul>&nbsp;
+           </div></li>
+         </ul>
+        </div></li>
+      </ul>
+      <ul class="list-unstyled" style="list-style:none;padding-left:0;">
+       <li class="list-unstyled">
+        <div class="treeview hover p-l-10">
+         <input type="checkbox" id="test-DTaP_Numerator_Inclusion_Conditions_857">
+         <label for="test-DTaP_Numerator_Inclusion_Conditions_857" class="list-header"><strong> DTaP Numerator Inclusion Conditions</strong></label>
+         <ul class="code" style="margin-right: 20%; opacity: 1;">
+          <li class="list-unstyled">
+           <div>
+            <ul style="padding-left: 0px;">
+             <li style="padding-left: 0px;" class="list-unstyled">
+              <div>
+               <pre class="cql-definition-body">( ["Diagnosis": "Anaphylactic Reaction to DTaP Vaccine"]
+	union ["Diagnosis": "Encephalopathy due to Childhood Vaccination"] ) DTaPConditions
+	where ( DTaPConditions.authorDatetime during Interval[Patient.birthDatetime, Patient.birthDatetime + 2 years])</pre>
+              </div></li>
+            </ul>&nbsp;
+           </div></li>
+         </ul>
+        </div></li>
+      </ul>
+      <ul class="list-unstyled" style="list-style:none;padding-left:0;">
+       <li class="list-unstyled">
+        <div class="treeview hover p-l-10">
+         <input type="checkbox" id="test-Four_DTaP_Vaccinations_797">
+         <label for="test-Four_DTaP_Vaccinations_797" class="list-header"><strong> Four DTaP Vaccinations</strong></label>
+         <ul class="code" style="margin-right: 20%; opacity: 1;">
+          <li class="list-unstyled">
+           <div>
+            <ul style="padding-left: 0px;">
+             <li style="padding-left: 0px;" class="list-unstyled">
+              <div>
+               <pre class="cql-definition-body">from
+	"DTaP Immunizations or Procedures" DTaPVaccination1,
+	"DTaP Immunizations or Procedures" DTaPVaccination2,
+	"DTaP Immunizations or Procedures" DTaPVaccination3,
+	"DTaP Immunizations or Procedures" DTaPVaccination4
+	where DTaPVaccination2.authorDatetime 1 day or more after day of DTaPVaccination1.authorDatetime
+		and DTaPVaccination3.authorDatetime 1 day or more after day of DTaPVaccination2.authorDatetime
+		and DTaPVaccination4.authorDatetime 1 day or more after day of DTaPVaccination3.authorDatetime
+	return DTaPVaccination1</pre>
+              </div></li>
+            </ul>&nbsp;
+           </div></li>
+         </ul>
+        </div></li>
+      </ul>
+      <ul class="list-unstyled" style="list-style:none;padding-left:0;">
+       <li class="list-unstyled">
+        <div class="treeview hover p-l-10">
+         <input type="checkbox" id="test-Four_Pneumococcal_Conjugate_Vaccinations_603">
+         <label for="test-Four_Pneumococcal_Conjugate_Vaccinations_603" class="list-header"><strong> Four Pneumococcal Conjugate Vaccinations</strong></label>
+         <ul class="code" style="margin-right: 20%; opacity: 1;">
+          <li class="list-unstyled">
+           <div>
+            <ul style="padding-left: 0px;">
+             <li style="padding-left: 0px;" class="list-unstyled">
+              <div>
+               <pre class="cql-definition-body">from
+	"Pneumococcal Conjugate Immunizations or Procedures" PneumococcalVaccination1,
+	"Pneumococcal Conjugate Immunizations or Procedures" PneumococcalVaccination2,
+	"Pneumococcal Conjugate Immunizations or Procedures" PneumococcalVaccination3,
+	"Pneumococcal Conjugate Immunizations or Procedures" PneumococcalVaccination4
+	where PneumococcalVaccination2.authorDatetime 1 day or more after day of PneumococcalVaccination1.authorDatetime
+		and PneumococcalVaccination3.authorDatetime 1 day or more after day of PneumococcalVaccination2.authorDatetime
+		and PneumococcalVaccination4.authorDatetime 1 day or more after day of PneumococcalVaccination3.authorDatetime
+	return PneumococcalVaccination1</pre>
+              </div></li>
+            </ul>&nbsp;
+           </div></li>
+         </ul>
+        </div></li>
+      </ul>
+      <ul class="list-unstyled" style="list-style:none;padding-left:0;">
+       <li class="list-unstyled">
+        <div class="treeview hover p-l-10">
+         <input type="checkbox" id="test-Has_Appropriate_Number_of_HiB_Immunizations_850">
+         <label for="test-Has_Appropriate_Number_of_HiB_Immunizations_850" class="list-header"><strong> Has Appropriate Number of HiB Immunizations</strong></label>
+         <ul class="code" style="margin-right: 20%; opacity: 1;">
+          <li class="list-unstyled">
+           <div>
+            <ul style="padding-left: 0px;">
+             <li style="padding-left: 0px;" class="list-unstyled">
+              <div>
+               <pre class="cql-definition-body">exists ( "All Hib Vaccinations" HiBImmunization //union of 3 and 4 dose immunizations
+//4 dose test
+		let has_4_dose: Count("HiB 4 Dose Immunizations or Procedures")&gt; 0
+		where ( has_4_dose //if pt had at least one 4 dose code
+				and Count(distinct("All Hib Vaccinations" HiBVaccinations
+							return HiBVaccinations.authorDatetime
+					)
+				)&gt;= 4 //pt must have 4 regimens (e.g., 3,3,4,4 or 4,3,4,4)
+		)
+			or ( has_4_dose is false //if pt did not have at least one 4 dose code
+					and Count(distinct("All Hib Vaccinations" HiBVaccinations
+								return HiBVaccinations.authorDatetime
+						)
+					)&gt;= 3 //pt must have 3 regimens of 3 dose codes
+			)
+)</pre>
+              </div></li>
+            </ul>&nbsp;
+           </div></li>
+         </ul>
+        </div></li>
+      </ul>
+      <ul class="list-unstyled" style="list-style:none;padding-left:0;">
+       <li class="list-unstyled">
+        <div class="treeview hover p-l-10">
+         <input type="checkbox" id="test-Hepatitis_A_Numerator_Inclusion_Conditions_279">
+         <label for="test-Hepatitis_A_Numerator_Inclusion_Conditions_279" class="list-header"><strong> Hepatitis A Numerator Inclusion Conditions</strong></label>
+         <ul class="code" style="margin-right: 20%; opacity: 1;">
+          <li class="list-unstyled">
+           <div>
+            <ul style="padding-left: 0px;">
+             <li style="padding-left: 0px;" class="list-unstyled">
+              <div>
+               <pre class="cql-definition-body">( ( ["Laboratory Test, Performed": "Anti Hepatitis A IgG Antigen Test"] HepatitisAAntigenTest
+		where HepatitisAAntigenTest.result as Code in "Positive Finding"
+)
+	union ( ["Diagnosis": "Anaphylactic Reaction to Hepatitis A Vaccine"] HepatitisAReaction
+			return "Laboratory Test, Performed" { authorDatetime: start of HepatitisAReaction.prevalencePeriod }
+	)
+	union ( ["Diagnosis": "Hepatitis A"] HepatitisADiagnosis
+			return "Laboratory Test, Performed" { authorDatetime: start of HepatitisADiagnosis.prevalencePeriod }
+	) ) HepatitisAConditions
+	where ( HepatitisAConditions.authorDatetime during Interval[Patient.birthDatetime, Patient.birthDatetime + 2 years])</pre>
+              </div></li>
+            </ul>&nbsp;
+           </div></li>
+         </ul>
+        </div></li>
+      </ul>
+      <ul class="list-unstyled" style="list-style:none;padding-left:0;">
+       <li class="list-unstyled">
+        <div class="treeview hover p-l-10">
+         <input type="checkbox" id="test-Hepatitis_B_Immunizations_or_Procedures_58">
+         <label for="test-Hepatitis_B_Immunizations_or_Procedures_58" class="list-header"><strong> Hepatitis B Immunizations or Procedures</strong></label>
+         <ul class="code" style="margin-right: 20%; opacity: 1;">
+          <li class="list-unstyled">
+           <div>
+            <ul style="padding-left: 0px;">
+             <li style="padding-left: 0px;" class="list-unstyled">
+              <div>
+               <pre class="cql-definition-body">( ["Immunization, Administered": "Hepatitis B Vaccine"]
+	union ( ["Procedure, Performed": "Hepatitis B Vaccine Administered"] HepatitisBAdministration
+			return "Immunization, Administered" { authorDatetime: start of HepatitisBAdministration.relevantPeriod }
+	) ) HepatitisBVaccination
+	where ( HepatitisBVaccination.authorDatetime during Interval[Patient.birthDatetime, Patient.birthDatetime + 2 years])</pre>
+              </div></li>
+            </ul>&nbsp;
+           </div></li>
+         </ul>
+        </div></li>
+      </ul>
+      <ul class="list-unstyled" style="list-style:none;padding-left:0;">
+       <li class="list-unstyled">
+        <div class="treeview hover p-l-10">
+         <input type="checkbox" id="test-Hepatitis_B_Numerator_Inclusion_Conditions_716">
+         <label for="test-Hepatitis_B_Numerator_Inclusion_Conditions_716" class="list-header"><strong> Hepatitis B Numerator Inclusion Conditions</strong></label>
+         <ul class="code" style="margin-right: 20%; opacity: 1;">
+          <li class="list-unstyled">
+           <div>
+            <ul style="padding-left: 0px;">
+             <li style="padding-left: 0px;" class="list-unstyled">
+              <div>
+               <pre class="cql-definition-body">( ( ["Laboratory Test, Performed": "Anti Hepatitis B Virus Surface Ab"] HepatitisBAntigenTest
+		where HepatitisBAntigenTest.result as Code in "Positive Finding"
+)
+	union ( ["Diagnosis": "Anaphylaxis due to Hepatitis B vaccine (disorder)"] HepatitisBReaction
+			return "Laboratory Test, Performed" { authorDatetime: start of HepatitisBReaction.prevalencePeriod }
+	)
+	union ( ["Diagnosis": "Anaphylactic Reaction to Common Baker's Yeast"] YeastReaction
+			return "Laboratory Test, Performed" { authorDatetime: start of YeastReaction.prevalencePeriod }
+	)
+	union ( ["Diagnosis": "Hepatitis B"] HepatitisBDiagnosis
+			return "Laboratory Test, Performed" { authorDatetime: start of HepatitisBDiagnosis.prevalencePeriod }
+	) ) HepBConditions
+	where ( HepBConditions.authorDatetime during Interval[Patient.birthDatetime, Patient.birthDatetime + 2 years])</pre>
+              </div></li>
+            </ul>&nbsp;
+           </div></li>
+         </ul>
+        </div></li>
+      </ul>
+      <ul class="list-unstyled" style="list-style:none;padding-left:0;">
+       <li class="list-unstyled">
+        <div class="treeview hover p-l-10">
+         <input type="checkbox" id="test-HiB_3_Dose_Immunizations_or_Procedures_564">
+         <label for="test-HiB_3_Dose_Immunizations_or_Procedures_564" class="list-header"><strong> HiB 3 Dose Immunizations or Procedures</strong></label>
+         <ul class="code" style="margin-right: 20%; opacity: 1;">
+          <li class="list-unstyled">
+           <div>
+            <ul style="padding-left: 0px;">
+             <li style="padding-left: 0px;" class="list-unstyled">
+              <div>
+               <pre class="cql-definition-body">( ["Immunization, Administered": "HiB Vaccine (3 dose schedule)"]
+	union ( ["Procedure, Performed": "HiB Vaccine (3 dose schedule) Administered"] HiB3Administration
+			return "Immunization, Administered" { authorDatetime: start of HiB3Administration.relevantPeriod }
+	) ) ThreeDoseHiB
+	where ( ThreeDoseHiB.authorDatetime during Interval[Patient.birthDatetime + 42 days, Patient.birthDatetime + 2 years])</pre>
+              </div></li>
+            </ul>&nbsp;
+           </div></li>
+         </ul>
+        </div></li>
+      </ul>
+      <ul class="list-unstyled" style="list-style:none;padding-left:0;">
+       <li class="list-unstyled">
+        <div class="treeview hover p-l-10">
+         <input type="checkbox" id="test-HiB_3_or_4_Dose_Immunizations_535">
+         <label for="test-HiB_3_or_4_Dose_Immunizations_535" class="list-header"><strong> HiB 3 or 4 Dose Immunizations</strong></label>
+         <ul class="code" style="margin-right: 20%; opacity: 1;">
+          <li class="list-unstyled">
+           <div>
+            <ul style="padding-left: 0px;">
+             <li style="padding-left: 0px;" class="list-unstyled">
+              <div>
+               <pre class="cql-definition-body">"HiB 3 Dose Immunizations or Procedures"
+union "HiB 4 Dose Immunizations or Procedures"</pre>
+              </div></li>
+            </ul>&nbsp;
+           </div></li>
+         </ul>
+        </div></li>
+      </ul>
+      <ul class="list-unstyled" style="list-style:none;padding-left:0;">
+       <li class="list-unstyled">
+        <div class="treeview hover p-l-10">
+         <input type="checkbox" id="test-HiB_4_Dose_Immunizations_or_Procedures_90">
+         <label for="test-HiB_4_Dose_Immunizations_or_Procedures_90" class="list-header"><strong> HiB 4 Dose Immunizations or Procedures</strong></label>
+         <ul class="code" style="margin-right: 20%; opacity: 1;">
+          <li class="list-unstyled">
+           <div>
+            <ul style="padding-left: 0px;">
+             <li style="padding-left: 0px;" class="list-unstyled">
+              <div>
+               <pre class="cql-definition-body">( ["Immunization, Administered": "HiB Vaccine (4 dose schedule)"]
+	union ( ["Procedure, Performed": "HiB Vaccine (4 dose schedule) Administered"] HiB4Administration
+			return "Immunization, Administered" { authorDatetime: start of HiB4Administration.relevantPeriod }
+	) ) FourDoseHiB
+	where ( FourDoseHiB.authorDatetime during Interval[Patient.birthDatetime + 42 days, Patient.birthDatetime + 2 years])</pre>
+              </div></li>
+            </ul>&nbsp;
+           </div></li>
+         </ul>
+        </div></li>
+      </ul>
+      <ul class="list-unstyled" style="list-style:none;padding-left:0;">
+       <li class="list-unstyled">
+        <div class="treeview hover p-l-10">
+         <input type="checkbox" id="test-HiB_Numerator_Inclusion_Conditions_280">
+         <label for="test-HiB_Numerator_Inclusion_Conditions_280" class="list-header"><strong> HiB Numerator Inclusion Conditions</strong></label>
+         <ul class="code" style="margin-right: 20%; opacity: 1;">
+          <li class="list-unstyled">
+           <div>
+            <ul style="padding-left: 0px;">
+             <li style="padding-left: 0px;" class="list-unstyled">
+              <div>
+               <pre class="cql-definition-body">["Diagnosis": "Anaphylaxis due to Haemophilus influenzae type b vaccine (disorder)"] HibReaction
+	where ( HibReaction.authorDatetime during Interval[Patient.birthDatetime, Patient.birthDatetime + 2 years])</pre>
+              </div></li>
+            </ul>&nbsp;
+           </div></li>
+         </ul>
+        </div></li>
+      </ul>
+      <ul class="list-unstyled" style="list-style:none;padding-left:0;">
+       <li class="list-unstyled">
+        <div class="treeview hover p-l-10">
+         <input type="checkbox" id="test-Hospice.Has_Hospice_125">
+         <label for="test-Hospice.Has_Hospice_125" class="list-header"><strong> Hospice.Has Hospice</strong></label>
+         <ul class="code" style="margin-right: 20%; opacity: 1;">
+          <li class="list-unstyled">
+           <div>
+            <ul style="padding-left: 0px;">
+             <li style="padding-left: 0px;" class="list-unstyled">
+              <div>
+               <pre class="cql-definition-body">exists ( ["Encounter, Performed": "Encounter Inpatient"] DischargeHospice
+		where ( DischargeHospice.dischargeDisposition as Code ~ "Discharge to home for hospice care (procedure)"
+				or DischargeHospice.dischargeDisposition as Code ~ "Discharge to healthcare facility for hospice care (procedure)"
+		)
+			and DischargeHospice.relevantPeriod ends during "Measurement Period"
+)
+	or exists ( ["Intervention, Order": "Hospice care ambulatory"] HospiceOrder
+			where HospiceOrder.authorDatetime during "Measurement Period"
+	)
+	or exists ( ["Intervention, Performed": "Hospice care ambulatory"] HospicePerformed
+			where HospicePerformed.relevantPeriod overlaps "Measurement Period"
+	)</pre>
+              </div></li>
+            </ul>&nbsp;
+           </div></li>
+         </ul>
+        </div></li>
+      </ul>
+      <ul class="list-unstyled" style="list-style:none;padding-left:0;">
+       <li class="list-unstyled">
+        <div class="treeview hover p-l-10">
+         <input type="checkbox" id="test-Influenza_Immunizations_or_Procedures_727">
+         <label for="test-Influenza_Immunizations_or_Procedures_727" class="list-header"><strong> Influenza Immunizations or Procedures</strong></label>
+         <ul class="code" style="margin-right: 20%; opacity: 1;">
+          <li class="list-unstyled">
+           <div>
+            <ul style="padding-left: 0px;">
+             <li style="padding-left: 0px;" class="list-unstyled">
+              <div>
+               <pre class="cql-definition-body">( ["Immunization, Administered": "Influenza Vaccine"]
+	union ( ["Procedure, Performed": "Influenza Vaccine Administered"] InfluenzaAdministration
+			return "Immunization, Administered" { authorDatetime: start of InfluenzaAdministration.relevantPeriod }
+	) ) InfluenzaVaccination
+	where ( InfluenzaVaccination.authorDatetime during Interval[Patient.birthDatetime + 180 days, Patient.birthDatetime + 2 years])</pre>
+              </div></li>
+            </ul>&nbsp;
+           </div></li>
+         </ul>
+        </div></li>
+      </ul>
+      <ul class="list-unstyled" style="list-style:none;padding-left:0;">
+       <li class="list-unstyled">
+        <div class="treeview hover p-l-10">
+         <input type="checkbox" id="test-Influenza_Numerator_Inclusion_Conditions_368">
+         <label for="test-Influenza_Numerator_Inclusion_Conditions_368" class="list-header"><strong> Influenza Numerator Inclusion Conditions</strong></label>
+         <ul class="code" style="margin-right: 20%; opacity: 1;">
+          <li class="list-unstyled">
+           <div>
+            <ul style="padding-left: 0px;">
+             <li style="padding-left: 0px;" class="list-unstyled">
+              <div>
+               <pre class="cql-definition-body">( ["Diagnosis": "Influenza virus vaccine adverse reaction (disorder)"]
+	union ["Diagnosis": "Malignant Neoplasm of Lymphatic and Hematopoietic Tissue"]
+	union ["Diagnosis": "Neomycin adverse reaction (disorder)"]
+	union ["Diagnosis": "HIV"]
+	union ["Diagnosis": "Disorders of the Immune System"] ) InfluenzaConditions
+	where ( InfluenzaConditions.authorDatetime during Interval[Patient.birthDatetime, Patient.birthDatetime + 2 years])</pre>
+              </div></li>
+            </ul>&nbsp;
+           </div></li>
+         </ul>
+        </div></li>
+      </ul>
+      <ul class="list-unstyled" style="list-style:none;padding-left:0;">
+       <li class="list-unstyled">
+        <div class="treeview hover p-l-10">
+         <input type="checkbox" id="test-Initial_Population_354">
+         <label for="test-Initial_Population_354" class="list-header"><strong> Initial Population</strong></label>
+         <ul class="code" style="margin-right: 20%; opacity: 1;">
+          <li class="list-unstyled">
+           <div>
+            <ul style="padding-left: 0px;">
+             <li style="padding-left: 0px;" class="list-unstyled">
+              <div>
+               <pre class="cql-definition-body">exists ( ["Patient Characteristic Birthdate": "Birth date"] BirthDate
+		where Global."CalendarAgeInYearsAt"(BirthDate.birthDatetime, start of "Measurement Period")&gt;= 1
+			and Global."CalendarAgeInYearsAt"(BirthDate.birthDatetime, 
+				end of "Measurement Period"
+			)= 2
+)
+	and exists ( "Qualifying Encounter" )</pre>
+              </div></li>
+            </ul>&nbsp;
+           </div></li>
+         </ul>
+        </div></li>
+      </ul>
+      <ul class="list-unstyled" style="list-style:none;padding-left:0;">
+       <li class="list-unstyled">
+        <div class="treeview hover p-l-10">
+         <input type="checkbox" id="test-Measles_Indicators_53">
+         <label for="test-Measles_Indicators_53" class="list-header"><strong> Measles Indicators</strong></label>
+         <ul class="code" style="margin-right: 20%; opacity: 1;">
+          <li class="list-unstyled">
+           <div>
+            <ul style="padding-left: 0px;">
+             <li style="padding-left: 0px;" class="list-unstyled">
+              <div>
+               <pre class="cql-definition-body">( ( ["Laboratory Test, Performed": "Measles Antibody Test (IgG Antibody Titer)"] MeaslesTiter
+		where MeaslesTiter.result &gt;= 1.10
+)
+	union ( ["Laboratory Test, Performed": "Measles Antibody Test (IgG Antibody presence)"] MeaslesIgGPresence
+			where MeaslesIgGPresence.result as Code in "Positive Finding"
+	)
+	union ( ["Diagnosis": "Measles"] MeaslesDiagnosis
+			return "Laboratory Test, Performed" { authorDatetime: start of MeaslesDiagnosis.prevalencePeriod }
+	) ) Measles
+	where ( Measles.authorDatetime during Interval[Patient.birthDatetime, Patient.birthDatetime + 2 years])</pre>
+              </div></li>
+            </ul>&nbsp;
+           </div></li>
+         </ul>
+        </div></li>
+      </ul>
+      <ul class="list-unstyled" style="list-style:none;padding-left:0;">
+       <li class="list-unstyled">
+        <div class="treeview hover p-l-10">
+         <input type="checkbox" id="test-MMR_Numerator_Inclusion_Conditions_139">
+         <label for="test-MMR_Numerator_Inclusion_Conditions_139" class="list-header"><strong> MMR Numerator Inclusion Conditions</strong></label>
+         <ul class="code" style="margin-right: 20%; opacity: 1;">
+          <li class="list-unstyled">
+           <div>
+            <ul style="padding-left: 0px;">
+             <li style="padding-left: 0px;" class="list-unstyled">
+              <div>
+               <pre class="cql-definition-body">( ["Diagnosis": "Disorders of the Immune System"]
+	union ["Diagnosis": "HIV"]
+	union ["Diagnosis": "Malignant Neoplasm of Lymphatic and Hematopoietic Tissue"]
+	union ["Diagnosis": "Neomycin adverse reaction (disorder)"] ) MMRConditions
+	where ( MMRConditions.authorDatetime during Interval[Patient.birthDatetime, Patient.birthDatetime + 2 years])</pre>
+              </div></li>
+            </ul>&nbsp;
+           </div></li>
+         </ul>
+        </div></li>
+      </ul>
+      <ul class="list-unstyled" style="list-style:none;padding-left:0;">
+       <li class="list-unstyled">
+        <div class="treeview hover p-l-10">
+         <input type="checkbox" id="test-Mumps_Indicators_475">
+         <label for="test-Mumps_Indicators_475" class="list-header"><strong> Mumps Indicators</strong></label>
+         <ul class="code" style="margin-right: 20%; opacity: 1;">
+          <li class="list-unstyled">
+           <div>
+            <ul style="padding-left: 0px;">
+             <li style="padding-left: 0px;" class="list-unstyled">
+              <div>
+               <pre class="cql-definition-body">( ( ["Laboratory Test, Performed": "Mumps Antibody Test (IgG Antibody Titer)"] MumpsTiter
+		where MumpsTiter.result &gt;= 1.10
+)
+	union ( ["Laboratory Test, Performed": "Mumps Antibody Test (IgG Antibody presence)"] MumpsIgGPresence
+			where MumpsIgGPresence.result as Code in "Positive Finding"
+	)
+	union ( ["Diagnosis": "Mumps"] MumpsDiagnosis
+			return "Laboratory Test, Performed" { authorDatetime: start of MumpsDiagnosis.prevalencePeriod }
+	) ) Mumps
+	where ( Mumps.authorDatetime during Interval[Patient.birthDatetime, Patient.birthDatetime + 2 years])</pre>
+              </div></li>
+            </ul>&nbsp;
+           </div></li>
+         </ul>
+        </div></li>
+      </ul>
+      <ul class="list-unstyled" style="list-style:none;padding-left:0;">
+       <li class="list-unstyled">
+        <div class="treeview hover p-l-10">
+         <input type="checkbox" id="test-Numerator_211">
+         <label for="test-Numerator_211" class="list-header"><strong> Numerator</strong></label>
+         <ul class="code" style="margin-right: 20%; opacity: 1;">
+          <li class="list-unstyled">
+           <div>
+            <ul style="padding-left: 0px;">
+             <li style="padding-left: 0px;" class="list-unstyled">
+              <div>
+               <pre class="cql-definition-body">( exists ( "Four DTaP Vaccinations" )
+		or exists ( "DTaP Numerator Inclusion Conditions" )
+)
+	and ( exists ( "Three Polio Vaccinations" )
+			or exists ( "Polio Numerator Inclusion Conditions" )
+	)
+	and ( exists ( "One MMR Vaccination" )
+			or exists ( "MMR Numerator Inclusion Conditions" )
+			or ( exists ( "Measles Indicators" )
+					and exists ( "Mumps Indicators" )
+					and exists ( "Rubella Indicators" )
+			)
+	)
+	and ( "Has Appropriate Number of HiB Immunizations"
+			or exists ( "HiB Numerator Inclusion Conditions" )
+	)
+	and ( exists ( "Three Hepatitis B Vaccinations" )
+			or exists ( "Hepatitis B Numerator Inclusion Conditions" )
+	)
+	and ( exists ( "One Chicken Pox Vaccination" )
+			or exists ( "Varicella Zoster Numerator Inclusion Conditions" )
+	)
+	and ( exists ( "Four Pneumococcal Conjugate Vaccinations" )
+			or exists ( "Pneumococcal Conjugate Numerator Inclusion Conditions" )
+	)
+	and ( exists ( "One Hepatitis A Vaccinations" )
+			or exists ( "Hepatitis A Numerator Inclusion Conditions" )
+	)
+	and ( exists ( "Rotavirus 2 Dose Vaccinations" )
+			or exists ( "Rotavirus Numerator Inclusion Conditions" )
+			or exists ( "Rotavirus 2 or 3 Dose Vaccinations" )
+			or exists ( "Rotavirus 3 Dose Vaccinations" )
+	)
+	and ( exists ( "Two Influenza Vaccinations" )
+			or exists ( "Influenza Numerator Inclusion Conditions" )
+	)</pre>
+              </div></li>
+            </ul>&nbsp;
+           </div></li>
+         </ul>
+        </div></li>
+      </ul>
+      <ul class="list-unstyled" style="list-style:none;padding-left:0;">
+       <li class="list-unstyled">
+        <div class="treeview hover p-l-10">
+         <input type="checkbox" id="test-One_Chicken_Pox_Vaccination_798">
+         <label for="test-One_Chicken_Pox_Vaccination_798" class="list-header"><strong> One Chicken Pox Vaccination</strong></label>
+         <ul class="code" style="margin-right: 20%; opacity: 1;">
+          <li class="list-unstyled">
+           <div>
+            <ul style="padding-left: 0px;">
+             <li style="padding-left: 0px;" class="list-unstyled">
+              <div>
+               <pre class="cql-definition-body">( ["Immunization, Administered": "Varicella Zoster Vaccine (VZV)"]
+	union ( ["Procedure, Performed": "Varicella Zoster Vaccine (VZV) Administered"] ChickenPoxAdministration
+			return "Immunization, Administered" { authorDatetime: start of ChickenPoxAdministration.relevantPeriod }
+	) ) ChickenPoxVaccination
+	where ( ChickenPoxVaccination.authorDatetime during Interval[Patient.birthDatetime, Patient.birthDatetime + 2 years])</pre>
+              </div></li>
+            </ul>&nbsp;
+           </div></li>
+         </ul>
+        </div></li>
+      </ul>
+      <ul class="list-unstyled" style="list-style:none;padding-left:0;">
+       <li class="list-unstyled">
+        <div class="treeview hover p-l-10">
+         <input type="checkbox" id="test-One_Hepatitis_A_Vaccinations_416">
+         <label for="test-One_Hepatitis_A_Vaccinations_416" class="list-header"><strong> One Hepatitis A Vaccinations</strong></label>
+         <ul class="code" style="margin-right: 20%; opacity: 1;">
+          <li class="list-unstyled">
+           <div>
+            <ul style="padding-left: 0px;">
+             <li style="padding-left: 0px;" class="list-unstyled">
+              <div>
+               <pre class="cql-definition-body">( ["Immunization, Administered": "Hepatitis A Vaccine"]
+	union ( ["Procedure, Performed": "Hepatitis A Vaccine Administered"] HepatitisAAdministration
+			return "Immunization, Administered" { authorDatetime: start of HepatitisAAdministration.relevantPeriod }
+	) ) HepatitisAVaccination
+	where ( HepatitisAVaccination.authorDatetime during Interval[Patient.birthDatetime, Patient.birthDatetime + 2 years])</pre>
+              </div></li>
+            </ul>&nbsp;
+           </div></li>
+         </ul>
+        </div></li>
+      </ul>
+      <ul class="list-unstyled" style="list-style:none;padding-left:0;">
+       <li class="list-unstyled">
+        <div class="treeview hover p-l-10">
+         <input type="checkbox" id="test-One_MMR_Vaccination_780">
+         <label for="test-One_MMR_Vaccination_780" class="list-header"><strong> One MMR Vaccination</strong></label>
+         <ul class="code" style="margin-right: 20%; opacity: 1;">
+          <li class="list-unstyled">
+           <div>
+            <ul style="padding-left: 0px;">
+             <li style="padding-left: 0px;" class="list-unstyled">
+              <div>
+               <pre class="cql-definition-body">( ["Immunization, Administered": "Measles, Mumps and Rubella (MMR) Vaccine"]
+	union ( ["Procedure, Performed": "Measles, Mumps and Rubella (MMR) Vaccine Administered"] MMRAdministration
+			return "Immunization, Administered" { authorDatetime: start of MMRAdministration.relevantPeriod }
+	) ) MMRVaccination
+	where ( MMRVaccination.authorDatetime during Interval[Patient.birthDatetime, Patient.birthDatetime + 2 years])</pre>
+              </div></li>
+            </ul>&nbsp;
+           </div></li>
+         </ul>
+        </div></li>
+      </ul>
+      <ul class="list-unstyled" style="list-style:none;padding-left:0;">
+       <li class="list-unstyled">
+        <div class="treeview hover p-l-10">
+         <input type="checkbox" id="test-Pneumococcal_Conjugate_Immunizations_or_Procedures_816">
+         <label for="test-Pneumococcal_Conjugate_Immunizations_or_Procedures_816" class="list-header"><strong> Pneumococcal Conjugate Immunizations or Procedures</strong></label>
+         <ul class="code" style="margin-right: 20%; opacity: 1;">
+          <li class="list-unstyled">
+           <div>
+            <ul style="padding-left: 0px;">
+             <li style="padding-left: 0px;" class="list-unstyled">
+              <div>
+               <pre class="cql-definition-body">( ["Immunization, Administered": "Pneumococcal Conjugate Vaccine"]
+	union ( ["Procedure, Performed": "Pneumococcal Conjugate Vaccine Administered"] PneumococcalAdministration
+			return "Immunization, Administered" { authorDatetime: start of PneumococcalAdministration.relevantPeriod }
+	) ) PneumococcalVaccination
+	where ( PneumococcalVaccination.authorDatetime during Interval[Patient.birthDatetime + 42 days, Patient.birthDatetime + 2 years])</pre>
+              </div></li>
+            </ul>&nbsp;
+           </div></li>
+         </ul>
+        </div></li>
+      </ul>
+      <ul class="list-unstyled" style="list-style:none;padding-left:0;">
+       <li class="list-unstyled">
+        <div class="treeview hover p-l-10">
+         <input type="checkbox" id="test-Pneumococcal_Conjugate_Numerator_Inclusion_Conditions_263">
+         <label for="test-Pneumococcal_Conjugate_Numerator_Inclusion_Conditions_263" class="list-header"><strong> Pneumococcal Conjugate Numerator Inclusion Conditions</strong></label>
+         <ul class="code" style="margin-right: 20%; opacity: 1;">
+          <li class="list-unstyled">
+           <div>
+            <ul style="padding-left: 0px;">
+             <li style="padding-left: 0px;" class="list-unstyled">
+              <div>
+               <pre class="cql-definition-body">["Diagnosis": "Pneumococcal vaccine adverse reaction (disorder)"] PneumococcalReaction
+	where ( PneumococcalReaction.authorDatetime during Interval[Patient.birthDatetime, Patient.birthDatetime + 2 years])</pre>
+              </div></li>
+            </ul>&nbsp;
+           </div></li>
+         </ul>
+        </div></li>
+      </ul>
+      <ul class="list-unstyled" style="list-style:none;padding-left:0;">
+       <li class="list-unstyled">
+        <div class="treeview hover p-l-10">
+         <input type="checkbox" id="test-Polio_Immunizations_or_Procedures_696">
+         <label for="test-Polio_Immunizations_or_Procedures_696" class="list-header"><strong> Polio Immunizations or Procedures</strong></label>
+         <ul class="code" style="margin-right: 20%; opacity: 1;">
+          <li class="list-unstyled">
+           <div>
+            <ul style="padding-left: 0px;">
+             <li style="padding-left: 0px;" class="list-unstyled">
+              <div>
+               <pre class="cql-definition-body">( ["Immunization, Administered": "Inactivated Polio Vaccine (IPV)"]
+	union ( ["Procedure, Performed": "Inactivated Polio Vaccine (IPV) Administered"] PolioAdministration
+			return "Immunization, Administered" { authorDatetime: start of PolioAdministration.relevantPeriod }
+	) ) PolioVaccination
+	where ( PolioVaccination.authorDatetime during Interval[Patient.birthDatetime + 42 days, Patient.birthDatetime + 2 years])</pre>
+              </div></li>
+            </ul>&nbsp;
+           </div></li>
+         </ul>
+        </div></li>
+      </ul>
+      <ul class="list-unstyled" style="list-style:none;padding-left:0;">
+       <li class="list-unstyled">
+        <div class="treeview hover p-l-10">
+         <input type="checkbox" id="test-Polio_Numerator_Inclusion_Conditions_340">
+         <label for="test-Polio_Numerator_Inclusion_Conditions_340" class="list-header"><strong> Polio Numerator Inclusion Conditions</strong></label>
+         <ul class="code" style="margin-right: 20%; opacity: 1;">
+          <li class="list-unstyled">
+           <div>
+            <ul style="padding-left: 0px;">
+             <li style="padding-left: 0px;" class="list-unstyled">
+              <div>
+               <pre class="cql-definition-body">( ["Diagnosis": "Poliomyelitis vaccine adverse reaction (disorder)"]
+	union ["Diagnosis": "Streptomycin adverse reaction (disorder)"]
+	union ["Diagnosis": "Polymyxin B adverse reaction (disorder)"]
+	union ["Diagnosis": "Neomycin adverse reaction (disorder)"] ) PolioConditions
+	where ( PolioConditions.authorDatetime during Interval[Patient.birthDatetime, Patient.birthDatetime + 2 years])</pre>
+              </div></li>
+            </ul>&nbsp;
+           </div></li>
+         </ul>
+        </div></li>
+      </ul>
+      <ul class="list-unstyled" style="list-style:none;padding-left:0;">
+       <li class="list-unstyled">
+        <div class="treeview hover p-l-10">
+         <input type="checkbox" id="test-Qualifying_Encounter_57">
+         <label for="test-Qualifying_Encounter_57" class="list-header"><strong> Qualifying Encounter</strong></label>
+         <ul class="code" style="margin-right: 20%; opacity: 1;">
+          <li class="list-unstyled">
+           <div>
+            <ul style="padding-left: 0px;">
+             <li style="padding-left: 0px;" class="list-unstyled">
+              <div>
+               <pre class="cql-definition-body">( ["Encounter, Performed": "Office Visit"]
+	union ["Encounter, Performed": "Home Healthcare Services"]
+	union ["Encounter, Performed": "Preventive Care, Established Office Visit, 0 to 17"]
+	union ["Encounter, Performed": "Preventive Care Services, Initial Office Visit, 0 to 17"] ) ValidEncounter
+	where ValidEncounter.relevantPeriod during "Measurement Period"</pre>
+              </div></li>
+            </ul>&nbsp;
+           </div></li>
+         </ul>
+        </div></li>
+      </ul>
+      <ul class="list-unstyled" style="list-style:none;padding-left:0;">
+       <li class="list-unstyled">
+        <div class="treeview hover p-l-10">
+         <input type="checkbox" id="test-Rotavirus_2_Dose_Immunizations_or_Procedures_221">
+         <label for="test-Rotavirus_2_Dose_Immunizations_or_Procedures_221" class="list-header"><strong> Rotavirus 2 Dose Immunizations or Procedures</strong></label>
+         <ul class="code" style="margin-right: 20%; opacity: 1;">
+          <li class="list-unstyled">
+           <div>
+            <ul style="padding-left: 0px;">
+             <li style="padding-left: 0px;" class="list-unstyled">
+              <div>
+               <pre class="cql-definition-body">( ["Immunization, Administered": "rotavirus, live, monovalent vaccine"]
+	union ( ["Procedure, Performed": "Rotavirus Vaccine (2 dose schedule) Administered"] Rotavirus2Administration
+			return "Immunization, Administered" { authorDatetime: start of Rotavirus2Administration.relevantPeriod }
+	) ) TwoDoseRotavirus
+	where ( TwoDoseRotavirus.authorDatetime during Interval[Patient.birthDatetime + 42 days, Patient.birthDatetime + 2 years])</pre>
+              </div></li>
+            </ul>&nbsp;
+           </div></li>
+         </ul>
+        </div></li>
+      </ul>
+      <ul class="list-unstyled" style="list-style:none;padding-left:0;">
+       <li class="list-unstyled">
+        <div class="treeview hover p-l-10">
+         <input type="checkbox" id="test-Rotavirus_2_Dose_Vaccination_Followed_by_Two_Rotavirus_3_Dose_Vaccinations_535">
+         <label for="test-Rotavirus_2_Dose_Vaccination_Followed_by_Two_Rotavirus_3_Dose_Vaccinations_535" class="list-header"><strong> Rotavirus 2 Dose Vaccination Followed by Two Rotavirus 3 Dose Vaccinations</strong></label>
+         <ul class="code" style="margin-right: 20%; opacity: 1;">
+          <li class="list-unstyled">
+           <div>
+            <ul style="padding-left: 0px;">
+             <li style="padding-left: 0px;" class="list-unstyled">
+              <div>
+               <pre class="cql-definition-body">from
+	"Rotavirus 2 Dose Immunizations or Procedures" Rotavirus233Vaccination1,
+	"Rotavirus 3 Dose Immunizations or Procedures" Rotavirus233Vaccination2,
+	"Rotavirus 3 Dose Immunizations or Procedures" Rotavirus233Vaccination3
+	where Rotavirus233Vaccination2.authorDatetime 1 day or more after day of Rotavirus233Vaccination1.authorDatetime
+		and Rotavirus233Vaccination3.authorDatetime 1 day or more after day of Rotavirus233Vaccination2.authorDatetime
+	return Rotavirus233Vaccination1</pre>
+              </div></li>
+            </ul>&nbsp;
+           </div></li>
+         </ul>
+        </div></li>
+      </ul>
+      <ul class="list-unstyled" style="list-style:none;padding-left:0;">
+       <li class="list-unstyled">
+        <div class="treeview hover p-l-10">
+         <input type="checkbox" id="test-Rotavirus_2_Dose_Vaccinations_775">
+         <label for="test-Rotavirus_2_Dose_Vaccinations_775" class="list-header"><strong> Rotavirus 2 Dose Vaccinations</strong></label>
+         <ul class="code" style="margin-right: 20%; opacity: 1;">
+          <li class="list-unstyled">
+           <div>
+            <ul style="padding-left: 0px;">
+             <li style="padding-left: 0px;" class="list-unstyled">
+              <div>
+               <pre class="cql-definition-body">from
+	"Rotavirus 2 Dose Immunizations or Procedures" Rotavirus2Vaccination1,
+	"Rotavirus 2 Dose Immunizations or Procedures" Rotavirus2Vaccination2
+	where Rotavirus2Vaccination2.authorDatetime 1 day or more after day of Rotavirus2Vaccination1.authorDatetime
+	return Rotavirus2Vaccination1</pre>
+              </div></li>
+            </ul>&nbsp;
+           </div></li>
+         </ul>
+        </div></li>
+      </ul>
+      <ul class="list-unstyled" style="list-style:none;padding-left:0;">
+       <li class="list-unstyled">
+        <div class="treeview hover p-l-10">
+         <input type="checkbox" id="test-Rotavirus_2_or_3_Dose_Vaccinations_82">
+         <label for="test-Rotavirus_2_or_3_Dose_Vaccinations_82" class="list-header"><strong> Rotavirus 2 or 3 Dose Vaccinations</strong></label>
+         <ul class="code" style="margin-right: 20%; opacity: 1;">
+          <li class="list-unstyled">
+           <div>
+            <ul style="padding-left: 0px;">
+             <li style="padding-left: 0px;" class="list-unstyled">
+              <div>
+               <pre class="cql-definition-body">( "Rotavirus 2 Dose Vaccination Followed by Two Rotavirus 3 Dose Vaccinations"
+		union "Rotavirus 3 Dose Vaccination Followed by A Rotavirus 2 Dose Vaccination and A Rotavirus 3 Dose Vaccination"
+		union "Rotavirus 3 Dose Vaccinations Followed by One Rotavirus 2 Dose Vaccination"
+)</pre>
+              </div></li>
+            </ul>&nbsp;
+           </div></li>
+         </ul>
+        </div></li>
+      </ul>
+      <ul class="list-unstyled" style="list-style:none;padding-left:0;">
+       <li class="list-unstyled">
+        <div class="treeview hover p-l-10">
+         <input type="checkbox" id="test-Rotavirus_3_Dose_Immunizations_or_Procedures_786">
+         <label for="test-Rotavirus_3_Dose_Immunizations_or_Procedures_786" class="list-header"><strong> Rotavirus 3 Dose Immunizations or Procedures</strong></label>
+         <ul class="code" style="margin-right: 20%; opacity: 1;">
+          <li class="list-unstyled">
+           <div>
+            <ul style="padding-left: 0px;">
+             <li style="padding-left: 0px;" class="list-unstyled">
+              <div>
+               <pre class="cql-definition-body">( ["Immunization, Administered": "Rotavirus Vaccine (3 dose schedule)"]
+	union ( ["Procedure, Performed": "Rotavirus Vaccine (3 dose schedule) Administered"] Rotavirus3Administration
+			return "Immunization, Administered" { authorDatetime: start of Rotavirus3Administration.relevantPeriod }
+	) ) ThreeDoseRotavirus
+	where ( ThreeDoseRotavirus.authorDatetime during Interval[Patient.birthDatetime + 42 days, Patient.birthDatetime + 2 years])</pre>
+              </div></li>
+            </ul>&nbsp;
+           </div></li>
+         </ul>
+        </div></li>
+      </ul>
+      <ul class="list-unstyled" style="list-style:none;padding-left:0;">
+       <li class="list-unstyled">
+        <div class="treeview hover p-l-10">
+         <input type="checkbox" id="test-Rotavirus_3_Dose_Vaccination_Followed_by_A_Rotavirus_2_Dose_Vaccination_and_A_Rotavirus_3_Dose_Vaccination_946">
+         <label for="test-Rotavirus_3_Dose_Vaccination_Followed_by_A_Rotavirus_2_Dose_Vaccination_and_A_Rotavirus_3_Dose_Vaccination_946" class="list-header"><strong> Rotavirus 3 Dose Vaccination Followed by A Rotavirus 2 Dose Vaccination and A Rotavirus 3 Dose Vaccination</strong></label>
+         <ul class="code" style="margin-right: 20%; opacity: 1;">
+          <li class="list-unstyled">
+           <div>
+            <ul style="padding-left: 0px;">
+             <li style="padding-left: 0px;" class="list-unstyled">
+              <div>
+               <pre class="cql-definition-body">from
+	"Rotavirus 3 Dose Immunizations or Procedures" Rotavirus323Vaccination1,
+	"Rotavirus 2 Dose Immunizations or Procedures" Rotavirus323Vaccination2,
+	"Rotavirus 3 Dose Immunizations or Procedures" Rotavirus323Vaccination3
+	where Rotavirus323Vaccination2.authorDatetime 1 day or more after day of Rotavirus323Vaccination1.authorDatetime
+		and Rotavirus323Vaccination3.authorDatetime 1 day or more after day of Rotavirus323Vaccination2.authorDatetime
+	return Rotavirus323Vaccination1</pre>
+              </div></li>
+            </ul>&nbsp;
+           </div></li>
+         </ul>
+        </div></li>
+      </ul>
+      <ul class="list-unstyled" style="list-style:none;padding-left:0;">
+       <li class="list-unstyled">
+        <div class="treeview hover p-l-10">
+         <input type="checkbox" id="test-Rotavirus_3_Dose_Vaccinations_731">
+         <label for="test-Rotavirus_3_Dose_Vaccinations_731" class="list-header"><strong> Rotavirus 3 Dose Vaccinations</strong></label>
+         <ul class="code" style="margin-right: 20%; opacity: 1;">
+          <li class="list-unstyled">
+           <div>
+            <ul style="padding-left: 0px;">
+             <li style="padding-left: 0px;" class="list-unstyled">
+              <div>
+               <pre class="cql-definition-body">from
+	"Rotavirus 3 Dose Immunizations or Procedures" Rotavirus3Vaccination1,
+	"Rotavirus 3 Dose Immunizations or Procedures" Rotavirus3Vaccination2,
+	"Rotavirus 3 Dose Immunizations or Procedures" Rotavirus3Vaccination3
+	where Rotavirus3Vaccination2.authorDatetime 1 day or more after day of Rotavirus3Vaccination1.authorDatetime
+		and Rotavirus3Vaccination3.authorDatetime 1 day or more after day of Rotavirus3Vaccination2.authorDatetime
+	return Rotavirus3Vaccination1</pre>
+              </div></li>
+            </ul>&nbsp;
+           </div></li>
+         </ul>
+        </div></li>
+      </ul>
+      <ul class="list-unstyled" style="list-style:none;padding-left:0;">
+       <li class="list-unstyled">
+        <div class="treeview hover p-l-10">
+         <input type="checkbox" id="test-Rotavirus_3_Dose_Vaccinations_Followed_by_One_Rotavirus_2_Dose_Vaccination_176">
+         <label for="test-Rotavirus_3_Dose_Vaccinations_Followed_by_One_Rotavirus_2_Dose_Vaccination_176" class="list-header"><strong> Rotavirus 3 Dose Vaccinations Followed by One Rotavirus 2 Dose Vaccination</strong></label>
+         <ul class="code" style="margin-right: 20%; opacity: 1;">
+          <li class="list-unstyled">
+           <div>
+            <ul style="padding-left: 0px;">
+             <li style="padding-left: 0px;" class="list-unstyled">
+              <div>
+               <pre class="cql-definition-body">from
+	"Rotavirus 3 Dose Immunizations or Procedures" Rotavirus332Vaccination1,
+	"Rotavirus 3 Dose Immunizations or Procedures" Rotavirus332Vaccination2,
+	"Rotavirus 2 Dose Immunizations or Procedures" Rotavirus332Vaccination3
+	where Rotavirus332Vaccination2.authorDatetime 1 day or more after day of Rotavirus332Vaccination1.authorDatetime
+		and Rotavirus332Vaccination3.authorDatetime 1 day or more after day of Rotavirus332Vaccination2.authorDatetime
+	return Rotavirus332Vaccination1</pre>
+              </div></li>
+            </ul>&nbsp;
+           </div></li>
+         </ul>
+        </div></li>
+      </ul>
+      <ul class="list-unstyled" style="list-style:none;padding-left:0;">
+       <li class="list-unstyled">
+        <div class="treeview hover p-l-10">
+         <input type="checkbox" id="test-Rotavirus_Numerator_Inclusion_Conditions_689">
+         <label for="test-Rotavirus_Numerator_Inclusion_Conditions_689" class="list-header"><strong> Rotavirus Numerator Inclusion Conditions</strong></label>
+         <ul class="code" style="margin-right: 20%; opacity: 1;">
+          <li class="list-unstyled">
+           <div>
+            <ul style="padding-left: 0px;">
+             <li style="padding-left: 0px;" class="list-unstyled">
+              <div>
+               <pre class="cql-definition-body">( ( ["Diagnosis": "Anaphylaxis due to rotavirus vaccine (disorder)"]
+		union ["Diagnosis": "Severe Combined Immunodeficiency"]
+		union ["Diagnosis": "Intussusception"] ) RotavirusConditions
+		where ( RotavirusConditions.authorDatetime during Interval[Patient.birthDatetime, Patient.birthDatetime + 2 years])
+)</pre>
+              </div></li>
+            </ul>&nbsp;
+           </div></li>
+         </ul>
+        </div></li>
+      </ul>
+      <ul class="list-unstyled" style="list-style:none;padding-left:0;">
+       <li class="list-unstyled">
+        <div class="treeview hover p-l-10">
+         <input type="checkbox" id="test-Rubella_Indicators_788">
+         <label for="test-Rubella_Indicators_788" class="list-header"><strong> Rubella Indicators</strong></label>
+         <ul class="code" style="margin-right: 20%; opacity: 1;">
+          <li class="list-unstyled">
+           <div>
+            <ul style="padding-left: 0px;">
+             <li style="padding-left: 0px;" class="list-unstyled">
+              <div>
+               <pre class="cql-definition-body">( ( ["Laboratory Test, Performed": "Rubella Antibody Test (IgG Antibody Titer)"] RubellaTiter
+		where RubellaTiter.result &gt;= 1.10
+)
+	union ( ["Laboratory Test, Performed": "Rubella Antibody Test (IgG Antibody presence)"] RubellaIgGPresence
+			where RubellaIgGPresence.result as Code in "Positive Finding"
+	)
+	union ( ["Diagnosis": "Rubella"] RubellaDiagnosis
+			return "Laboratory Test, Performed" { authorDatetime: start of RubellaDiagnosis.prevalencePeriod }
+	) ) Rubella
+	where ( Rubella.authorDatetime during Interval[Patient.birthDatetime, Patient.birthDatetime + 2 years])</pre>
+              </div></li>
+            </ul>&nbsp;
+           </div></li>
+         </ul>
+        </div></li>
+      </ul>
+      <ul class="list-unstyled" style="list-style:none;padding-left:0;">
+       <li class="list-unstyled">
+        <div class="treeview hover p-l-10">
+         <input type="checkbox" id="test-SDE_Ethnicity_77">
+         <label for="test-SDE_Ethnicity_77" class="list-header"><strong> SDE Ethnicity</strong></label>
+         <ul class="code" style="margin-right: 20%; opacity: 1;">
+          <li class="list-unstyled">
+           <div>
+            <ul style="padding-left: 0px;">
+             <li style="padding-left: 0px;" class="list-unstyled">
+              <div>
+               <pre class="cql-definition-body">["Patient Characteristic Ethnicity": "Ethnicity"]</pre>
+              </div></li>
+            </ul>&nbsp;
+           </div></li>
+         </ul>
+        </div></li>
+      </ul>
+      <ul class="list-unstyled" style="list-style:none;padding-left:0;">
+       <li class="list-unstyled">
+        <div class="treeview hover p-l-10">
+         <input type="checkbox" id="test-SDE_Payer_539">
+         <label for="test-SDE_Payer_539" class="list-header"><strong> SDE Payer</strong></label>
+         <ul class="code" style="margin-right: 20%; opacity: 1;">
+          <li class="list-unstyled">
+           <div>
+            <ul style="padding-left: 0px;">
+             <li style="padding-left: 0px;" class="list-unstyled">
+              <div>
+               <pre class="cql-definition-body">["Patient Characteristic Payer": "Payer"]</pre>
+              </div></li>
+            </ul>&nbsp;
+           </div></li>
+         </ul>
+        </div></li>
+      </ul>
+      <ul class="list-unstyled" style="list-style:none;padding-left:0;">
+       <li class="list-unstyled">
+        <div class="treeview hover p-l-10">
+         <input type="checkbox" id="test-SDE_Race_819">
+         <label for="test-SDE_Race_819" class="list-header"><strong> SDE Race</strong></label>
+         <ul class="code" style="margin-right: 20%; opacity: 1;">
+          <li class="list-unstyled">
+           <div>
+            <ul style="padding-left: 0px;">
+             <li style="padding-left: 0px;" class="list-unstyled">
+              <div>
+               <pre class="cql-definition-body">["Patient Characteristic Race": "Race"]</pre>
+              </div></li>
+            </ul>&nbsp;
+           </div></li>
+         </ul>
+        </div></li>
+      </ul>
+      <ul class="list-unstyled" style="list-style:none;padding-left:0;">
+       <li class="list-unstyled">
+        <div class="treeview hover p-l-10">
+         <input type="checkbox" id="test-SDE_Sex_32">
+         <label for="test-SDE_Sex_32" class="list-header"><strong> SDE Sex</strong></label>
+         <ul class="code" style="margin-right: 20%; opacity: 1;">
+          <li class="list-unstyled">
+           <div>
+            <ul style="padding-left: 0px;">
+             <li style="padding-left: 0px;" class="list-unstyled">
+              <div>
+               <pre class="cql-definition-body">["Patient Characteristic Sex": "ONC Administrative Sex"] </pre>
+              </div></li>
+            </ul>&nbsp;
+           </div></li>
+         </ul>
+        </div></li>
+      </ul>
+      <ul class="list-unstyled" style="list-style:none;padding-left:0;">
+       <li class="list-unstyled">
+        <div class="treeview hover p-l-10">
+         <input type="checkbox" id="test-Three_Hepatitis_B_Vaccinations_170">
+         <label for="test-Three_Hepatitis_B_Vaccinations_170" class="list-header"><strong> Three Hepatitis B Vaccinations</strong></label>
+         <ul class="code" style="margin-right: 20%; opacity: 1;">
+          <li class="list-unstyled">
+           <div>
+            <ul style="padding-left: 0px;">
+             <li style="padding-left: 0px;" class="list-unstyled">
+              <div>
+               <pre class="cql-definition-body">from
+	"Hepatitis B Immunizations or Procedures" HepatitisBVaccination1,
+	"Hepatitis B Immunizations or Procedures" HepatitisBVaccination2,
+	"Hepatitis B Immunizations or Procedures" HepatitisBVaccination3
+	where HepatitisBVaccination2.authorDatetime 1 day or more after day of HepatitisBVaccination1.authorDatetime
+		and HepatitisBVaccination3.authorDatetime 1 day or more after day of HepatitisBVaccination2.authorDatetime
+	return HepatitisBVaccination1</pre>
+              </div></li>
+            </ul>&nbsp;
+           </div></li>
+         </ul>
+        </div></li>
+      </ul>
+      <ul class="list-unstyled" style="list-style:none;padding-left:0;">
+       <li class="list-unstyled">
+        <div class="treeview hover p-l-10">
+         <input type="checkbox" id="test-Three_Polio_Vaccinations_263">
+         <label for="test-Three_Polio_Vaccinations_263" class="list-header"><strong> Three Polio Vaccinations</strong></label>
+         <ul class="code" style="margin-right: 20%; opacity: 1;">
+          <li class="list-unstyled">
+           <div>
+            <ul style="padding-left: 0px;">
+             <li style="padding-left: 0px;" class="list-unstyled">
+              <div>
+               <pre class="cql-definition-body">from
+	"Polio Immunizations or Procedures" PolioVaccination1,
+	"Polio Immunizations or Procedures" PolioVaccination2,
+	"Polio Immunizations or Procedures" PolioVaccination3
+	where PolioVaccination2.authorDatetime 1 day or more after day of PolioVaccination1.authorDatetime
+		and PolioVaccination3.authorDatetime 1 day or more after day of PolioVaccination2.authorDatetime
+	return PolioVaccination1</pre>
+              </div></li>
+            </ul>&nbsp;
+           </div></li>
+         </ul>
+        </div></li>
+      </ul>
+      <ul class="list-unstyled" style="list-style:none;padding-left:0;">
+       <li class="list-unstyled">
+        <div class="treeview hover p-l-10">
+         <input type="checkbox" id="test-Two_Influenza_Vaccinations_385">
+         <label for="test-Two_Influenza_Vaccinations_385" class="list-header"><strong> Two Influenza Vaccinations</strong></label>
+         <ul class="code" style="margin-right: 20%; opacity: 1;">
+          <li class="list-unstyled">
+           <div>
+            <ul style="padding-left: 0px;">
+             <li style="padding-left: 0px;" class="list-unstyled">
+              <div>
+               <pre class="cql-definition-body">from
+	"Influenza Immunizations or Procedures" FluVaccination1,
+	"Influenza Immunizations or Procedures" FluVaccination2
+	where FluVaccination2.authorDatetime 1 day or more after day of FluVaccination1.authorDatetime
+	return FluVaccination1</pre>
+              </div></li>
+            </ul>&nbsp;
+           </div></li>
+         </ul>
+        </div></li>
+      </ul>
+      <ul class="list-unstyled" style="list-style:none;padding-left:0;">
+       <li class="list-unstyled">
+        <div class="treeview hover p-l-10">
+         <input type="checkbox" id="test-Varicella_Zoster_Numerator_Inclusion_Conditions_143">
+         <label for="test-Varicella_Zoster_Numerator_Inclusion_Conditions_143" class="list-header"><strong> Varicella Zoster Numerator Inclusion Conditions</strong></label>
+         <ul class="code" style="margin-right: 20%; opacity: 1;">
+          <li class="list-unstyled">
+           <div>
+            <ul style="padding-left: 0px;">
+             <li style="padding-left: 0px;" class="list-unstyled">
+              <div>
+               <pre class="cql-definition-body">( ( ["Laboratory Test, Performed": "Varicella Zoster Antibody Test (IgG Antibody Titer)"] ChickenPoxTiter
+		where ChickenPoxTiter.result &gt;= 1.10
+)
+	union ( ["Laboratory Test, Performed": "Varicella Zoster Antibody Test (IgG Antibody Presence)"] ChickenPoxIgGPresence
+			where ChickenPoxIgGPresence.result as Code in "Positive Finding"
+	)
+	union ( ["Diagnosis": "Disorders of the Immune System"] ImmuneDisorder
+			return "Laboratory Test, Performed" { authorDatetime: start of ImmuneDisorder.prevalencePeriod }
+	)
+	union ( ["Diagnosis": "HIV"] HIV
+			return "Laboratory Test, Performed" { authorDatetime: start of HIV.prevalencePeriod }
+	)
+	union ( ["Diagnosis": "Malignant Neoplasm of Lymphatic and Hematopoietic Tissue"] LymphaticMalignantNeoplasm
+			return "Laboratory Test, Performed" { authorDatetime: start of LymphaticMalignantNeoplasm.prevalencePeriod }
+	)
+	union ( ["Diagnosis": "Neomycin adverse reaction (disorder)"] NeomycinReaction
+			return "Laboratory Test, Performed" { authorDatetime: start of NeomycinReaction.prevalencePeriod }
+	)
+	union ( ["Diagnosis": "Varicella Zoster"] VaricellaZoster
+			return "Laboratory Test, Performed" { authorDatetime: start of VaricellaZoster.prevalencePeriod }
+	) ) VaricellaZosterConditions
+	where ( VaricellaZosterConditions.authorDatetime during Interval[Patient.birthDatetime, Patient.birthDatetime + 2 years])</pre>
+              </div></li>
+            </ul>&nbsp;
+           </div></li>
+         </ul>
+        </div></li>
+      </ul>
+     </div></li>
+   </ul>
+  </div>
+  <h3><a name="d1e650" href="#toc">Functions</a></h3>
+  <div>
+   <ul style="list-style:none;padding-left: 10px;">
+    <li class="list-unstyled" style="list-style:none;">
+     <div>
+      <ul class="list-unstyled" style="list-style:none;padding-left:0;">
+       <li class="list-unstyled">
+        <div class="treeview hover p-l-10">
+         <input type="checkbox" id="test-Global.CalendarAgeInYearsAt_368">
+         <label for="test-Global.CalendarAgeInYearsAt_368" class="list-header"><strong> Global.CalendarAgeInYearsAt(BirthDateTime DateTime, AsOf DateTime)</strong></label>
+         <ul class="code" style="margin-right: 20%; opacity: 1;">
+          <li class="list-unstyled">
+           <div>
+            <ul style="padding-left: 0px;">
+             <li style="padding-left: 0px;" class="list-unstyled">
+              <div>
+               <pre class="cql-definition-body">years between ToDate(BirthDateTime)and ToDate(AsOf)</pre>
+              </div></li>
+            </ul>&nbsp;
+           </div></li>
+         </ul>
+        </div></li>
+      </ul>
+      <ul class="list-unstyled" style="list-style:none;padding-left:0;">
+       <li class="list-unstyled">
+        <div class="treeview hover p-l-10">
+         <input type="checkbox" id="test-Global.ToDate_548">
+         <label for="test-Global.ToDate_548" class="list-header"><strong> Global.ToDate(Value DateTime)</strong></label>
+         <ul class="code" style="margin-right: 20%; opacity: 1;">
+          <li class="list-unstyled">
+           <div>
+            <ul style="padding-left: 0px;">
+             <li style="padding-left: 0px;" class="list-unstyled">
+              <div>
+               <pre class="cql-definition-body">DateTime(year from Value, month from Value, day from Value, 0, 0, 0, 0, timezone from Value)</pre>
+              </div></li>
+            </ul>&nbsp;
+           </div></li>
+         </ul>
+        </div></li>
+      </ul>
+     </div></li>
+   </ul>
+  </div>
+  <h3><a name="d1e555" href="#toc">Terminology</a></h3>
+  <div>
+   <ul style="padding-left: 50px;">
+    <li style="width:80%">code "Anaphylaxis due to Haemophilus influenzae type b vaccine (disorder)" ("SNOMEDCT Code (433621000124101)")</li>
+    <li style="width:80%">code "Anaphylaxis due to Hepatitis B vaccine (disorder)" ("SNOMEDCT Code (428321000124101)")</li>
+    <li style="width:80%">code "Anaphylaxis due to rotavirus vaccine (disorder)" ("SNOMEDCT Code (428331000124103)")</li>
+    <li style="width:80%">code "Birth date" ("LOINC Code (21112-8)")</li>
+    <li style="width:80%">code "Discharge to healthcare facility for hospice care (procedure)" ("SNOMEDCT Code (428371000124100)")</li>
+    <li style="width:80%">code "Discharge to home for hospice care (procedure)" ("SNOMEDCT Code (428361000124107)")</li>
+    <li style="width:80%">code "Influenza virus vaccine adverse reaction (disorder)" ("SNOMEDCT Code (420113004)")</li>
+    <li style="width:80%">code "Neomycin adverse reaction (disorder)" ("SNOMEDCT Code (292927007)")</li>
+    <li style="width:80%">code "Pneumococcal vaccine adverse reaction (disorder)" ("SNOMEDCT Code (293116002)")</li>
+    <li style="width:80%">code "Poliomyelitis vaccine adverse reaction (disorder)" ("SNOMEDCT Code (293117006)")</li>
+    <li style="width:80%">code "Polymyxin B adverse reaction (disorder)" ("SNOMEDCT Code (292992006)")</li>
+    <li style="width:80%">code "rotavirus, live, monovalent vaccine" ("CVX Code (119)")</li>
+    <li style="width:80%">code "Streptomycin adverse reaction (disorder)" ("SNOMEDCT Code (292925004)")</li>
+    <li>valueset "Anaphylactic Reaction to Common Baker's Yeast" (2.16.840.1.113883.3.464.1003.199.12.1032)</li>
+    <li>valueset "Anaphylactic Reaction to DTaP Vaccine" (2.16.840.1.113883.3.464.1003.199.12.1031)</li>
+    <li>valueset "Anaphylactic Reaction to Hepatitis A Vaccine" (2.16.840.1.113883.3.464.1003.199.12.1026)</li>
+    <li>valueset "Anti Hepatitis A IgG Antigen Test" (2.16.840.1.113883.3.464.1003.198.12.1033)</li>
+    <li>valueset "Anti Hepatitis B Virus Surface Ab" (2.16.840.1.113883.3.464.1003.198.12.1073)</li>
+    <li>valueset "Disorders of the Immune System" (2.16.840.1.113883.3.464.1003.120.12.1001)</li>
+    <li>valueset "DTaP Vaccine Administered" (2.16.840.1.113883.3.464.1003.110.12.1022)</li>
+    <li>valueset "DTaP Vaccine" (2.16.840.1.113883.3.464.1003.196.12.1214)</li>
+    <li>valueset "Encephalopathy due to Childhood Vaccination" (2.16.840.1.113883.3.464.1003.114.12.1007)</li>
+    <li>valueset "Encounter Inpatient" (2.16.840.1.113883.3.666.5.307)</li>
+    <li>valueset "Ethnicity" (2.16.840.1.114222.4.11.837)</li>
+    <li>valueset "Hepatitis A Vaccine Administered" (2.16.840.1.113883.3.464.1003.110.12.1041)</li>
+    <li>valueset "Hepatitis A Vaccine" (2.16.840.1.113883.3.464.1003.196.12.1215)</li>
+    <li>valueset "Hepatitis A" (2.16.840.1.113883.3.464.1003.110.12.1024)</li>
+    <li>valueset "Hepatitis B Vaccine Administered" (2.16.840.1.113883.3.464.1003.110.12.1042)</li>
+    <li>valueset "Hepatitis B Vaccine" (2.16.840.1.113883.3.464.1003.196.12.1216)</li>
+    <li>valueset "Hepatitis B" (2.16.840.1.113883.3.464.1003.110.12.1025)</li>
+    <li>valueset "HiB Vaccine (3 dose schedule) Administered" (2.16.840.1.113883.3.464.1003.110.12.1084)</li>
+    <li>valueset "HiB Vaccine (3 dose schedule)" (2.16.840.1.113883.3.464.1003.110.12.1083)</li>
+    <li>valueset "HiB Vaccine (4 dose schedule) Administered" (2.16.840.1.113883.3.464.1003.110.12.1086)</li>
+    <li>valueset "HiB Vaccine (4 dose schedule)" (2.16.840.1.113883.3.464.1003.110.12.1085)</li>
+    <li>valueset "HIV" (2.16.840.1.113883.3.464.1003.120.12.1003)</li>
+    <li>valueset "Home Healthcare Services" (2.16.840.1.113883.3.464.1003.101.12.1016)</li>
+    <li>valueset "Hospice care ambulatory" (2.16.840.1.113762.1.4.1108.15)</li>
+    <li>valueset "Inactivated Polio Vaccine (IPV) Administered" (2.16.840.1.113883.3.464.1003.110.12.1045)</li>
+    <li>valueset "Inactivated Polio Vaccine (IPV)" (2.16.840.1.113883.3.464.1003.196.12.1219)</li>
+    <li>valueset "Influenza Vaccine Administered" (2.16.840.1.113883.3.464.1003.110.12.1044)</li>
+    <li>valueset "Influenza Vaccine" (2.16.840.1.113883.3.464.1003.196.12.1218)</li>
+    <li>valueset "Intussusception" (2.16.840.1.113883.3.464.1003.199.12.1056)</li>
+    <li>valueset "Malignant Neoplasm of Lymphatic and Hematopoietic Tissue" (2.16.840.1.113883.3.464.1003.108.12.1009)</li>
+    <li>valueset "Measles Antibody Test (IgG Antibody presence)" (2.16.840.1.113883.3.464.1003.198.12.1060)</li>
+    <li>valueset "Measles Antibody Test (IgG Antibody Titer)" (2.16.840.1.113883.3.464.1003.198.12.1059)</li>
+    <li>valueset "Measles" (2.16.840.1.113883.3.464.1003.110.12.1053)</li>
+    <li>valueset "Measles, Mumps and Rubella (MMR) Vaccine Administered" (2.16.840.1.113883.3.464.1003.110.12.1031)</li>
+    <li>valueset "Measles, Mumps and Rubella (MMR) Vaccine" (2.16.840.1.113883.3.464.1003.196.12.1224)</li>
+    <li>valueset "Mumps Antibody Test (IgG Antibody presence)" (2.16.840.1.113883.3.464.1003.198.12.1062)</li>
+    <li>valueset "Mumps Antibody Test (IgG Antibody Titer)" (2.16.840.1.113883.3.464.1003.198.12.1061)</li>
+    <li>valueset "Mumps" (2.16.840.1.113883.3.464.1003.110.12.1032)</li>
+    <li>valueset "Office Visit" (2.16.840.1.113883.3.464.1003.101.12.1001)</li>
+    <li>valueset "ONC Administrative Sex" (2.16.840.1.113762.1.4.1)</li>
+    <li>valueset "Payer" (2.16.840.1.114222.4.11.3591)</li>
+    <li>valueset "Pneumococcal Conjugate Vaccine Administered" (2.16.840.1.113883.3.464.1003.110.12.1046)</li>
+    <li>valueset "Pneumococcal Conjugate Vaccine" (2.16.840.1.113883.3.464.1003.196.12.1221)</li>
+    <li>valueset "Positive Finding" (2.16.840.1.113883.3.464.1003.121.12.1016)</li>
+    <li>valueset "Preventive Care Services, Initial Office Visit, 0 to 17" (2.16.840.1.113883.3.464.1003.101.12.1022)</li>
+    <li>valueset "Preventive Care, Established Office Visit, 0 to 17" (2.16.840.1.113883.3.464.1003.101.12.1024)</li>
+    <li>valueset "Race" (2.16.840.1.114222.4.11.836)</li>
+    <li>valueset "Rotavirus Vaccine (2 dose schedule) Administered" (2.16.840.1.113883.3.464.1003.110.12.1048)</li>
+    <li>valueset "Rotavirus Vaccine (3 dose schedule) Administered" (2.16.840.1.113883.3.464.1003.110.12.1047)</li>
+    <li>valueset "Rotavirus Vaccine (3 dose schedule)" (2.16.840.1.113883.3.464.1003.196.12.1223)</li>
+    <li>valueset "Rubella Antibody Test (IgG Antibody presence)" (2.16.840.1.113883.3.464.1003.198.12.1064)</li>
+    <li>valueset "Rubella Antibody Test (IgG Antibody Titer)" (2.16.840.1.113883.3.464.1003.198.12.1063)</li>
+    <li>valueset "Rubella" (2.16.840.1.113883.3.464.1003.110.12.1037)</li>
+    <li>valueset "Severe Combined Immunodeficiency" (2.16.840.1.113883.3.464.1003.120.12.1007)</li>
+    <li>valueset "Varicella Zoster Antibody Test (IgG Antibody Presence)" (2.16.840.1.113883.3.464.1003.198.12.1067)</li>
+    <li>valueset "Varicella Zoster Antibody Test (IgG Antibody Titer)" (2.16.840.1.113883.3.464.1003.198.12.1066)</li>
+    <li>valueset "Varicella Zoster Vaccine (VZV) Administered" (2.16.840.1.113883.3.464.1003.110.12.1040)</li>
+    <li>valueset "Varicella Zoster Vaccine (VZV)" (2.16.840.1.113883.3.464.1003.196.12.1170)</li>
+    <li>valueset "Varicella Zoster" (2.16.840.1.113883.3.464.1003.110.12.1039)</li>
+   </ul>
+  </div>
+  <h3><a name="d1e647" href="#toc">Data Criteria (QDM Data Elements)</a></h3>
+  <ul style="padding-left: 50px;">
+   <li style="width:80%">"Diagnosis: Anaphylactic Reaction to Common Baker's Yeast" using "Anaphylactic Reaction to Common Baker's Yeast (2.16.840.1.113883.3.464.1003.199.12.1032)"</li>
+   <li style="width:80%">"Diagnosis: Anaphylactic Reaction to DTaP Vaccine" using "Anaphylactic Reaction to DTaP Vaccine (2.16.840.1.113883.3.464.1003.199.12.1031)"</li>
+   <li style="width:80%">"Diagnosis: Anaphylactic Reaction to Hepatitis A Vaccine" using "Anaphylactic Reaction to Hepatitis A Vaccine (2.16.840.1.113883.3.464.1003.199.12.1026)"</li>
+   <li style="width:80%">"Diagnosis: Disorders of the Immune System" using "Disorders of the Immune System (2.16.840.1.113883.3.464.1003.120.12.1001)"</li>
+   <li style="width:80%">"Diagnosis: Encephalopathy due to Childhood Vaccination" using "Encephalopathy due to Childhood Vaccination (2.16.840.1.113883.3.464.1003.114.12.1007)"</li>
+   <li style="width:80%">"Diagnosis: Hepatitis A" using "Hepatitis A (2.16.840.1.113883.3.464.1003.110.12.1024)"</li>
+   <li style="width:80%">"Diagnosis: Hepatitis B" using "Hepatitis B (2.16.840.1.113883.3.464.1003.110.12.1025)"</li>
+   <li style="width:80%">"Diagnosis: HIV" using "HIV (2.16.840.1.113883.3.464.1003.120.12.1003)"</li>
+   <li style="width:80%">"Diagnosis: Intussusception" using "Intussusception (2.16.840.1.113883.3.464.1003.199.12.1056)"</li>
+   <li style="width:80%">"Diagnosis: Malignant Neoplasm of Lymphatic and Hematopoietic Tissue" using "Malignant Neoplasm of Lymphatic and Hematopoietic Tissue (2.16.840.1.113883.3.464.1003.108.12.1009)"</li>
+   <li style="width:80%">"Diagnosis: Measles" using "Measles (2.16.840.1.113883.3.464.1003.110.12.1053)"</li>
+   <li style="width:80%">"Diagnosis: Mumps" using "Mumps (2.16.840.1.113883.3.464.1003.110.12.1032)"</li>
+   <li style="width:80%">"Diagnosis: Rubella" using "Rubella (2.16.840.1.113883.3.464.1003.110.12.1037)"</li>
+   <li style="width:80%">"Diagnosis: Severe Combined Immunodeficiency" using "Severe Combined Immunodeficiency (2.16.840.1.113883.3.464.1003.120.12.1007)"</li>
+   <li style="width:80%">"Diagnosis: Varicella Zoster" using "Varicella Zoster (2.16.840.1.113883.3.464.1003.110.12.1039)"</li>
+   <li style="width:80%">"Encounter, Performed: Encounter Inpatient" using "Encounter Inpatient (2.16.840.1.113883.3.666.5.307)"</li>
+   <li style="width:80%">"Encounter, Performed: Home Healthcare Services" using "Home Healthcare Services (2.16.840.1.113883.3.464.1003.101.12.1016)"</li>
+   <li style="width:80%">"Encounter, Performed: Office Visit" using "Office Visit (2.16.840.1.113883.3.464.1003.101.12.1001)"</li>
+   <li style="width:80%">"Encounter, Performed: Preventive Care Services, Initial Office Visit, 0 to 17" using "Preventive Care Services, Initial Office Visit, 0 to 17 (2.16.840.1.113883.3.464.1003.101.12.1022)"</li>
+   <li style="width:80%">"Encounter, Performed: Preventive Care, Established Office Visit, 0 to 17" using "Preventive Care, Established Office Visit, 0 to 17 (2.16.840.1.113883.3.464.1003.101.12.1024)"</li>
+   <li style="width:80%">"Immunization, Administered: DTaP Vaccine" using "DTaP Vaccine (2.16.840.1.113883.3.464.1003.196.12.1214)"</li>
+   <li style="width:80%">"Immunization, Administered: Hepatitis A Vaccine" using "Hepatitis A Vaccine (2.16.840.1.113883.3.464.1003.196.12.1215)"</li>
+   <li style="width:80%">"Immunization, Administered: Hepatitis B Vaccine" using "Hepatitis B Vaccine (2.16.840.1.113883.3.464.1003.196.12.1216)"</li>
+   <li style="width:80%">"Immunization, Administered: HiB Vaccine (3 dose schedule)" using "HiB Vaccine (3 dose schedule) (2.16.840.1.113883.3.464.1003.110.12.1083)"</li>
+   <li style="width:80%">"Immunization, Administered: HiB Vaccine (4 dose schedule)" using "HiB Vaccine (4 dose schedule) (2.16.840.1.113883.3.464.1003.110.12.1085)"</li>
+   <li style="width:80%">"Immunization, Administered: Inactivated Polio Vaccine (IPV)" using "Inactivated Polio Vaccine (IPV) (2.16.840.1.113883.3.464.1003.196.12.1219)"</li>
+   <li style="width:80%">"Immunization, Administered: Influenza Vaccine" using "Influenza Vaccine (2.16.840.1.113883.3.464.1003.196.12.1218)"</li>
+   <li style="width:80%">"Immunization, Administered: Measles, Mumps and Rubella (MMR) Vaccine" using "Measles, Mumps and Rubella (MMR) Vaccine (2.16.840.1.113883.3.464.1003.196.12.1224)"</li>
+   <li style="width:80%">"Immunization, Administered: Pneumococcal Conjugate Vaccine" using "Pneumococcal Conjugate Vaccine (2.16.840.1.113883.3.464.1003.196.12.1221)"</li>
+   <li style="width:80%">"Immunization, Administered: Rotavirus Vaccine (3 dose schedule)" using "Rotavirus Vaccine (3 dose schedule) (2.16.840.1.113883.3.464.1003.196.12.1223)"</li>
+   <li style="width:80%">"Immunization, Administered: Varicella Zoster Vaccine (VZV)" using "Varicella Zoster Vaccine (VZV) (2.16.840.1.113883.3.464.1003.196.12.1170)"</li>
+   <li style="width:80%">"Intervention, Order: Hospice care ambulatory" using "Hospice care ambulatory (2.16.840.1.113762.1.4.1108.15)"</li>
+   <li style="width:80%">"Intervention, Performed: Hospice care ambulatory" using "Hospice care ambulatory (2.16.840.1.113762.1.4.1108.15)"</li>
+   <li style="width:80%">"Laboratory Test, Performed: Anti Hepatitis A IgG Antigen Test" using "Anti Hepatitis A IgG Antigen Test (2.16.840.1.113883.3.464.1003.198.12.1033)"</li>
+   <li style="width:80%">"Laboratory Test, Performed: Anti Hepatitis B Virus Surface Ab" using "Anti Hepatitis B Virus Surface Ab (2.16.840.1.113883.3.464.1003.198.12.1073)"</li>
+   <li style="width:80%">"Laboratory Test, Performed: Measles Antibody Test (IgG Antibody presence)" using "Measles Antibody Test (IgG Antibody presence) (2.16.840.1.113883.3.464.1003.198.12.1060)"</li>
+   <li style="width:80%">"Laboratory Test, Performed: Measles Antibody Test (IgG Antibody Titer)" using "Measles Antibody Test (IgG Antibody Titer) (2.16.840.1.113883.3.464.1003.198.12.1059)"</li>
+   <li style="width:80%">"Laboratory Test, Performed: Mumps Antibody Test (IgG Antibody presence)" using "Mumps Antibody Test (IgG Antibody presence) (2.16.840.1.113883.3.464.1003.198.12.1062)"</li>
+   <li style="width:80%">"Laboratory Test, Performed: Mumps Antibody Test (IgG Antibody Titer)" using "Mumps Antibody Test (IgG Antibody Titer) (2.16.840.1.113883.3.464.1003.198.12.1061)"</li>
+   <li style="width:80%">"Laboratory Test, Performed: Rubella Antibody Test (IgG Antibody presence)" using "Rubella Antibody Test (IgG Antibody presence) (2.16.840.1.113883.3.464.1003.198.12.1064)"</li>
+   <li style="width:80%">"Laboratory Test, Performed: Rubella Antibody Test (IgG Antibody Titer)" using "Rubella Antibody Test (IgG Antibody Titer) (2.16.840.1.113883.3.464.1003.198.12.1063)"</li>
+   <li style="width:80%">"Laboratory Test, Performed: Varicella Zoster Antibody Test (IgG Antibody Presence)" using "Varicella Zoster Antibody Test (IgG Antibody Presence) (2.16.840.1.113883.3.464.1003.198.12.1067)"</li>
+   <li style="width:80%">"Laboratory Test, Performed: Varicella Zoster Antibody Test (IgG Antibody Titer)" using "Varicella Zoster Antibody Test (IgG Antibody Titer) (2.16.840.1.113883.3.464.1003.198.12.1066)"</li>
+   <li style="width:80%">"Patient Characteristic Ethnicity: Ethnicity" using "Ethnicity (2.16.840.1.114222.4.11.837)"</li>
+   <li style="width:80%">"Patient Characteristic Payer: Payer" using "Payer (2.16.840.1.114222.4.11.3591)"</li>
+   <li style="width:80%">"Patient Characteristic Race: Race" using "Race (2.16.840.1.114222.4.11.836)"</li>
+   <li style="width:80%">"Patient Characteristic Sex: ONC Administrative Sex" using "ONC Administrative Sex (2.16.840.1.113762.1.4.1)"</li>
+   <li style="width:80%">"Procedure, Performed: DTaP Vaccine Administered" using "DTaP Vaccine Administered (2.16.840.1.113883.3.464.1003.110.12.1022)"</li>
+   <li style="width:80%">"Procedure, Performed: Hepatitis A Vaccine Administered" using "Hepatitis A Vaccine Administered (2.16.840.1.113883.3.464.1003.110.12.1041)"</li>
+   <li style="width:80%">"Procedure, Performed: Hepatitis B Vaccine Administered" using "Hepatitis B Vaccine Administered (2.16.840.1.113883.3.464.1003.110.12.1042)"</li>
+   <li style="width:80%">"Procedure, Performed: HiB Vaccine (3 dose schedule) Administered" using "HiB Vaccine (3 dose schedule) Administered (2.16.840.1.113883.3.464.1003.110.12.1084)"</li>
+   <li style="width:80%">"Procedure, Performed: HiB Vaccine (4 dose schedule) Administered" using "HiB Vaccine (4 dose schedule) Administered (2.16.840.1.113883.3.464.1003.110.12.1086)"</li>
+   <li style="width:80%">"Procedure, Performed: Inactivated Polio Vaccine (IPV) Administered" using "Inactivated Polio Vaccine (IPV) Administered (2.16.840.1.113883.3.464.1003.110.12.1045)"</li>
+   <li style="width:80%">"Procedure, Performed: Influenza Vaccine Administered" using "Influenza Vaccine Administered (2.16.840.1.113883.3.464.1003.110.12.1044)"</li>
+   <li style="width:80%">"Procedure, Performed: Measles, Mumps and Rubella (MMR) Vaccine Administered" using "Measles, Mumps and Rubella (MMR) Vaccine Administered (2.16.840.1.113883.3.464.1003.110.12.1031)"</li>
+   <li style="width:80%">"Procedure, Performed: Pneumococcal Conjugate Vaccine Administered" using "Pneumococcal Conjugate Vaccine Administered (2.16.840.1.113883.3.464.1003.110.12.1046)"</li>
+   <li style="width:80%">"Procedure, Performed: Rotavirus Vaccine (2 dose schedule) Administered" using "Rotavirus Vaccine (2 dose schedule) Administered (2.16.840.1.113883.3.464.1003.110.12.1048)"</li>
+   <li style="width:80%">"Procedure, Performed: Rotavirus Vaccine (3 dose schedule) Administered" using "Rotavirus Vaccine (3 dose schedule) Administered (2.16.840.1.113883.3.464.1003.110.12.1047)"</li>
+   <li style="width:80%">"Procedure, Performed: Varicella Zoster Vaccine (VZV) Administered" using "Varicella Zoster Vaccine (VZV) Administered (2.16.840.1.113883.3.464.1003.110.12.1040)"</li>
+   <li style="width:80%">"Diagnosis: Anaphylaxis due to Haemophilus influenzae type b vaccine (disorder)" using "Anaphylaxis due to Haemophilus influenzae type b vaccine (disorder) (SNOMEDCT Code 433621000124101)"</li>
+   <li style="width:80%">"Diagnosis: Anaphylaxis due to Hepatitis B vaccine (disorder)" using "Anaphylaxis due to Hepatitis B vaccine (disorder) (SNOMEDCT Code 428321000124101)"</li>
+   <li style="width:80%">"Diagnosis: Anaphylaxis due to rotavirus vaccine (disorder)" using "Anaphylaxis due to rotavirus vaccine (disorder) (SNOMEDCT Code 428331000124103)"</li>
+   <li style="width:80%">"Diagnosis: Influenza virus vaccine adverse reaction (disorder)" using "Influenza virus vaccine adverse reaction (disorder) (SNOMEDCT Code 420113004)"</li>
+   <li style="width:80%">"Diagnosis: Neomycin adverse reaction (disorder)" using "Neomycin adverse reaction (disorder) (SNOMEDCT Code 292927007)"</li>
+   <li style="width:80%">"Diagnosis: Pneumococcal vaccine adverse reaction (disorder)" using "Pneumococcal vaccine adverse reaction (disorder) (SNOMEDCT Code 293116002)"</li>
+   <li style="width:80%">"Diagnosis: Poliomyelitis vaccine adverse reaction (disorder)" using "Poliomyelitis vaccine adverse reaction (disorder) (SNOMEDCT Code 293117006)"</li>
+   <li style="width:80%">"Diagnosis: Polymyxin B adverse reaction (disorder)" using "Polymyxin B adverse reaction (disorder) (SNOMEDCT Code 292992006)"</li>
+   <li style="width:80%">"Diagnosis: Streptomycin adverse reaction (disorder)" using "Streptomycin adverse reaction (disorder) (SNOMEDCT Code 292925004)"</li>
+   <li style="width:80%">"Immunization, Administered: rotavirus, live, monovalent vaccine" using "rotavirus, live, monovalent vaccine (CVX Code 119)"</li>
+   <li style="width:80%">"Patient Characteristic Birthdate: Birth date" using "Birth date (LOINC Code 21112-8)"</li>
+  </ul>
+  <h3><a name="d1e767" href="#toc">Supplemental Data Elements</a></h3>
+  <div>
+   <ul style="list-style:none;padding-left: 25px;">
+    <li class="list-unstyled">
+     <div class="treeview hover p-l-10">
+      <input type="checkbox" id="test-SDE_Ethnicity_118">
+      <label for="test-SDE_Ethnicity_118" class="list-header"><strong> SDE Ethnicity</strong></label>
+      <ul class="code" style="margin-right: 20%; opacity: 1;">
+       <li class="list-unstyled">
+        <div>
+         <ul style="padding-left: 0px;">
+          <li style="padding-left: 0px;" class="list-unstyled">
+           <div>
+            <pre class="cql-definition-body">["Patient Characteristic Ethnicity": "Ethnicity"]</pre>
+           </div></li>
+         </ul>&nbsp;
+        </div></li>
+      </ul>
+     </div></li>
+    <li class="list-unstyled">
+     <div class="treeview hover p-l-10">
+      <input type="checkbox" id="test-SDE_Payer_931">
+      <label for="test-SDE_Payer_931" class="list-header"><strong> SDE Payer</strong></label>
+      <ul class="code" style="margin-right: 20%; opacity: 1;">
+       <li class="list-unstyled">
+        <div>
+         <ul style="padding-left: 0px;">
+          <li style="padding-left: 0px;" class="list-unstyled">
+           <div>
+            <pre class="cql-definition-body">["Patient Characteristic Payer": "Payer"]</pre>
+           </div></li>
+         </ul>&nbsp;
+        </div></li>
+      </ul>
+     </div></li>
+    <li class="list-unstyled">
+     <div class="treeview hover p-l-10">
+      <input type="checkbox" id="test-SDE_Race_448">
+      <label for="test-SDE_Race_448" class="list-header"><strong> SDE Race</strong></label>
+      <ul class="code" style="margin-right: 20%; opacity: 1;">
+       <li class="list-unstyled">
+        <div>
+         <ul style="padding-left: 0px;">
+          <li style="padding-left: 0px;" class="list-unstyled">
+           <div>
+            <pre class="cql-definition-body">["Patient Characteristic Race": "Race"]</pre>
+           </div></li>
+         </ul>&nbsp;
+        </div></li>
+      </ul>
+     </div></li>
+    <li class="list-unstyled">
+     <div class="treeview hover p-l-10">
+      <input type="checkbox" id="test-SDE_Sex_904">
+      <label for="test-SDE_Sex_904" class="list-header"><strong> SDE Sex</strong></label>
+      <ul class="code" style="margin-right: 20%; opacity: 1;">
+       <li class="list-unstyled">
+        <div>
+         <ul style="padding-left: 0px;">
+          <li style="padding-left: 0px;" class="list-unstyled">
+           <div>
+            <pre class="cql-definition-body">["Patient Characteristic Sex": "ONC Administrative Sex"] </pre>
+           </div></li>
+         </ul>&nbsp;
+        </div></li>
+      </ul>
+     </div></li>
+   </ul>
+  </div>
+  <h3><a name="d1e879" href="#toc">Risk Adjustment Variables</a></h3>
+  <div>
+   <ul style="list-style:none;padding-left: 25px;">
+    <li>None</li>
+   </ul>
+  </div>
+  <div style="float:left; background:teal; height:3px; width:80%"></div>
+  <pre><br></pre>
+  <table class="header_table">
+   <tbody>
+    <tr>
+     <td style="background-color:#656565; width:20%"><span class="td_label">Measure Set</span></td>
+     <td style="width:80%" colspan="3">
+      <div style="width:660px;overflow-x:hidden;overflow-y:auto">
+       <pre>None</pre>
+      </div></td>
+    </tr>
+   </tbody>
+  </table>
+ </body>
+</html>

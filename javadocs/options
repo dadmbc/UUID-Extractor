@@ -1,0 +1,26 @@
+-classpath
+'C:/Users/42574/.m2/repository/org/apache/poi/poi/3.16/poi-3.16.jar;C:/Users/42574/.m2/repository/commons-codec/commons-codec/1.10/commons-codec-1.10.jar;C:/Users/42574/.m2/repository/org/apache/commons/commons-collections4/4.1/commons-collections4-4.1.jar;C:/Users/42574/.m2/repository/org/apache/poi/poi-ooxml/3.16/poi-ooxml-3.16.jar;C:/Users/42574/.m2/repository/org/apache/poi/poi-ooxml-schemas/3.16/poi-ooxml-schemas-3.16.jar;C:/Users/42574/.m2/repository/org/apache/xmlbeans/xmlbeans/2.6.0/xmlbeans-2.6.0.jar;C:/Users/42574/.m2/repository/stax/stax-api/1.0.1/stax-api-1.0.1.jar;C:/Users/42574/.m2/repository/com/github/virtuald/curvesapi/1.04/curvesapi-1.04.jar'
+-encoding
+'Cp1252'
+-protected
+-source
+'1.8'
+-sourcepath
+'C:/ICF-work/Dev/UUID-Extractor/icfGit/UUID-Extractor/src/main/java'
+-author
+-bottom
+'Copyright &#169; 2023. All rights reserved.'
+-charset
+'UTF-8'
+-d
+'C:/ICF-work/Dev/UUID-Extractor/icfGit/UUID-Extractor/target/site/apidocs/../../../javadocs'
+-docencoding
+'UTF-8'
+-doctitle
+'UUID Extractor 1.0 API'
+-linkoffline
+'https://docs.oracle.com/javase/8/docs/api' 'C:/ICF-work/Dev/UUID-Extractor/icfGit/UUID-Extractor/target/javadoc-bundle-options'
+-use
+-version
+-windowtitle
+'UUID Extractor 1.0 API'

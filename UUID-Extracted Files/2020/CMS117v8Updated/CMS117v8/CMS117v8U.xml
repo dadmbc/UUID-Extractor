@@ -1,0 +1,2096 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<QualityMeasureDocument xmlns="urn:hl7-org:v3" xmlns:cql-ext="urn:hhs-cql:hqmf-n1-extensions:v1"
+                        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+         
+      <!--
+			**************************************************************
+			Measure Details Section
+			**************************************************************
+		-->
+         
+      <typeId extension="POQM_HD000001UV02" root="2.16.840.1.113883.1.3"/>
+   <templateId>
+      <item extension="2018-05-01" root="2.16.840.1.113883.10.20.28.1.2"/>
+   </templateId>
+   <id root="40280382-6a17-9fbf-016a-513598af15ad"/>
+   <code code="57024-2" codeSystem="2.16.840.1.113883.6.1">
+      <displayName value="Health Quality Measure Document"/>
+   </code>
+   <title value="Childhood Immunization Status"/>
+   <text
+         value="Percentage of children 2 years of age who had four diphtheria, tetanus and acellular pertussis (DTaP); three polio (IPV), one measles, mumps and rubella (MMR); three or four H influenza type B (HiB); three hepatitis B (Hep B); one chicken pox (VZV); four pneumococcal conjugate (PCV); one hepatitis A (Hep A); two or three rotavirus (RV); and two influenza (flu) vaccines by their second birthday"/>
+   <statusCode code="COMPLETED"/>
+   <setId root="b2802b7a-3580-4be8-9458-921aea62b78c"/>
+   <versionNumber value="8.3.000"/>
+   <author>
+      <responsibleParty classCode="ASSIGNED">
+         <representedResponsibleOrganization classCode="ORG" determinerCode="INSTANCE">
+            <id>
+               <item root="2.16.840.1.113883.3.464"/>
+            </id>
+            <name>
+               <item>
+                  <part value="National Committee for Quality Assurance"/>
+               </item>
+            </name>
+         </representedResponsibleOrganization>
+      </responsibleParty>
+   </author>
+   <custodian>
+      <responsibleParty classCode="ASSIGNED">
+         <representedResponsibleOrganization classCode="ORG" determinerCode="INSTANCE">
+            <id>
+               <item root="2.16.840.1.113883.3.464"/>
+            </id>
+            <name>
+               <item>
+                  <part value="National Committee for Quality Assurance"/>
+               </item>
+            </name>
+         </representedResponsibleOrganization>
+      </responsibleParty>
+   </custodian>
+   <!--Encounter Inpatient-->
+     	 <definition>
+      <valueSet classCode="OBS" moodCode="DEF">
+         <id root="2.16.840.1.113883.3.666.5.307"/>
+         <title value="Encounter Inpatient"/>
+      </valueSet>
+   </definition>
+   <!--DTaP Vaccine-->
+     	 <definition>
+      <valueSet classCode="OBS" moodCode="DEF">
+         <id root="2.16.840.1.113883.3.464.1003.196.12.1214"/>
+         <title value="DTaP Vaccine"/>
+      </valueSet>
+   </definition>
+   <!--Pneumococcal Conjugate Vaccine-->
+     	 <definition>
+      <valueSet classCode="OBS" moodCode="DEF">
+         <id root="2.16.840.1.113883.3.464.1003.196.12.1221"/>
+         <title value="Pneumococcal Conjugate Vaccine"/>
+      </valueSet>
+   </definition>
+   <!--Intussusception-->
+     	 <definition>
+      <valueSet classCode="OBS" moodCode="DEF">
+         <id root="2.16.840.1.113883.3.464.1003.199.12.1056"/>
+         <title value="Intussusception"/>
+      </valueSet>
+   </definition>
+   <!--Varicella Zoster-->
+     	 <definition>
+      <valueSet classCode="OBS" moodCode="DEF">
+         <id root="2.16.840.1.113883.3.464.1003.110.12.1039"/>
+         <title value="Varicella Zoster"/>
+      </valueSet>
+   </definition>
+   <!--Malignant Neoplasm of Lymphatic and Hematopoietic Tissue-->
+     	 <definition>
+      <valueSet classCode="OBS" moodCode="DEF">
+         <id root="2.16.840.1.113883.3.464.1003.108.12.1009"/>
+         <title value="Malignant Neoplasm of Lymphatic and Hematopoietic Tissue"/>
+      </valueSet>
+   </definition>
+   <!--HiB Vaccine (3 dose schedule) Administered-->
+     	 <definition>
+      <valueSet classCode="OBS" moodCode="DEF">
+         <id root="2.16.840.1.113883.3.464.1003.110.12.1084"/>
+         <title value="HiB Vaccine (3 dose schedule) Administered"/>
+      </valueSet>
+   </definition>
+   <!--Anaphylactic Reaction to Hepatitis A Vaccine-->
+     	 <definition>
+      <valueSet classCode="OBS" moodCode="DEF">
+         <id root="2.16.840.1.113883.3.464.1003.199.12.1026"/>
+         <title value="Anaphylactic Reaction to Hepatitis A Vaccine"/>
+      </valueSet>
+   </definition>
+   <!--Mumps-->
+     	 <definition>
+      <valueSet classCode="OBS" moodCode="DEF">
+         <id root="2.16.840.1.113883.3.464.1003.110.12.1032"/>
+         <title value="Mumps"/>
+      </valueSet>
+   </definition>
+   <!--Rubella Antibody Test (IgG Antibody Titer)-->
+     	 <definition>
+      <valueSet classCode="OBS" moodCode="DEF">
+         <id root="2.16.840.1.113883.3.464.1003.198.12.1063"/>
+         <title value="Rubella Antibody Test (IgG Antibody Titer)"/>
+      </valueSet>
+   </definition>
+   <!--Disorders of the Immune System-->
+     	 <definition>
+      <valueSet classCode="OBS" moodCode="DEF">
+         <id root="2.16.840.1.113883.3.464.1003.120.12.1001"/>
+         <title value="Disorders of the Immune System"/>
+      </valueSet>
+   </definition>
+   <!--Payer-->
+     	 <definition>
+      <valueSet classCode="OBS" moodCode="DEF">
+         <id root="2.16.840.1.114222.4.11.3591"/>
+         <title value="Payer"/>
+      </valueSet>
+   </definition>
+   <!--HiB Vaccine (4 dose schedule) Administered-->
+     	 <definition>
+      <valueSet classCode="OBS" moodCode="DEF">
+         <id root="2.16.840.1.113883.3.464.1003.110.12.1086"/>
+         <title value="HiB Vaccine (4 dose schedule) Administered"/>
+      </valueSet>
+   </definition>
+   <!--Rotavirus Vaccine (3 dose schedule) Administered-->
+     	 <definition>
+      <valueSet classCode="OBS" moodCode="DEF">
+         <id root="2.16.840.1.113883.3.464.1003.110.12.1047"/>
+         <title value="Rotavirus Vaccine (3 dose schedule) Administered"/>
+      </valueSet>
+   </definition>
+   <!--Preventive Care Services, Initial Office Visit, 0 to 17-->
+     	 <definition>
+      <valueSet classCode="OBS" moodCode="DEF">
+         <id root="2.16.840.1.113883.3.464.1003.101.12.1022"/>
+         <title value="Preventive Care Services, Initial Office Visit, 0 to 17"/>
+      </valueSet>
+   </definition>
+   <!--Measles Antibody Test (IgG Antibody Titer)-->
+     	 <definition>
+      <valueSet classCode="OBS" moodCode="DEF">
+         <id root="2.16.840.1.113883.3.464.1003.198.12.1059"/>
+         <title value="Measles Antibody Test (IgG Antibody Titer)"/>
+      </valueSet>
+   </definition>
+   <!--HiB Vaccine (3 dose schedule)-->
+     	 <definition>
+      <valueSet classCode="OBS" moodCode="DEF">
+         <id root="2.16.840.1.113883.3.464.1003.110.12.1083"/>
+         <title value="HiB Vaccine (3 dose schedule)"/>
+      </valueSet>
+   </definition>
+   <!--Inactivated Polio Vaccine (IPV)-->
+     	 <definition>
+      <valueSet classCode="OBS" moodCode="DEF">
+         <id root="2.16.840.1.113883.3.464.1003.196.12.1219"/>
+         <title value="Inactivated Polio Vaccine (IPV)"/>
+      </valueSet>
+   </definition>
+   <!--Influenza Vaccine Administered-->
+     	 <definition>
+      <valueSet classCode="OBS" moodCode="DEF">
+         <id root="2.16.840.1.113883.3.464.1003.110.12.1044"/>
+         <title value="Influenza Vaccine Administered"/>
+      </valueSet>
+   </definition>
+   <!--Anaphylactic Reaction to Common Baker's Yeast-->
+     	 <definition>
+      <valueSet classCode="OBS" moodCode="DEF">
+         <id root="2.16.840.1.113883.3.464.1003.199.12.1032"/>
+         <title value="Anaphylactic Reaction to Common Baker's Yeast"/>
+      </valueSet>
+   </definition>
+   <!--Hepatitis B Vaccine-->
+     	 <definition>
+      <valueSet classCode="OBS" moodCode="DEF">
+         <id root="2.16.840.1.113883.3.464.1003.196.12.1216"/>
+         <title value="Hepatitis B Vaccine"/>
+      </valueSet>
+   </definition>
+   <!--Rubella Antibody Test (IgG Antibody presence)-->
+     	 <definition>
+      <valueSet classCode="OBS" moodCode="DEF">
+         <id root="2.16.840.1.113883.3.464.1003.198.12.1064"/>
+         <title value="Rubella Antibody Test (IgG Antibody presence)"/>
+      </valueSet>
+   </definition>
+   <!--Hospice care ambulatory-->
+     	 <definition>
+      <valueSet classCode="OBS" moodCode="DEF">
+         <id root="2.16.840.1.113762.1.4.1108.15"/>
+         <title value="Hospice care ambulatory"/>
+      </valueSet>
+   </definition>
+   <!--Inactivated Polio Vaccine (IPV) Administered-->
+     	 <definition>
+      <valueSet classCode="OBS" moodCode="DEF">
+         <id root="2.16.840.1.113883.3.464.1003.110.12.1045"/>
+         <title value="Inactivated Polio Vaccine (IPV) Administered"/>
+      </valueSet>
+   </definition>
+   <!--Anti Hepatitis A IgG Antigen Test-->
+     	 <definition>
+      <valueSet classCode="OBS" moodCode="DEF">
+         <id root="2.16.840.1.113883.3.464.1003.198.12.1033"/>
+         <title value="Anti Hepatitis A IgG Antigen Test"/>
+      </valueSet>
+   </definition>
+   <!--Mumps Antibody Test (IgG Antibody presence)-->
+     	 <definition>
+      <valueSet classCode="OBS" moodCode="DEF">
+         <id root="2.16.840.1.113883.3.464.1003.198.12.1062"/>
+         <title value="Mumps Antibody Test (IgG Antibody presence)"/>
+      </valueSet>
+   </definition>
+   <!--HiB Vaccine (4 dose schedule)-->
+     	 <definition>
+      <valueSet classCode="OBS" moodCode="DEF">
+         <id root="2.16.840.1.113883.3.464.1003.110.12.1085"/>
+         <title value="HiB Vaccine (4 dose schedule)"/>
+      </valueSet>
+   </definition>
+   <!--Anaphylactic Reaction to DTaP Vaccine-->
+     	 <definition>
+      <valueSet classCode="OBS" moodCode="DEF">
+         <id root="2.16.840.1.113883.3.464.1003.199.12.1031"/>
+         <title value="Anaphylactic Reaction to DTaP Vaccine"/>
+      </valueSet>
+   </definition>
+   <!--Rubella-->
+     	 <definition>
+      <valueSet classCode="OBS" moodCode="DEF">
+         <id root="2.16.840.1.113883.3.464.1003.110.12.1037"/>
+         <title value="Rubella"/>
+      </valueSet>
+   </definition>
+   <!--ONC Administrative Sex-->
+     	 <definition>
+      <valueSet classCode="OBS" moodCode="DEF">
+         <id root="2.16.840.1.113762.1.4.1"/>
+         <title value="ONC Administrative Sex"/>
+      </valueSet>
+   </definition>
+   <!--DTaP Vaccine Administered-->
+     	 <definition>
+      <valueSet classCode="OBS" moodCode="DEF">
+         <id root="2.16.840.1.113883.3.464.1003.110.12.1022"/>
+         <title value="DTaP Vaccine Administered"/>
+      </valueSet>
+   </definition>
+   <!--Measles, Mumps and Rubella (MMR) Vaccine-->
+     	 <definition>
+      <valueSet classCode="OBS" moodCode="DEF">
+         <id root="2.16.840.1.113883.3.464.1003.196.12.1224"/>
+         <title value="Measles, Mumps and Rubella (MMR) Vaccine"/>
+      </valueSet>
+   </definition>
+   <!--Hepatitis A Vaccine Administered-->
+     	 <definition>
+      <valueSet classCode="OBS" moodCode="DEF">
+         <id root="2.16.840.1.113883.3.464.1003.110.12.1041"/>
+         <title value="Hepatitis A Vaccine Administered"/>
+      </valueSet>
+   </definition>
+   <!--Varicella Zoster Antibody Test (IgG Antibody Titer)-->
+     	 <definition>
+      <valueSet classCode="OBS" moodCode="DEF">
+         <id root="2.16.840.1.113883.3.464.1003.198.12.1066"/>
+         <title value="Varicella Zoster Antibody Test (IgG Antibody Titer)"/>
+      </valueSet>
+   </definition>
+   <!--Measles Antibody Test (IgG Antibody presence)-->
+     	 <definition>
+      <valueSet classCode="OBS" moodCode="DEF">
+         <id root="2.16.840.1.113883.3.464.1003.198.12.1060"/>
+         <title value="Measles Antibody Test (IgG Antibody presence)"/>
+      </valueSet>
+   </definition>
+   <!--Hepatitis A Vaccine-->
+     	 <definition>
+      <valueSet classCode="OBS" moodCode="DEF">
+         <id root="2.16.840.1.113883.3.464.1003.196.12.1215"/>
+         <title value="Hepatitis A Vaccine"/>
+      </valueSet>
+   </definition>
+   <!--Hepatitis B Vaccine Administered-->
+     	 <definition>
+      <valueSet classCode="OBS" moodCode="DEF">
+         <id root="2.16.840.1.113883.3.464.1003.110.12.1042"/>
+         <title value="Hepatitis B Vaccine Administered"/>
+      </valueSet>
+   </definition>
+   <!--Home Healthcare Services-->
+     	 <definition>
+      <valueSet classCode="OBS" moodCode="DEF">
+         <id root="2.16.840.1.113883.3.464.1003.101.12.1016"/>
+         <title value="Home Healthcare Services"/>
+      </valueSet>
+   </definition>
+   <!--Measles-->
+     	 <definition>
+      <valueSet classCode="OBS" moodCode="DEF">
+         <id root="2.16.840.1.113883.3.464.1003.110.12.1053"/>
+         <title value="Measles"/>
+      </valueSet>
+   </definition>
+   <!--Race-->
+     	 <definition>
+      <valueSet classCode="OBS" moodCode="DEF">
+         <id root="2.16.840.1.114222.4.11.836"/>
+         <title value="Race"/>
+      </valueSet>
+   </definition>
+   <!--Varicella Zoster Vaccine (VZV)-->
+     	 <definition>
+      <valueSet classCode="OBS" moodCode="DEF">
+         <id root="2.16.840.1.113883.3.464.1003.196.12.1170"/>
+         <title value="Varicella Zoster Vaccine (VZV)"/>
+      </valueSet>
+   </definition>
+   <!--Office Visit-->
+     	 <definition>
+      <valueSet classCode="OBS" moodCode="DEF">
+         <id root="2.16.840.1.113883.3.464.1003.101.12.1001"/>
+         <title value="Office Visit"/>
+      </valueSet>
+   </definition>
+   <!--Influenza Vaccine-->
+     	 <definition>
+      <valueSet classCode="OBS" moodCode="DEF">
+         <id root="2.16.840.1.113883.3.464.1003.196.12.1218"/>
+         <title value="Influenza Vaccine"/>
+      </valueSet>
+   </definition>
+   <!--Encephalopathy due to Childhood Vaccination-->
+     	 <definition>
+      <valueSet classCode="OBS" moodCode="DEF">
+         <id root="2.16.840.1.113883.3.464.1003.114.12.1007"/>
+         <title value="Encephalopathy due to Childhood Vaccination"/>
+      </valueSet>
+   </definition>
+   <!--Preventive Care, Established Office Visit, 0 to 17-->
+     	 <definition>
+      <valueSet classCode="OBS" moodCode="DEF">
+         <id root="2.16.840.1.113883.3.464.1003.101.12.1024"/>
+         <title value="Preventive Care, Established Office Visit, 0 to 17"/>
+      </valueSet>
+   </definition>
+   <!--Mumps Antibody Test (IgG Antibody Titer)-->
+     	 <definition>
+      <valueSet classCode="OBS" moodCode="DEF">
+         <id root="2.16.840.1.113883.3.464.1003.198.12.1061"/>
+         <title value="Mumps Antibody Test (IgG Antibody Titer)"/>
+      </valueSet>
+   </definition>
+   <!--Anti Hepatitis B Virus Surface Ab-->
+     	 <definition>
+      <valueSet classCode="OBS" moodCode="DEF">
+         <id root="2.16.840.1.113883.3.464.1003.198.12.1073"/>
+         <title value="Anti Hepatitis B Virus Surface Ab"/>
+      </valueSet>
+   </definition>
+   <!--Pneumococcal Conjugate Vaccine Administered-->
+     	 <definition>
+      <valueSet classCode="OBS" moodCode="DEF">
+         <id root="2.16.840.1.113883.3.464.1003.110.12.1046"/>
+         <title value="Pneumococcal Conjugate Vaccine Administered"/>
+      </valueSet>
+   </definition>
+   <!--Rotavirus Vaccine (2 dose schedule) Administered-->
+     	 <definition>
+      <valueSet classCode="OBS" moodCode="DEF">
+         <id root="2.16.840.1.113883.3.464.1003.110.12.1048"/>
+         <title value="Rotavirus Vaccine (2 dose schedule) Administered"/>
+      </valueSet>
+   </definition>
+   <!--Varicella Zoster Antibody Test (IgG Antibody Presence)-->
+     	 <definition>
+      <valueSet classCode="OBS" moodCode="DEF">
+         <id root="2.16.840.1.113883.3.464.1003.198.12.1067"/>
+         <title value="Varicella Zoster Antibody Test (IgG Antibody Presence)"/>
+      </valueSet>
+   </definition>
+   <!--Varicella Zoster Vaccine (VZV) Administered-->
+     	 <definition>
+      <valueSet classCode="OBS" moodCode="DEF">
+         <id root="2.16.840.1.113883.3.464.1003.110.12.1040"/>
+         <title value="Varicella Zoster Vaccine (VZV) Administered"/>
+      </valueSet>
+   </definition>
+   <!--Ethnicity-->
+     	 <definition>
+      <valueSet classCode="OBS" moodCode="DEF">
+         <id root="2.16.840.1.114222.4.11.837"/>
+         <title value="Ethnicity"/>
+      </valueSet>
+   </definition>
+   <!--HIV-->
+     	 <definition>
+      <valueSet classCode="OBS" moodCode="DEF">
+         <id root="2.16.840.1.113883.3.464.1003.120.12.1003"/>
+         <title value="HIV"/>
+      </valueSet>
+   </definition>
+   <!--Rotavirus Vaccine (3 dose schedule)-->
+     	 <definition>
+      <valueSet classCode="OBS" moodCode="DEF">
+         <id root="2.16.840.1.113883.3.464.1003.196.12.1223"/>
+         <title value="Rotavirus Vaccine (3 dose schedule)"/>
+      </valueSet>
+   </definition>
+   <!--Severe Combined Immunodeficiency-->
+     	 <definition>
+      <valueSet classCode="OBS" moodCode="DEF">
+         <id root="2.16.840.1.113883.3.464.1003.120.12.1007"/>
+         <title value="Severe Combined Immunodeficiency"/>
+      </valueSet>
+   </definition>
+   <!--Measles, Mumps and Rubella (MMR) Vaccine Administered-->
+     	 <definition>
+      <valueSet classCode="OBS" moodCode="DEF">
+         <id root="2.16.840.1.113883.3.464.1003.110.12.1031"/>
+         <title value="Measles, Mumps and Rubella (MMR) Vaccine Administered"/>
+      </valueSet>
+   </definition>
+   <!--Hepatitis A-->
+     	 <definition>
+      <valueSet classCode="OBS" moodCode="DEF">
+         <id root="2.16.840.1.113883.3.464.1003.110.12.1024"/>
+         <title value="Hepatitis A"/>
+      </valueSet>
+   </definition>
+   <!--Hepatitis B-->
+     	 <definition>
+      <valueSet classCode="OBS" moodCode="DEF">
+         <id root="2.16.840.1.113883.3.464.1003.110.12.1025"/>
+         <title value="Hepatitis B"/>
+      </valueSet>
+   </definition>
+   <!--Positive Finding-->
+     	 <definition>
+      <valueSet classCode="OBS" moodCode="DEF">
+         <id root="2.16.840.1.113883.3.464.1003.121.12.1016"/>
+         <title value="Positive Finding"/>
+      </valueSet>
+   </definition>
+   <!--Influenza virus vaccine adverse reaction (disorder)-CODE:/CodeSystem/SNOMEDCT/Version/2017-09/Code/420113004/Info-->
+      <definition>
+      <cql-ext:code code="420113004" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMEDCT">
+         <displayName value="Influenza virus vaccine adverse reaction (disorder)"/>
+      </cql-ext:code>
+   </definition>
+   <!--Polymyxin B adverse reaction (disorder)-CODE:/CodeSystem/SNOMEDCT/Version/2017-09/Code/292992006/Info-->
+      <definition>
+      <cql-ext:code code="292992006" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMEDCT">
+         <displayName value="Polymyxin B adverse reaction (disorder)"/>
+      </cql-ext:code>
+   </definition>
+   <!--Neomycin adverse reaction (disorder)-CODE:/CodeSystem/SNOMEDCT/Version/2017-09/Code/292927007/Info-->
+      <definition>
+      <cql-ext:code code="292927007" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMEDCT">
+         <displayName value="Neomycin adverse reaction (disorder)"/>
+      </cql-ext:code>
+   </definition>
+   <!--Poliomyelitis vaccine adverse reaction (disorder)-CODE:/CodeSystem/SNOMEDCT/Version/2017-09/Code/293117006/Info-->
+      <definition>
+      <cql-ext:code code="293117006" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMEDCT">
+         <displayName value="Poliomyelitis vaccine adverse reaction (disorder)"/>
+      </cql-ext:code>
+   </definition>
+   <!--Streptomycin adverse reaction (disorder)-CODE:/CodeSystem/SNOMEDCT/Version/2017-09/Code/292925004/Info-->
+      <definition>
+      <cql-ext:code code="292925004" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMEDCT">
+         <displayName value="Streptomycin adverse reaction (disorder)"/>
+      </cql-ext:code>
+   </definition>
+   <!--Birth date-CODE:/CodeSystem/LOINC/Version/2.65/Code/21112-8/Info-->
+      <definition>
+      <cql-ext:code code="21112-8" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC">
+         <displayName value="Birth date"/>
+      </cql-ext:code>
+   </definition>
+   <!--Anaphylaxis due to rotavirus vaccine (disorder)-CODE:/CodeSystem/SNOMEDCT/Version/2017-09/Code/428331000124103/Info-->
+      <definition>
+      <cql-ext:code code="428331000124103" codeSystem="2.16.840.1.113883.6.96"
+                    codeSystemName="SNOMEDCT">
+         <displayName value="Anaphylaxis due to rotavirus vaccine (disorder)"/>
+      </cql-ext:code>
+   </definition>
+   <!--Anaphylaxis due to Hepatitis B vaccine (disorder)-CODE:/CodeSystem/SNOMEDCT/Version/2017-09/Code/428321000124101/Info-->
+      <definition>
+      <cql-ext:code code="428321000124101" codeSystem="2.16.840.1.113883.6.96"
+                    codeSystemName="SNOMEDCT">
+         <displayName value="Anaphylaxis due to Hepatitis B vaccine (disorder)"/>
+      </cql-ext:code>
+   </definition>
+   <!--rotavirus, live, monovalent vaccine-CODE:/CodeSystem/CVX/Version/2017-11/Code/119/Info-->
+      <definition>
+      <cql-ext:code code="119" codeSystem="2.16.840.1.113883.12.292" codeSystemName="CVX">
+         <displayName value="rotavirus, live, monovalent vaccine"/>
+      </cql-ext:code>
+   </definition>
+   <!--Pneumococcal vaccine adverse reaction (disorder)-CODE:/CodeSystem/SNOMEDCT/Version/2017-09/Code/293116002/Info-->
+      <definition>
+      <cql-ext:code code="293116002" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMEDCT">
+         <displayName value="Pneumococcal vaccine adverse reaction (disorder)"/>
+      </cql-ext:code>
+   </definition>
+   <!--Anaphylaxis due to Haemophilus influenzae type b vaccine (disorder)-CODE:/CodeSystem/SNOMEDCT/Version/2017-09/Code/433621000124101/Info-->
+      <definition>
+      <cql-ext:code code="433621000124101" codeSystem="2.16.840.1.113883.6.96"
+                    codeSystemName="SNOMEDCT">
+         <displayName value="Anaphylaxis due to Haemophilus influenzae type b vaccine (disorder)"/>
+      </cql-ext:code>
+   </definition>
+   <!--Discharge to home for hospice care (procedure)-CODE:/CodeSystem/SNOMEDCT/Version/2017-09/Code/428361000124107/Info-->
+      <definition>
+      <cql-ext:code code="428361000124107" codeSystem="2.16.840.1.113883.6.96"
+                    codeSystemName="SNOMEDCT">
+         <displayName value="Discharge to home for hospice care (procedure)"/>
+      </cql-ext:code>
+   </definition>
+   <!--Discharge to healthcare facility for hospice care (procedure)-CODE:/CodeSystem/SNOMEDCT/Version/2017-09/Code/428371000124100/Info-->
+      <definition>
+      <cql-ext:code code="428371000124100" codeSystem="2.16.840.1.113883.6.96"
+                    codeSystemName="SNOMEDCT">
+         <displayName value="Discharge to healthcare facility for hospice care (procedure)"/>
+      </cql-ext:code>
+   </definition>
+   <relatedDocument typeCode="COMP">
+      <expressionDocument>
+         <id root="4D2E4A8A-40FC-4750-84B7-A16BCB6494F3"/>
+         <text mediaType="text/cql">
+            <reference value="https://emeasuretool.cms.gov/libraries/b2802b7a-3580-4be8-9458-921aea62b78c/ChildhoodImmunizationStatus-8.3.000.cql"/>
+            <translation mediaType="application/elm+xml">
+               <reference value="https://emeasuretool.cms.gov/libraries/b2802b7a-3580-4be8-9458-921aea62b78c/ChildhoodImmunizationStatus-8.3.000.xml"/>
+            </translation>
+            <translation mediaType="application/elm+json">
+               <reference value="https://emeasuretool.cms.gov/libraries/b2802b7a-3580-4be8-9458-921aea62b78c/ChildhoodImmunizationStatus-8.3.000.json"/>
+            </translation>
+         </text>
+         <setId extension="b2802b7a-3580-4be8-9458-921aea62b78c"
+                identifierName="ChildhoodImmunizationStatus"
+                root="https://emeasuretool.cms.gov/libraries"/>
+         <versionNumber value="8.3.000"/>
+      </expressionDocument>
+   </relatedDocument>
+   <relatedDocument typeCode="COMP">
+      <expressionDocument>
+         <id root="4028038268d3a5fe016939cd47752ac8"/>
+         <text mediaType="text/cql">
+            <reference value="https://emeasuretool.cms.gov/libraries/64299b80-f383-4dc9-82e4-d6ef0b271b11/Hospice-2.0.000.cql"/>
+            <translation mediaType="application/elm+xml">
+               <reference value="https://emeasuretool.cms.gov/libraries/64299b80-f383-4dc9-82e4-d6ef0b271b11/Hospice-2.0.000.xml"/>
+            </translation>
+            <translation mediaType="application/elm+json">
+               <reference value="https://emeasuretool.cms.gov/libraries/64299b80-f383-4dc9-82e4-d6ef0b271b11/Hospice-2.0.000.json"/>
+            </translation>
+         </text>
+         <setId extension="64299b80-f383-4dc9-82e4-d6ef0b271b11" identifierName="Hospice"
+                root="https://emeasuretool.cms.gov/libraries"/>
+         <versionNumber value="2.0.000"/>
+      </expressionDocument>
+   </relatedDocument>
+   <relatedDocument typeCode="COMP">
+      <expressionDocument>
+         <id root="4028038268434da20168531138e502de"/>
+         <text mediaType="text/cql">
+            <reference value="https://emeasuretool.cms.gov/libraries/8bdc0a19-b210-4a58-8a07-f5d95a34eca9/MATGlobalCommonFunctions-4.0.000.cql"/>
+            <translation mediaType="application/elm+xml">
+               <reference value="https://emeasuretool.cms.gov/libraries/8bdc0a19-b210-4a58-8a07-f5d95a34eca9/MATGlobalCommonFunctions-4.0.000.xml"/>
+            </translation>
+            <translation mediaType="application/elm+json">
+               <reference value="https://emeasuretool.cms.gov/libraries/8bdc0a19-b210-4a58-8a07-f5d95a34eca9/MATGlobalCommonFunctions-4.0.000.json"/>
+            </translation>
+         </text>
+         <setId extension="8bdc0a19-b210-4a58-8a07-f5d95a34eca9"
+                identifierName="MATGlobalCommonFunctions"
+                root="https://emeasuretool.cms.gov/libraries"/>
+         <versionNumber value="4.0.000"/>
+      </expressionDocument>
+   </relatedDocument>
+   <controlVariable>
+      <measurePeriod>
+         <id extension="measureperiod" root="76bc8559-d55d-46c6-ba8e-4abe5308919e"/>
+         <code code="MSRTP" codeSystem="2.16.840.1.113883.5.4">
+            <originalText value="Measurement Period"/>
+         </code>
+         <value xsi:type="PIVL_TS">
+            <phase highClosed="true" lowClosed="true">
+               <low value="20190101"/>
+               <width unit="a" value="1" xsi:type="PQ"/>
+            </phase>
+            <period unit="a" value="1"/>
+         </value>
+      </measurePeriod>
+   </controlVariable>
+   <subjectOf>
+      <measureAttribute>
+         <code nullFlavor="OTH">
+            <originalText value="eCQM Identifier (Measure Authoring Tool)"/>
+         </code>
+         <value mediaType="text/plain" value="117" xsi:type="ED"/>
+      </measureAttribute>
+   </subjectOf>
+   <subjectOf>
+      <measureAttribute>
+         <code nullFlavor="OTH">
+            <originalText value="NQF Number"/>
+         </code>
+         <value mediaType="text/plain" value="Not Applicable" xsi:type="ED"/>
+      </measureAttribute>
+   </subjectOf>
+   <subjectOf>
+      <measureAttribute>
+         <code code="COPY" codeSystem="2.16.840.1.113883.5.4">
+            <displayName value="Copyright"/>
+         </code>
+         <value mediaType="text/plain"
+                value="This Physician Performance Measure (Measure) and related data specifications are owned and were developed by the National Committee for Quality Assurance (NCQA). NCQA is not responsible for any use of the Measure. NCQA makes no representations, warranties, or endorsement about the quality of any organization or physician that uses or reports performance measures and NCQA has no liability to anyone who relies on such measures or specifications. NCQA holds a copyright in the Measure. The Measure can be reproduced and distributed, without modification, for noncommercial purposes (eg, use by healthcare providers in connection with their practices) without obtaining approval from NCQA. Commercial use is defined as the sale, licensing, or distribution of the Measure for commercial gain, or incorporation of the Measure into a product or service that is sold, licensed or distributed for commercial gain. All commercial uses or requests for modification must be approved by NCQA and are subject to a license at the discretion of NCQA. (C) 2012-2019 National Committee for Quality Assurance. All Rights Reserved. &#xA;&#xA;Limited proprietary coding is contained in the Measure specifications for user convenience. Users of proprietary code sets should obtain all necessary licenses from the owners of the code sets. NCQA disclaims all liability for use or accuracy of any third party codes contained in the specifications.&#xA;&#xA;CPT(R) contained in the Measure specifications is copyright 2004-2018 American Medical Association. LOINC(R) copyright 2004-2018 Regenstrief Institute, Inc. This material contains SNOMED Clinical Terms(R) (SNOMED CT[R]) copyright 2004-2018 International Health Terminology Standards Development Organisation. ICD-10 copyright 2018 World Health Organization. All Rights Reserved."
+                xsi:type="ED"/>
+      </measureAttribute>
+   </subjectOf>
+   <subjectOf>
+      <measureAttribute>
+         <code code="DISC" codeSystem="2.16.840.1.113883.5.4">
+            <displayName value="Disclaimer"/>
+         </code>
+         <value mediaType="text/plain"
+                value="The performance Measure is not a clinical guideline and does not establish a standard of medical care, and has not been tested for all potential applications. THE MEASURE AND SPECIFICATIONS ARE PROVIDED &quot;AS IS&quot; WITHOUT WARRANTY OF ANY KIND.&#xA; &#xA;Due to technical limitations, registered trademarks are indicated by (R) or [R] and unregistered trademarks are indicated by (TM) or [TM]."
+                xsi:type="ED"/>
+      </measureAttribute>
+   </subjectOf>
+   <subjectOf>
+      <measureAttribute>
+         <code code="MSRSCORE" codeSystem="2.16.840.1.113883.5.4">
+            <displayName value="Measure Scoring"/>
+         </code>
+         <value code="PROPOR" codeSystem="2.16.840.1.113883.5.1063" xsi:type="CD">
+            <displayName value="Proportion"/>
+         </value>
+      </measureAttribute>
+   </subjectOf>
+   <subjectOf>
+      <measureAttribute>
+         <code code="MSRTYPE" codeSystem="2.16.840.1.113883.5.4">
+            <displayName value="Measure Type"/>
+         </code>
+         <value code="PROCESS" codeSystem="2.16.840.1.113883.5.1063" xsi:type="CD">
+            <displayName value="PROCESS"/>
+         </value>
+      </measureAttribute>
+   </subjectOf>
+   <subjectOf>
+      <measureAttribute>
+         <code code="STRAT" codeSystem="2.16.840.1.113883.5.4">
+            <displayName value="Stratification"/>
+         </code>
+         <value mediaType="text/plain" value="None" xsi:type="ED"/>
+      </measureAttribute>
+   </subjectOf>
+   <subjectOf>
+      <measureAttribute>
+         <code code="MSRADJ" codeSystem="2.16.840.1.113883.5.4">
+            <displayName value="Risk Adjustment"/>
+         </code>
+         <value mediaType="text/plain" value="None" xsi:type="ED"/>
+      </measureAttribute>
+   </subjectOf>
+   <subjectOf>
+      <measureAttribute>
+         <code code="MSRAGG" codeSystem="2.16.840.1.113883.5.4">
+            <displayName value="Rate Aggregation"/>
+         </code>
+         <value mediaType="text/plain" value="None" xsi:type="ED"/>
+      </measureAttribute>
+   </subjectOf>
+   <subjectOf>
+      <measureAttribute>
+         <code code="RAT" codeSystem="2.16.840.1.113883.5.4">
+            <displayName value="Rationale"/>
+         </code>
+         <value mediaType="text/plain"
+                value="Infants and toddlers are particularly vulnerable to infectious diseases because their immune systems have not built up the necessary defenses to fight infection (Centers for Disease Control and Prevention 2017a). Most childhood vaccines are between 90 and 99 percent effective in preventing diseases (HealthyChildren 2015). Vaccination of each U.S. birth cohort with the current childhood immunization schedule prevents approximately 42,000 deaths and 20 million cases of disease and saves nearly $14 billion in direct costs and $69 billion in societal costs each year (Zhou 2014). &#xA;&#xA;Immunizing a child not only protects that child's health but also the health of the community, especially for those who are not immunized or are unable to be immunized due to other health complications (Centers for Disease Control and Prevention 2017b). When the majority of the community is immunized against a disease, other members of the community are also protected because herd immunity shields them. (National Institute of Allergy and Infectious Diseases 2014)."
+                xsi:type="ED"/>
+      </measureAttribute>
+   </subjectOf>
+   <subjectOf>
+      <measureAttribute>
+         <code code="CRS" codeSystem="2.16.840.1.113883.5.4">
+            <displayName value="Clinical Recommendation Statement"/>
+         </code>
+         <value mediaType="text/plain"
+                value="Advisory Committee on Immunization Practices (ACIP) Recommended Immunization Schedule for Children and Adolescents Aged 18 Years or Younger, United States, 2018 (Centers for Disease Control and Prevention 2018)&#xA;&#xA;Hepatitis B (HepB)&#xA;&quot;Minimum age: birth&quot;&#xA;&quot;Birth Dose (Monovalent HepB vaccine only):&#xA;-- Mother is HBsAg-Negative: 1 dose within 24 hours of birth for medically stable infants &gt;2,000 grams. Infants &lt;2,000 grams administer 1 dose at&#xA;chronological age 1 month or hospital discharge.&#xA;-- Mother is HBsAg-Positive: Give HepB vaccine and 0.5 mL of HBIG (at separate anatomic sites) within 12 hours of birth, regardless of birth weight. Test for HBsAg and anti-HBs at age 9–12 months. If HepB series is delayed, test 1–2 months after final dose.&#xA;-- Mother’s HBsAg status is unknown: Give HepB vaccine within 12 hours of birth, regardless of birth weight. For infants &lt;2,000 grams, give 0.5 mL of HBIG in addition to HepB vaccine within 12 hours of birth. Determine mother’s HBsAg status as soon as possible. If mother is HBsAg-positive, give 0.5 mL of HBIG to infants &gt;2,000 grams as soon as possible, but no later than 7 days of age.&#xA;Routine Series:&#xA;-- A complete series is 3 doses at 0, 1–2, and 6–18 months. (Monovalent HepB vaccine should be used for doses given before age 6 weeks.)&#xA;-- Infants who did not receive a birth dose should begin the series as soon as feasible.&#xA;-- Administration of 4 doses is permitted when a combination vaccine containing HepB is used after the birth dose.&#xA;-- Minimum age for the final (3rd or 4th) dose: 24 weeks.&#xA;-- Minimum Intervals: Dose 1 to Dose 2: 4 weeks / Dose 2 to Dose 3: 8 weeks / Dose 1 to Dose 3: 16 weeks. (When 4 doses are given, substitute &quot;Dose 4&quot; for &quot;Dose 3&quot; in these calculations.) &quot;&#xA;&#xA;Diptheria, tetanus, acellular pertussis vaccinations (DTap)&#xA;&quot;Minimum age: 6 weeks [4 years for Kinrix or Quadracel] &quot;&#xA;&quot;Routine vaccination:&#xA;-- 5-dose series at 2, 4, 6, and 15–18 months, and 4–6 years.&#xA;Prospectively: A 4th dose may be given as early as age 12 months if at least 6 months have elapsed since the 3rd dose.&#xA;Retrospectively: A 4th dose that was inadvertently given as early as 12 months may be counted if at least 4 months have elapsed since the 3rd dose. &quot;&#xA;&#xA;Hib (Haemophilus influenzae type b)&#xA;&quot;Minimum age: 6 weeks&quot;&#xA;&quot;Routine vaccination:&#xA;-- ActHIB, Hiberix, or Pentacel: 4-dose series at 2, 4, 6, and 12–15 months.&#xA;-- PedvaxHIB: 3-dose series at 2, 4, and 12–15 months.&quot;&#xA;-- &#xA;&#xA;Polio (IPV) &#xA;&quot;Minimum age: 6 weeks&quot;&#xA;&quot;Routine vaccination:&#xA;-- 4-dose series at ages 2, 4, 6–18 months, and 4–6 years. Administer the final dose on or after the 4th birthday and at least 6 months after the previous dose.&quot;&#xA;&#xA;Measles, mumps, rubella (MMR)&#xA;&quot;Minimum age: 12 months for routine vaccination&quot;&#xA;&quot;Routine vaccination:&#xA;-- 2-dose series at 12–15 months and 4–6 years.&#xA;-- The 2nd dose may be given as early as 4 weeks after the 1st dose. &quot;&#xA;&#xA;Pneumococcal conjugate (PCV13)&#xA;&quot;Minimum age: 6 weeks [PCV13]&quot;&#xA;&quot;Routine vaccination with PCV13:&#xA;-- 4-dose series at 2, 4, 6, and 12–15 months. &quot;&#xA;&#xA;Varicella (Var) &#xA;&quot;Minimum age: 12 months&quot;&#xA;&quot;Routine vaccination:&#xA;-- 2-dose series: 12–15 months and 4–6 years.&#xA;-- The 2nd dose may be given as early as 3 months after the 1st dose (a dose given after a 4-week interval may be counted).&quot;&#xA;&#xA;Hepatitis A (HepA)&#xA;&quot;Minimum age: 12 months&quot;&#xA;&quot;Routine vaccination:&#xA;-- 2 doses, separated by 6-18 months, between the 1st and 2nd birthdays. (A series begun before the 2nd birthday should be completed even if the child turns 2 before the second dose is given.)&quot;&#xA;&#xA;Rotavirus (RV) &#xA;&quot;Minimum age: 6 weeks&quot;&#xA;&quot;Routine vaccination:&#xA;Rotarix: 2-dose series at 2 and 4 months.&#xA;RotaTeq: 3-dose series at 2, 4, and 6 months.&#xA;If any dose in the series is either RotaTeq or unknown, default to 3-dose series. &quot;&#xA;&#xA; &#xA;Influenza (inactivated influenza vaccine (IIV) &#xA;&quot;Minimum age: 6 months&quot;&#xA;&quot;Routine vaccination:&#xA;-- Administer an age-appropriate formulation and dose of influenza vaccine annually. Children 6 months–8 years who did not receive at least 2 doses of influenza vaccine before July 1, 2017 should receive 2 doses separated by at least 4 weeks. &quot;"
+                xsi:type="ED"/>
+      </measureAttribute>
+   </subjectOf>
+   <subjectOf>
+      <measureAttribute>
+         <code code="IDUR" codeSystem="2.16.840.1.113883.5.4">
+            <displayName value="Improvement Notation"/>
+         </code>
+         <value mediaType="text/plain" value="Higher score equals better quality" xsi:type="ED"/>
+      </measureAttribute>
+   </subjectOf>
+   <subjectOf>
+      <measureAttribute>
+         <code code="REF" codeSystem="2.16.840.1.113883.5.4">
+            <displayName value="Reference"/>
+         </code>
+         <value mediaType="text/plain"
+                value="Centers for Disease Control and Prevention. 2017a. &quot;Infant Immunizations FAQs&quot; https://www.cdc.gov/vaccines/parents/parent-questions.html"
+                xsi:type="ED"/>
+      </measureAttribute>
+   </subjectOf>
+   <subjectOf>
+      <measureAttribute>
+         <code code="REF" codeSystem="2.16.840.1.113883.5.4">
+            <displayName value="Reference"/>
+         </code>
+         <value mediaType="text/plain"
+                value="HealthyChildren. 2015. &quot;Safety &amp; Prevention: Why Immunize Your Child.&quot; https://www.healthychildren.org/english/safety-prevention/immunizations/Pages/Why-Immunize-Your-Child.aspx"
+                xsi:type="ED"/>
+      </measureAttribute>
+   </subjectOf>
+   <subjectOf>
+      <measureAttribute>
+         <code code="REF" codeSystem="2.16.840.1.113883.5.4">
+            <displayName value="Reference"/>
+         </code>
+         <value mediaType="text/plain"
+                value="Zhou, F., A. Shefer, J. Wenger, et al. 2014. &quot;Economic Evaluation of the Routine Childhood Immunization Program in the United States, 2009.&quot; Pediatrics &quot;133(4). doi:10.1542/peds.2013-0698d."
+                xsi:type="ED"/>
+      </measureAttribute>
+   </subjectOf>
+   <subjectOf>
+      <measureAttribute>
+         <code code="REF" codeSystem="2.16.840.1.113883.5.4">
+            <displayName value="Reference"/>
+         </code>
+         <value mediaType="text/plain"
+                value="National Institute of Allergy and Infectious Diseases. 2014. &quot; Vaccine Benefits&quot; https://www.niaid.nih.gov/research/vaccine-benefits"
+                xsi:type="ED"/>
+      </measureAttribute>
+   </subjectOf>
+   <subjectOf>
+      <measureAttribute>
+         <code code="REF" codeSystem="2.16.840.1.113883.5.4">
+            <displayName value="Reference"/>
+         </code>
+         <value mediaType="text/plain"
+                value="Centers for Disease Control and Prevention. 2018. &quot;Recommended Immunization Schedule for Children and Adolescents Aged 18 Years or Younger, United States, 2018.&quot; https://www.cdc.gov/vaccines/schedules/downloads/child/0-18yrs-child-combined-schedule.pdf"
+                xsi:type="ED"/>
+      </measureAttribute>
+   </subjectOf>
+   <subjectOf>
+      <measureAttribute>
+         <code code="REF" codeSystem="2.16.840.1.113883.5.4">
+            <displayName value="Reference"/>
+         </code>
+         <value mediaType="text/plain"
+                value="Centers for Disease Control and Prevention. 2017b. &quot;Vaccines &amp; Immunizations: Why Are Childhood Vaccines So Important?&quot; https://www.cdc.gov/vaccines/vac-gen/howvpd.htm"
+                xsi:type="ED"/>
+      </measureAttribute>
+   </subjectOf>
+   <subjectOf>
+      <measureAttribute>
+         <code code="DEF" codeSystem="2.16.840.1.113883.5.4">
+            <displayName value="Definition"/>
+         </code>
+         <value mediaType="text/plain"
+                value="Recommended vaccines: Vaccines and the schedule of vaccines as recommended by the Advisory Committee on Immunization Practices (ACIP) for children two years of age. The measure may differ slightly from the ACIP recommendations because the measure focuses on immunizations that are appropriate by age 2. Also, there may be small differences when there are shortages for a particular vaccine."
+                xsi:type="ED"/>
+      </measureAttribute>
+   </subjectOf>
+   <subjectOf>
+      <measureAttribute>
+         <code code="GUIDE" codeSystem="2.16.840.1.113883.5.4">
+            <displayName value="Guidance"/>
+         </code>
+         <value mediaType="text/plain"
+                value="For the MMR, hepatitis B, VZV and hepatitis A vaccines, numerator inclusion criteria include: evidence of receipt of the recommended vaccine; documented history of the illness; or, a seropositive test result for the antigen. For the DTaP, IPV, HiB, pneumococcal conjugate, rotavirus, and influenza vaccines, numerator inclusion criteria include only evidence of receipt of the recommended vaccine. &#xA;&#xA;Patients may be included in the numerator for a particular antigen if they had an anaphylactic reaction to the vaccine. Patients may be included in the numerator for the DTaP vaccine if they have encephalopathy. Patients may be included in the numerator for the IPV vaccine if they have had an anaphylactic reaction to streptomycin, polymyxin B, or neomycin. Patients may be included in the numerator for the influenza, MMR, or VZV vaccines if they have cancer of lymphoreticular or histiocytic tissue, multiple myeloma, leukemia, have had an anaphylactic reaction to neomycin, have Immunodefiency, or have HIV. Patients may be included in the numerator for the hepatitis B vaccine if they have had an anaphylactic reaction to common baker's yeast.&#xA;&#xA;The measure allows a grace period by measuring compliance with these recommendations between birth and age two."
+                xsi:type="ED"/>
+      </measureAttribute>
+   </subjectOf>
+   <subjectOf>
+      <measureAttribute>
+         <code code="TRANF" codeSystem="2.16.840.1.113883.5.4">
+            <displayName value="Transmission Format"/>
+         </code>
+         <value mediaType="text/plain" value="TBD" xsi:type="ED"/>
+      </measureAttribute>
+   </subjectOf>
+   <subjectOf>
+      <measureAttribute>
+         <code code="IPOP" codeSystem="2.16.840.1.113883.5.4">
+            <displayName value="Initial Population"/>
+         </code>
+         <value mediaType="text/plain"
+                value="Children who turn 2 years of age during the measurement period and who have a visit during the measurement period"
+                xsi:type="ED"/>
+      </measureAttribute>
+   </subjectOf>
+   <subjectOf>
+      <measureAttribute>
+         <code code="DENOM" codeSystem="2.16.840.1.113883.5.4">
+            <displayName value="Denominator"/>
+         </code>
+         <value mediaType="text/plain" value="Equals Initial Population" xsi:type="ED"/>
+      </measureAttribute>
+   </subjectOf>
+   <subjectOf>
+      <measureAttribute>
+         <code code="DENEX" codeSystem="2.16.840.1.113883.5.4">
+            <displayName value="Denominator Exclusions"/>
+         </code>
+         <value mediaType="text/plain"
+                value="Exclude patients whose hospice care overlaps the measurement period"
+                xsi:type="ED"/>
+      </measureAttribute>
+   </subjectOf>
+   <subjectOf>
+      <measureAttribute>
+         <code code="NUMER" codeSystem="2.16.840.1.113883.5.4">
+            <displayName value="Numerator"/>
+         </code>
+         <value mediaType="text/plain"
+                value="Children who have evidence showing they received recommended vaccines, had documented history of the illness, had a seropositive test result, or had an allergic reaction to the vaccine by their second birthday"
+                xsi:type="ED"/>
+      </measureAttribute>
+   </subjectOf>
+   <subjectOf>
+      <measureAttribute>
+         <code code="NUMEX" codeSystem="2.16.840.1.113883.5.4">
+            <displayName value="Numerator Exclusions"/>
+         </code>
+         <value mediaType="text/plain" value="Not Applicable" xsi:type="ED"/>
+      </measureAttribute>
+   </subjectOf>
+   <subjectOf>
+      <measureAttribute>
+         <code code="DENEXCEP" codeSystem="2.16.840.1.113883.5.4">
+            <displayName value="Denominator Exceptions"/>
+         </code>
+         <value mediaType="text/plain" value="None" xsi:type="ED"/>
+      </measureAttribute>
+   </subjectOf>
+   <subjectOf>
+      <measureAttribute>
+         <code code="SDE" codeSystem="2.16.840.1.113883.5.4">
+            <displayName value="Supplemental Data Elements"/>
+         </code>
+         <value mediaType="text/plain"
+                value="For every patient evaluated by this measure also identify payer, race, ethnicity and sex"
+                xsi:type="ED"/>
+      </measureAttribute>
+   </subjectOf>
+   <componentOf>
+      <qualityMeasureSet classCode="ACT">
+         <id root="a4067dae-62e4-4795-bcc4-20d5d4e71059"/>
+         <title value="None"/>
+      </qualityMeasureSet>
+   </componentOf>
+   <!--Data Criteria Section-->
+   <component>
+      <dataCriteriaSection>
+         <templateId>
+            <item extension="2018-05-01" root="2.16.840.1.113883.10.20.28.2.6"/>
+         </templateId>
+         <code code="57025-9" codeSystem="2.16.840.1.113883.6.1"/>
+         <title value="Data Criteria Section"/>
+         <text/>
+         <entry typeCode="DRIV">
+            <localVariableName value="EncounterInpatient_EncounterPerformed_nZxih"/>
+            <encounterCriteria classCode="ENC" moodCode="EVN">
+               <templateId>
+                  <item extension="2017-08-01" root="2.16.840.1.113883.10.20.28.4.5"/>
+               </templateId>
+               <id extension="EncounterInpatient_EncounterPerformed"
+                   root="59c3933e-c568-4119-b89d-c29b7c752ef3"/>
+               <code valueSet="2.16.840.1.113883.3.666.5.307"/>
+               <title value="Encounter, Performed"/>
+               <statusCode code="COMPLETED"/>
+            </encounterCriteria>
+         </entry>
+         <entry typeCode="DRIV">
+            <localVariableName value="DTaPVaccine_ImmunizationAdministered_cLJS1"/>
+            <substanceAdministrationCriteria classCode="SBADM" moodCode="EVN">
+               <templateId>
+                  <item extension="2018-05-01" root="2.16.840.1.113883.10.20.28.4.112"/>
+               </templateId>
+               <id extension="DTaPVaccine_ImmunizationAdministered"
+                   root="a0a28b0b-1c29-4070-b120-6d737a6972b9"/>
+               <code code="416118004" codeSystem="2.16.840.1.113883.6.96">
+                  <displayName value="Administration"/>
+               </code>
+               <title value="Immunization, Administered"/>
+               <statusCode code="COMPLETED"/>
+			            <participation typeCode="CSM">
+                  <role classCode="MANU">
+                     <playingManufacturedMaterial classCode="MMAT" determinerCode="KIND">
+                        <code valueSet="2.16.840.1.113883.3.464.1003.196.12.1214"/>
+                     </playingManufacturedMaterial>
+                  </role>
+               </participation>
+		          </substanceAdministrationCriteria>
+         </entry>
+         <entry typeCode="DRIV">
+            <localVariableName value="PneumococcalConjugateVaccine_ImmunizationAdministered_cr5BI"/>
+            <substanceAdministrationCriteria classCode="SBADM" moodCode="EVN">
+               <templateId>
+                  <item extension="2018-05-01" root="2.16.840.1.113883.10.20.28.4.112"/>
+               </templateId>
+               <id extension="PneumococcalConjugateVaccine_ImmunizationAdministered"
+                   root="d8656780-61b9-4cc9-b366-ac61a4844c89"/>
+               <code code="416118004" codeSystem="2.16.840.1.113883.6.96">
+                  <displayName value="Administration"/>
+               </code>
+               <title value="Immunization, Administered"/>
+               <statusCode code="COMPLETED"/>
+			            <participation typeCode="CSM">
+                  <role classCode="MANU">
+                     <playingManufacturedMaterial classCode="MMAT" determinerCode="KIND">
+                        <code valueSet="2.16.840.1.113883.3.464.1003.196.12.1221"/>
+                     </playingManufacturedMaterial>
+                  </role>
+               </participation>
+		          </substanceAdministrationCriteria>
+         </entry>
+         <entry typeCode="DRIV">
+            <localVariableName value="Intussusception_Diagnosis_q8E9W"/>
+            <observationCriteria classCode="OBS" moodCode="EVN">
+               <templateId>
+                  <item extension="2017-08-01" root="2.16.840.1.113883.10.20.28.4.110"/>
+               </templateId>
+               <id extension="Intussusception_Diagnosis"
+                   root="560a7202-b872-469b-aaae-521c402b733a"/>
+               <code code="282291009" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT">
+                  <displayName value="Diagnosis"/>
+               </code>
+               <title value="Diagnosis"/>
+               <statusCode code="COMPLETED"/>
+               <value valueSet="2.16.840.1.113883.3.464.1003.199.12.1056" xsi:type="CD"/>
+            </observationCriteria>
+         </entry>
+         <entry typeCode="DRIV">
+            <localVariableName value="VaricellaZoster_Diagnosis_nrpBr"/>
+            <observationCriteria classCode="OBS" moodCode="EVN">
+               <templateId>
+                  <item extension="2017-08-01" root="2.16.840.1.113883.10.20.28.4.110"/>
+               </templateId>
+               <id extension="VaricellaZoster_Diagnosis"
+                   root="40280381-3d61-56a7-013e-6224e2cd2634"/>
+               <code code="282291009" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT">
+                  <displayName value="Diagnosis"/>
+               </code>
+               <title value="Diagnosis"/>
+               <statusCode code="COMPLETED"/>
+               <value valueSet="2.16.840.1.113883.3.464.1003.110.12.1039" xsi:type="CD"/>
+            </observationCriteria>
+         </entry>
+         <entry typeCode="DRIV">
+            <localVariableName value="MalignantNeoplasmofLymphaticandHematopoieticTissue_Diagnosis_yXuE1"/>
+            <observationCriteria classCode="OBS" moodCode="EVN">
+               <templateId>
+                  <item extension="2017-08-01" root="2.16.840.1.113883.10.20.28.4.110"/>
+               </templateId>
+               <id extension="MalignantNeoplasmofLymphaticandHematopoieticTissue_Diagnosis"
+                   root="536e0100-8a5f-49b1-8c33-d4d8fe53464e"/>
+               <code code="282291009" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT">
+                  <displayName value="Diagnosis"/>
+               </code>
+               <title value="Diagnosis"/>
+               <statusCode code="COMPLETED"/>
+               <value valueSet="2.16.840.1.113883.3.464.1003.108.12.1009" xsi:type="CD"/>
+            </observationCriteria>
+         </entry>
+         <entry typeCode="DRIV">
+            <localVariableName value="HiBVaccine(3doseschedule)Administered_ProcedurePerformed_xgCdY"/>
+            <procedureCriteria classCode="PROC" moodCode="EVN">
+               <templateId>
+                  <item extension="2018-05-01" root="2.16.840.1.113883.10.20.28.4.67"/>
+               </templateId>
+               <id extension="HiBVaccine(3doseschedule)Administered_ProcedurePerformed"
+                   root="64fa0bd3-3184-4d59-a12e-421085f409ad"/>
+               <code valueSet="2.16.840.1.113883.3.464.1003.110.12.1084"/>
+               <title value="Procedure, Performed"/>
+               <statusCode code="COMPLETED"/>
+            </procedureCriteria>
+         </entry>
+         <entry typeCode="DRIV">
+            <localVariableName value="AnaphylacticReactiontoHepatitisAVaccine_Diagnosis_2hlms"/>
+            <observationCriteria classCode="OBS" moodCode="EVN">
+               <templateId>
+                  <item extension="2017-08-01" root="2.16.840.1.113883.10.20.28.4.110"/>
+               </templateId>
+               <id extension="AnaphylacticReactiontoHepatitisAVaccine_Diagnosis"
+                   root="40280381-3d61-56a7-013e-6224e2ce2645"/>
+               <code code="282291009" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT">
+                  <displayName value="Diagnosis"/>
+               </code>
+               <title value="Diagnosis"/>
+               <statusCode code="COMPLETED"/>
+               <value valueSet="2.16.840.1.113883.3.464.1003.199.12.1026" xsi:type="CD"/>
+            </observationCriteria>
+         </entry>
+         <entry typeCode="DRIV">
+            <localVariableName value="Mumps_Diagnosis_ZBgQi"/>
+            <observationCriteria classCode="OBS" moodCode="EVN">
+               <templateId>
+                  <item extension="2017-08-01" root="2.16.840.1.113883.10.20.28.4.110"/>
+               </templateId>
+               <id extension="Mumps_Diagnosis" root="40280381-3d61-56a7-013e-6224e2cc2616"/>
+               <code code="282291009" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT">
+                  <displayName value="Diagnosis"/>
+               </code>
+               <title value="Diagnosis"/>
+               <statusCode code="COMPLETED"/>
+               <value valueSet="2.16.840.1.113883.3.464.1003.110.12.1032" xsi:type="CD"/>
+            </observationCriteria>
+         </entry>
+         <entry typeCode="DRIV">
+            <localVariableName value="RubellaAntibodyTest(IgGAntibodyTiter)_LaboratoryTestPerformed_IhJ1e"/>
+            <observationCriteria classCode="OBS" moodCode="EVN">
+               <templateId>
+                  <item extension="2017-08-01" root="2.16.840.1.113883.10.20.28.4.42"/>
+               </templateId>
+               <id extension="RubellaAntibodyTest(IgGAntibodyTiter)_LaboratoryTestPerformed"
+                   root="169f351c-aa38-44a6-962b-059bb2a00a4b"/>
+               <code valueSet="2.16.840.1.113883.3.464.1003.198.12.1063"/>
+               <title value="Laboratory Test, Performed"/>
+               <statusCode code="COMPLETED"/>
+            </observationCriteria>
+         </entry>
+         <entry typeCode="DRIV">
+            <localVariableName value="DisordersoftheImmuneSystem_Diagnosis_hryyp"/>
+            <observationCriteria classCode="OBS" moodCode="EVN">
+               <templateId>
+                  <item extension="2017-08-01" root="2.16.840.1.113883.10.20.28.4.110"/>
+               </templateId>
+               <id extension="DisordersoftheImmuneSystem_Diagnosis"
+                   root="40280381-3d61-56a7-013e-6224e2cc261d"/>
+               <code code="282291009" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT">
+                  <displayName value="Diagnosis"/>
+               </code>
+               <title value="Diagnosis"/>
+               <statusCode code="COMPLETED"/>
+               <value valueSet="2.16.840.1.113883.3.464.1003.120.12.1001" xsi:type="CD"/>
+            </observationCriteria>
+         </entry>
+         <entry typeCode="DRIV">
+            <localVariableName value="Payer_PatientCharacteristicPayer_rDzCX"/>
+            <observationCriteria classCode="OBS" moodCode="EVN">
+               <templateId>
+                  <item extension="2017-05-01" root="2.16.840.1.113883.10.20.28.4.58"/>
+               </templateId>
+               <id extension="Payer_PatientCharacteristicPayer"
+                   root="d1383c17-6f21-4ae4-b569-6390e7995da3"/>
+               <code code="48768-6" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC">
+                  <displayName value="Payer"/>
+               </code>
+               <title value="Patient Characteristic Payer"/>
+               <statusCode code="COMPLETED"/>
+               <value valueSet="2.16.840.1.114222.4.11.3591" xsi:type="CD"/>
+            </observationCriteria>
+         </entry>
+         <entry typeCode="DRIV">
+            <localVariableName value="HiBVaccine(4doseschedule)Administered_ProcedurePerformed_A4YzH"/>
+            <procedureCriteria classCode="PROC" moodCode="EVN">
+               <templateId>
+                  <item extension="2018-05-01" root="2.16.840.1.113883.10.20.28.4.67"/>
+               </templateId>
+               <id extension="HiBVaccine(4doseschedule)Administered_ProcedurePerformed"
+                   root="90bdad67-931c-4eab-b23b-d3326c671a7c"/>
+               <code valueSet="2.16.840.1.113883.3.464.1003.110.12.1086"/>
+               <title value="Procedure, Performed"/>
+               <statusCode code="COMPLETED"/>
+            </procedureCriteria>
+         </entry>
+         <entry typeCode="DRIV">
+            <localVariableName value="RotavirusVaccine(3doseschedule)Administered_ProcedurePerformed_8boCV"/>
+            <procedureCriteria classCode="PROC" moodCode="EVN">
+               <templateId>
+                  <item extension="2018-05-01" root="2.16.840.1.113883.10.20.28.4.67"/>
+               </templateId>
+               <id extension="RotavirusVaccine(3doseschedule)Administered_ProcedurePerformed"
+                   root="6646461a-7b4d-4603-8c83-77c306dfc284"/>
+               <code valueSet="2.16.840.1.113883.3.464.1003.110.12.1047"/>
+               <title value="Procedure, Performed"/>
+               <statusCode code="COMPLETED"/>
+            </procedureCriteria>
+         </entry>
+         <entry typeCode="DRIV">
+            <localVariableName value="PreventiveCareServicesInitialOfficeVisit0to17_EncounterPerformed_J9c4m"/>
+            <encounterCriteria classCode="ENC" moodCode="EVN">
+               <templateId>
+                  <item extension="2017-08-01" root="2.16.840.1.113883.10.20.28.4.5"/>
+               </templateId>
+               <id extension="PreventiveCareServicesInitialOfficeVisit0to17_EncounterPerformed"
+                   root="40280381-3d61-56a7-013e-6224e2cf2662"/>
+               <code valueSet="2.16.840.1.113883.3.464.1003.101.12.1022"/>
+               <title value="Encounter, Performed"/>
+               <statusCode code="COMPLETED"/>
+            </encounterCriteria>
+         </entry>
+         <entry typeCode="DRIV">
+            <localVariableName value="MeaslesAntibodyTest(IgGAntibodyTiter)_LaboratoryTestPerformed_IFtLb"/>
+            <observationCriteria classCode="OBS" moodCode="EVN">
+               <templateId>
+                  <item extension="2017-08-01" root="2.16.840.1.113883.10.20.28.4.42"/>
+               </templateId>
+               <id extension="MeaslesAntibodyTest(IgGAntibodyTiter)_LaboratoryTestPerformed"
+                   root="a2df8106-dd47-43b7-a7b7-6b171ae2b7db"/>
+               <code valueSet="2.16.840.1.113883.3.464.1003.198.12.1059"/>
+               <title value="Laboratory Test, Performed"/>
+               <statusCode code="COMPLETED"/>
+            </observationCriteria>
+         </entry>
+         <entry typeCode="DRIV">
+            <localVariableName value="HiBVaccine(3doseschedule)_ImmunizationAdministered_21xCi"/>
+            <substanceAdministrationCriteria classCode="SBADM" moodCode="EVN">
+               <templateId>
+                  <item extension="2018-05-01" root="2.16.840.1.113883.10.20.28.4.112"/>
+               </templateId>
+               <id extension="HiBVaccine(3doseschedule)_ImmunizationAdministered"
+                   root="cbc1ace4-fbfb-48d8-9859-4e9ea88af1c6"/>
+               <code code="416118004" codeSystem="2.16.840.1.113883.6.96">
+                  <displayName value="Administration"/>
+               </code>
+               <title value="Immunization, Administered"/>
+               <statusCode code="COMPLETED"/>
+			            <participation typeCode="CSM">
+                  <role classCode="MANU">
+                     <playingManufacturedMaterial classCode="MMAT" determinerCode="KIND">
+                        <code valueSet="2.16.840.1.113883.3.464.1003.110.12.1083"/>
+                     </playingManufacturedMaterial>
+                  </role>
+               </participation>
+		          </substanceAdministrationCriteria>
+         </entry>
+         <entry typeCode="DRIV">
+            <localVariableName value="InactivatedPolioVaccine(IPV)_ImmunizationAdministered_hw3ep"/>
+            <substanceAdministrationCriteria classCode="SBADM" moodCode="EVN">
+               <templateId>
+                  <item extension="2018-05-01" root="2.16.840.1.113883.10.20.28.4.112"/>
+               </templateId>
+               <id extension="InactivatedPolioVaccine(IPV)_ImmunizationAdministered"
+                   root="4c62d166-550f-435f-b375-52b8e748d4f3"/>
+               <code code="416118004" codeSystem="2.16.840.1.113883.6.96">
+                  <displayName value="Administration"/>
+               </code>
+               <title value="Immunization, Administered"/>
+               <statusCode code="COMPLETED"/>
+			            <participation typeCode="CSM">
+                  <role classCode="MANU">
+                     <playingManufacturedMaterial classCode="MMAT" determinerCode="KIND">
+                        <code valueSet="2.16.840.1.113883.3.464.1003.196.12.1219"/>
+                     </playingManufacturedMaterial>
+                  </role>
+               </participation>
+		          </substanceAdministrationCriteria>
+         </entry>
+         <entry typeCode="DRIV">
+            <localVariableName value="InfluenzaVaccineAdministered_ProcedurePerformed_n2OOB"/>
+            <procedureCriteria classCode="PROC" moodCode="EVN">
+               <templateId>
+                  <item extension="2018-05-01" root="2.16.840.1.113883.10.20.28.4.67"/>
+               </templateId>
+               <id extension="InfluenzaVaccineAdministered_ProcedurePerformed"
+                   root="6f8cc55f-ac46-44f1-950f-c19cdfda07f1"/>
+               <code valueSet="2.16.840.1.113883.3.464.1003.110.12.1044"/>
+               <title value="Procedure, Performed"/>
+               <statusCode code="COMPLETED"/>
+            </procedureCriteria>
+         </entry>
+         <entry typeCode="DRIV">
+            <localVariableName value="AnaphylacticReactiontoCommonBakersYeast_Diagnosis_zTfk4"/>
+            <observationCriteria classCode="OBS" moodCode="EVN">
+               <templateId>
+                  <item extension="2017-08-01" root="2.16.840.1.113883.10.20.28.4.110"/>
+               </templateId>
+               <id extension="AnaphylacticReactiontoCommonBakersYeast_Diagnosis"
+                   root="40280381-3d61-56a7-013e-6224e2cd262d"/>
+               <code code="282291009" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT">
+                  <displayName value="Diagnosis"/>
+               </code>
+               <title value="Diagnosis"/>
+               <statusCode code="COMPLETED"/>
+               <value valueSet="2.16.840.1.113883.3.464.1003.199.12.1032" xsi:type="CD"/>
+            </observationCriteria>
+         </entry>
+         <entry typeCode="DRIV">
+            <localVariableName value="HepatitisBVaccine_ImmunizationAdministered_twcec"/>
+            <substanceAdministrationCriteria classCode="SBADM" moodCode="EVN">
+               <templateId>
+                  <item extension="2018-05-01" root="2.16.840.1.113883.10.20.28.4.112"/>
+               </templateId>
+               <id extension="HepatitisBVaccine_ImmunizationAdministered"
+                   root="3233e46f-a9bf-4adc-b85a-34ee2f31236b"/>
+               <code code="416118004" codeSystem="2.16.840.1.113883.6.96">
+                  <displayName value="Administration"/>
+               </code>
+               <title value="Immunization, Administered"/>
+               <statusCode code="COMPLETED"/>
+			            <participation typeCode="CSM">
+                  <role classCode="MANU">
+                     <playingManufacturedMaterial classCode="MMAT" determinerCode="KIND">
+                        <code valueSet="2.16.840.1.113883.3.464.1003.196.12.1216"/>
+                     </playingManufacturedMaterial>
+                  </role>
+               </participation>
+		          </substanceAdministrationCriteria>
+         </entry>
+         <entry typeCode="DRIV">
+            <localVariableName value="RubellaAntibodyTest(IgGAntibodypresence)_LaboratoryTestPerformed_AzAUq"/>
+            <observationCriteria classCode="OBS" moodCode="EVN">
+               <templateId>
+                  <item extension="2017-08-01" root="2.16.840.1.113883.10.20.28.4.42"/>
+               </templateId>
+               <id extension="RubellaAntibodyTest(IgGAntibodypresence)_LaboratoryTestPerformed"
+                   root="e6441378-2f6d-4a58-bff9-e9eecf62453c"/>
+               <code valueSet="2.16.840.1.113883.3.464.1003.198.12.1064"/>
+               <title value="Laboratory Test, Performed"/>
+               <statusCode code="COMPLETED"/>
+            </observationCriteria>
+         </entry>
+         <entry typeCode="DRIV">
+            <localVariableName value="Hospicecareambulatory_InterventionOrder_50Tpl"/>
+            <actCriteria classCode="ACT" moodCode="RQO">
+               <templateId>
+                  <item extension="2017-05-01" root="2.16.840.1.113883.10.20.28.4.35"/>
+               </templateId>
+               <id extension="Hospicecareambulatory_InterventionOrder"
+                   root="95cca057-9695-4ee4-a5bd-eff4b54c6098"/>
+               <code valueSet="2.16.840.1.113762.1.4.1108.15"/>
+               <title value="Intervention, Order"/>
+               <statusCode code="ACTIVE"/>
+            </actCriteria>
+         </entry>
+         <entry typeCode="DRIV">
+            <localVariableName value="Hospicecareambulatory_InterventionPerformed_xpkfD"/>
+            <actCriteria classCode="ACT" moodCode="EVN">
+               <templateId>
+                  <item extension="2017-08-01" root="2.16.840.1.113883.10.20.28.4.36"/>
+               </templateId>
+               <id extension="Hospicecareambulatory_InterventionPerformed"
+                   root="95cca057-9695-4ee4-a5bd-eff4b54c6098"/>
+               <code valueSet="2.16.840.1.113762.1.4.1108.15"/>
+               <title value="Intervention, Performed"/>
+               <statusCode code="COMPLETED"/>
+            </actCriteria>
+         </entry>
+         <entry typeCode="DRIV">
+            <localVariableName value="InactivatedPolioVaccine(IPV)Administered_ProcedurePerformed_TIYV6"/>
+            <procedureCriteria classCode="PROC" moodCode="EVN">
+               <templateId>
+                  <item extension="2018-05-01" root="2.16.840.1.113883.10.20.28.4.67"/>
+               </templateId>
+               <id extension="InactivatedPolioVaccine(IPV)Administered_ProcedurePerformed"
+                   root="f51b4776-33e1-45c0-a2c4-1b01209cd128"/>
+               <code valueSet="2.16.840.1.113883.3.464.1003.110.12.1045"/>
+               <title value="Procedure, Performed"/>
+               <statusCode code="COMPLETED"/>
+            </procedureCriteria>
+         </entry>
+         <entry typeCode="DRIV">
+            <localVariableName value="AntiHepatitisAIgGAntigenTest_LaboratoryTestPerformed_HZ88p"/>
+            <observationCriteria classCode="OBS" moodCode="EVN">
+               <templateId>
+                  <item extension="2017-08-01" root="2.16.840.1.113883.10.20.28.4.42"/>
+               </templateId>
+               <id extension="AntiHepatitisAIgGAntigenTest_LaboratoryTestPerformed"
+                   root="4f790a32-4ba5-4ba0-9370-6fbde7a7cc54"/>
+               <code valueSet="2.16.840.1.113883.3.464.1003.198.12.1033"/>
+               <title value="Laboratory Test, Performed"/>
+               <statusCode code="COMPLETED"/>
+            </observationCriteria>
+         </entry>
+         <entry typeCode="DRIV">
+            <localVariableName value="MumpsAntibodyTest(IgGAntibodypresence)_LaboratoryTestPerformed_kdlaK"/>
+            <observationCriteria classCode="OBS" moodCode="EVN">
+               <templateId>
+                  <item extension="2017-08-01" root="2.16.840.1.113883.10.20.28.4.42"/>
+               </templateId>
+               <id extension="MumpsAntibodyTest(IgGAntibodypresence)_LaboratoryTestPerformed"
+                   root="c66b27ef-c715-4154-a26e-2e17cf3fd670"/>
+               <code valueSet="2.16.840.1.113883.3.464.1003.198.12.1062"/>
+               <title value="Laboratory Test, Performed"/>
+               <statusCode code="COMPLETED"/>
+            </observationCriteria>
+         </entry>
+         <entry typeCode="DRIV">
+            <localVariableName value="HiBVaccine(4doseschedule)_ImmunizationAdministered_OTyj0"/>
+            <substanceAdministrationCriteria classCode="SBADM" moodCode="EVN">
+               <templateId>
+                  <item extension="2018-05-01" root="2.16.840.1.113883.10.20.28.4.112"/>
+               </templateId>
+               <id extension="HiBVaccine(4doseschedule)_ImmunizationAdministered"
+                   root="faa848fd-4aca-4a23-831c-a87a023bf0f1"/>
+               <code code="416118004" codeSystem="2.16.840.1.113883.6.96">
+                  <displayName value="Administration"/>
+               </code>
+               <title value="Immunization, Administered"/>
+               <statusCode code="COMPLETED"/>
+			            <participation typeCode="CSM">
+                  <role classCode="MANU">
+                     <playingManufacturedMaterial classCode="MMAT" determinerCode="KIND">
+                        <code valueSet="2.16.840.1.113883.3.464.1003.110.12.1085"/>
+                     </playingManufacturedMaterial>
+                  </role>
+               </participation>
+		          </substanceAdministrationCriteria>
+         </entry>
+         <entry typeCode="DRIV">
+            <localVariableName value="AnaphylacticReactiontoDTaPVaccine_Diagnosis_iibj6"/>
+            <observationCriteria classCode="OBS" moodCode="EVN">
+               <templateId>
+                  <item extension="2017-08-01" root="2.16.840.1.113883.10.20.28.4.110"/>
+               </templateId>
+               <id extension="AnaphylacticReactiontoDTaPVaccine_Diagnosis"
+                   root="40280381-3d61-56a7-013e-6224e2cb2604"/>
+               <code code="282291009" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT">
+                  <displayName value="Diagnosis"/>
+               </code>
+               <title value="Diagnosis"/>
+               <statusCode code="COMPLETED"/>
+               <value valueSet="2.16.840.1.113883.3.464.1003.199.12.1031" xsi:type="CD"/>
+            </observationCriteria>
+         </entry>
+         <entry typeCode="DRIV">
+            <localVariableName value="Rubella_Diagnosis_PGKk0"/>
+            <observationCriteria classCode="OBS" moodCode="EVN">
+               <templateId>
+                  <item extension="2017-08-01" root="2.16.840.1.113883.10.20.28.4.110"/>
+               </templateId>
+               <id extension="Rubella_Diagnosis" root="40280381-3d61-56a7-013e-6224e2cc2619"/>
+               <code code="282291009" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT">
+                  <displayName value="Diagnosis"/>
+               </code>
+               <title value="Diagnosis"/>
+               <statusCode code="COMPLETED"/>
+               <value valueSet="2.16.840.1.113883.3.464.1003.110.12.1037" xsi:type="CD"/>
+            </observationCriteria>
+         </entry>
+         <entry typeCode="DRIV">
+            <localVariableName value="ONCAdministrativeSex_PatientCharacteristicSex_gTeUo"/>
+            <observationCriteria classCode="OBS" moodCode="EVN">
+               <templateId>
+                  <item extension="2017-05-01" root="2.16.840.1.113883.10.20.28.4.55"/>
+               </templateId>
+               <id extension="ONCAdministrativeSex_PatientCharacteristicSex"
+                   root="69be9a3d-c89d-4815-aa6f-b525049f30af"/>
+               <code code="263495000" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT">
+                  <displayName value="Gender"/>
+               </code>
+               <title value="Patient Characteristic Sex"/>
+               <statusCode code="COMPLETED"/>
+               <value valueSet="2.16.840.1.113762.1.4.1" xsi:type="CD"/>
+            </observationCriteria>
+         </entry>
+         <entry typeCode="DRIV">
+            <localVariableName value="DTaPVaccineAdministered_ProcedurePerformed_BTrEq"/>
+            <procedureCriteria classCode="PROC" moodCode="EVN">
+               <templateId>
+                  <item extension="2018-05-01" root="2.16.840.1.113883.10.20.28.4.67"/>
+               </templateId>
+               <id extension="DTaPVaccineAdministered_ProcedurePerformed"
+                   root="e40376e4-0b34-499a-a6e8-4aa287b2df87"/>
+               <code valueSet="2.16.840.1.113883.3.464.1003.110.12.1022"/>
+               <title value="Procedure, Performed"/>
+               <statusCode code="COMPLETED"/>
+            </procedureCriteria>
+         </entry>
+         <entry typeCode="DRIV">
+            <localVariableName value="MeaslesMumpsandRubella(MMR)Vaccine_ImmunizationAdministered_yhDt9"/>
+            <substanceAdministrationCriteria classCode="SBADM" moodCode="EVN">
+               <templateId>
+                  <item extension="2018-05-01" root="2.16.840.1.113883.10.20.28.4.112"/>
+               </templateId>
+               <id extension="MeaslesMumpsandRubella(MMR)Vaccine_ImmunizationAdministered"
+                   root="40280381-3d61-56a7-013e-6224e2cc2611"/>
+               <code code="416118004" codeSystem="2.16.840.1.113883.6.96">
+                  <displayName value="Administration"/>
+               </code>
+               <title value="Immunization, Administered"/>
+               <statusCode code="COMPLETED"/>
+			            <participation typeCode="CSM">
+                  <role classCode="MANU">
+                     <playingManufacturedMaterial classCode="MMAT" determinerCode="KIND">
+                        <code valueSet="2.16.840.1.113883.3.464.1003.196.12.1224"/>
+                     </playingManufacturedMaterial>
+                  </role>
+               </participation>
+		          </substanceAdministrationCriteria>
+         </entry>
+         <entry typeCode="DRIV">
+            <localVariableName value="HepatitisAVaccineAdministered_ProcedurePerformed_fo6mK"/>
+            <procedureCriteria classCode="PROC" moodCode="EVN">
+               <templateId>
+                  <item extension="2018-05-01" root="2.16.840.1.113883.10.20.28.4.67"/>
+               </templateId>
+               <id extension="HepatitisAVaccineAdministered_ProcedurePerformed"
+                   root="40280381-3d61-56a7-013e-6224e2cf265d"/>
+               <code valueSet="2.16.840.1.113883.3.464.1003.110.12.1041"/>
+               <title value="Procedure, Performed"/>
+               <statusCode code="COMPLETED"/>
+            </procedureCriteria>
+         </entry>
+         <entry typeCode="DRIV">
+            <localVariableName value="VaricellaZosterAntibodyTest(IgGAntibodyTiter)_LaboratoryTestPerformed_gh2tf"/>
+            <observationCriteria classCode="OBS" moodCode="EVN">
+               <templateId>
+                  <item extension="2017-08-01" root="2.16.840.1.113883.10.20.28.4.42"/>
+               </templateId>
+               <id extension="VaricellaZosterAntibodyTest(IgGAntibodyTiter)_LaboratoryTestPerformed"
+                   root="70eca092-0d96-4867-94a7-92e33811f20c"/>
+               <code valueSet="2.16.840.1.113883.3.464.1003.198.12.1066"/>
+               <title value="Laboratory Test, Performed"/>
+               <statusCode code="COMPLETED"/>
+            </observationCriteria>
+         </entry>
+         <entry typeCode="DRIV">
+            <localVariableName value="MeaslesAntibodyTest(IgGAntibodypresence)_LaboratoryTestPerformed_lIyCb"/>
+            <observationCriteria classCode="OBS" moodCode="EVN">
+               <templateId>
+                  <item extension="2017-08-01" root="2.16.840.1.113883.10.20.28.4.42"/>
+               </templateId>
+               <id extension="MeaslesAntibodyTest(IgGAntibodypresence)_LaboratoryTestPerformed"
+                   root="8dab62a0-7b42-487c-b69a-d0446f474c3d"/>
+               <code valueSet="2.16.840.1.113883.3.464.1003.198.12.1060"/>
+               <title value="Laboratory Test, Performed"/>
+               <statusCode code="COMPLETED"/>
+            </observationCriteria>
+         </entry>
+         <entry typeCode="DRIV">
+            <localVariableName value="HepatitisAVaccine_ImmunizationAdministered_LSLQA"/>
+            <substanceAdministrationCriteria classCode="SBADM" moodCode="EVN">
+               <templateId>
+                  <item extension="2018-05-01" root="2.16.840.1.113883.10.20.28.4.112"/>
+               </templateId>
+               <id extension="HepatitisAVaccine_ImmunizationAdministered"
+                   root="40280381-3d61-56a7-013e-6224e2cf265c"/>
+               <code code="416118004" codeSystem="2.16.840.1.113883.6.96">
+                  <displayName value="Administration"/>
+               </code>
+               <title value="Immunization, Administered"/>
+               <statusCode code="COMPLETED"/>
+			            <participation typeCode="CSM">
+                  <role classCode="MANU">
+                     <playingManufacturedMaterial classCode="MMAT" determinerCode="KIND">
+                        <code valueSet="2.16.840.1.113883.3.464.1003.196.12.1215"/>
+                     </playingManufacturedMaterial>
+                  </role>
+               </participation>
+		          </substanceAdministrationCriteria>
+         </entry>
+         <entry typeCode="DRIV">
+            <localVariableName value="HepatitisBVaccineAdministered_ProcedurePerformed_bekmq"/>
+            <procedureCriteria classCode="PROC" moodCode="EVN">
+               <templateId>
+                  <item extension="2018-05-01" root="2.16.840.1.113883.10.20.28.4.67"/>
+               </templateId>
+               <id extension="HepatitisBVaccineAdministered_ProcedurePerformed"
+                   root="d0fa549e-13d9-4d2f-8a2c-907160873757"/>
+               <code valueSet="2.16.840.1.113883.3.464.1003.110.12.1042"/>
+               <title value="Procedure, Performed"/>
+               <statusCode code="COMPLETED"/>
+            </procedureCriteria>
+         </entry>
+         <entry typeCode="DRIV">
+            <localVariableName value="HomeHealthcareServices_EncounterPerformed_E1pRP"/>
+            <encounterCriteria classCode="ENC" moodCode="EVN">
+               <templateId>
+                  <item extension="2017-08-01" root="2.16.840.1.113883.10.20.28.4.5"/>
+               </templateId>
+               <id extension="HomeHealthcareServices_EncounterPerformed"
+                   root="40280381-3d61-56a7-013e-6224e2cf2660"/>
+               <code valueSet="2.16.840.1.113883.3.464.1003.101.12.1016"/>
+               <title value="Encounter, Performed"/>
+               <statusCode code="COMPLETED"/>
+            </encounterCriteria>
+         </entry>
+         <entry typeCode="DRIV">
+            <localVariableName value="Measles_Diagnosis_lDhIV"/>
+            <observationCriteria classCode="OBS" moodCode="EVN">
+               <templateId>
+                  <item extension="2017-08-01" root="2.16.840.1.113883.10.20.28.4.110"/>
+               </templateId>
+               <id extension="Measles_Diagnosis" root="40280381-3d61-56a7-013e-6224e2cc2613"/>
+               <code code="282291009" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT">
+                  <displayName value="Diagnosis"/>
+               </code>
+               <title value="Diagnosis"/>
+               <statusCode code="COMPLETED"/>
+               <value valueSet="2.16.840.1.113883.3.464.1003.110.12.1053" xsi:type="CD"/>
+            </observationCriteria>
+         </entry>
+         <entry typeCode="DRIV">
+            <localVariableName value="Race_PatientCharacteristicRace_rr2kA"/>
+            <observationCriteria classCode="OBS" moodCode="EVN">
+               <templateId>
+                  <item extension="2017-05-01" root="2.16.840.1.113883.10.20.28.4.59"/>
+               </templateId>
+               <id extension="Race_PatientCharacteristicRace"
+                   root="d7d09cb0-4857-47e8-896c-6f19f7e087dd"/>
+               <code code="32624-9" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC">
+                  <displayName value="Race"/>
+               </code>
+               <title value="Patient Characteristic Race"/>
+               <statusCode code="COMPLETED"/>
+               <value valueSet="2.16.840.1.114222.4.11.836" xsi:type="CD"/>
+            </observationCriteria>
+         </entry>
+         <entry typeCode="DRIV">
+            <localVariableName value="VaricellaZosterVaccine(VZV)_ImmunizationAdministered_wRAKs"/>
+            <substanceAdministrationCriteria classCode="SBADM" moodCode="EVN">
+               <templateId>
+                  <item extension="2018-05-01" root="2.16.840.1.113883.10.20.28.4.112"/>
+               </templateId>
+               <id extension="VaricellaZosterVaccine(VZV)_ImmunizationAdministered"
+                   root="40280381-3d61-56a7-013e-6224e2cd2632"/>
+               <code code="416118004" codeSystem="2.16.840.1.113883.6.96">
+                  <displayName value="Administration"/>
+               </code>
+               <title value="Immunization, Administered"/>
+               <statusCode code="COMPLETED"/>
+			            <participation typeCode="CSM">
+                  <role classCode="MANU">
+                     <playingManufacturedMaterial classCode="MMAT" determinerCode="KIND">
+                        <code valueSet="2.16.840.1.113883.3.464.1003.196.12.1170"/>
+                     </playingManufacturedMaterial>
+                  </role>
+               </participation>
+		          </substanceAdministrationCriteria>
+         </entry>
+         <entry typeCode="DRIV">
+            <localVariableName value="OfficeVisit_EncounterPerformed_StvNI"/>
+            <encounterCriteria classCode="ENC" moodCode="EVN">
+               <templateId>
+                  <item extension="2017-08-01" root="2.16.840.1.113883.10.20.28.4.5"/>
+               </templateId>
+               <id extension="OfficeVisit_EncounterPerformed"
+                   root="40280381-3d61-56a7-013e-6224e2cf265e"/>
+               <code valueSet="2.16.840.1.113883.3.464.1003.101.12.1001"/>
+               <title value="Encounter, Performed"/>
+               <statusCode code="COMPLETED"/>
+            </encounterCriteria>
+         </entry>
+         <entry typeCode="DRIV">
+            <localVariableName value="InfluenzaVaccine_ImmunizationAdministered_8k4mc"/>
+            <substanceAdministrationCriteria classCode="SBADM" moodCode="EVN">
+               <templateId>
+                  <item extension="2018-05-01" root="2.16.840.1.113883.10.20.28.4.112"/>
+               </templateId>
+               <id extension="InfluenzaVaccine_ImmunizationAdministered"
+                   root="da04c8fa-b709-49f0-9b70-fcddea3452b3"/>
+               <code code="416118004" codeSystem="2.16.840.1.113883.6.96">
+                  <displayName value="Administration"/>
+               </code>
+               <title value="Immunization, Administered"/>
+               <statusCode code="COMPLETED"/>
+			            <participation typeCode="CSM">
+                  <role classCode="MANU">
+                     <playingManufacturedMaterial classCode="MMAT" determinerCode="KIND">
+                        <code valueSet="2.16.840.1.113883.3.464.1003.196.12.1218"/>
+                     </playingManufacturedMaterial>
+                  </role>
+               </participation>
+		          </substanceAdministrationCriteria>
+         </entry>
+         <entry typeCode="DRIV">
+            <localVariableName value="EncephalopathyduetoChildhoodVaccination_Diagnosis_bZExZ"/>
+            <observationCriteria classCode="OBS" moodCode="EVN">
+               <templateId>
+                  <item extension="2017-08-01" root="2.16.840.1.113883.10.20.28.4.110"/>
+               </templateId>
+               <id extension="EncephalopathyduetoChildhoodVaccination_Diagnosis"
+                   root="40280381-3d61-56a7-013e-6224e2cb2605"/>
+               <code code="282291009" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT">
+                  <displayName value="Diagnosis"/>
+               </code>
+               <title value="Diagnosis"/>
+               <statusCode code="COMPLETED"/>
+               <value valueSet="2.16.840.1.113883.3.464.1003.114.12.1007" xsi:type="CD"/>
+            </observationCriteria>
+         </entry>
+         <entry typeCode="DRIV">
+            <localVariableName value="PreventiveCareEstablishedOfficeVisit0to17_EncounterPerformed_EYwTM"/>
+            <encounterCriteria classCode="ENC" moodCode="EVN">
+               <templateId>
+                  <item extension="2017-08-01" root="2.16.840.1.113883.10.20.28.4.5"/>
+               </templateId>
+               <id extension="PreventiveCareEstablishedOfficeVisit0to17_EncounterPerformed"
+                   root="40280381-3d61-56a7-013e-6224e2cf2661"/>
+               <code valueSet="2.16.840.1.113883.3.464.1003.101.12.1024"/>
+               <title value="Encounter, Performed"/>
+               <statusCode code="COMPLETED"/>
+            </encounterCriteria>
+         </entry>
+         <entry typeCode="DRIV">
+            <localVariableName value="MumpsAntibodyTest(IgGAntibodyTiter)_LaboratoryTestPerformed_622g1"/>
+            <observationCriteria classCode="OBS" moodCode="EVN">
+               <templateId>
+                  <item extension="2017-08-01" root="2.16.840.1.113883.10.20.28.4.42"/>
+               </templateId>
+               <id extension="MumpsAntibodyTest(IgGAntibodyTiter)_LaboratoryTestPerformed"
+                   root="a7090489-dfe5-414a-b999-1da914777ce1"/>
+               <code valueSet="2.16.840.1.113883.3.464.1003.198.12.1061"/>
+               <title value="Laboratory Test, Performed"/>
+               <statusCode code="COMPLETED"/>
+            </observationCriteria>
+         </entry>
+         <entry typeCode="DRIV">
+            <localVariableName value="AntiHepatitisBVirusSurfaceAb_LaboratoryTestPerformed_RGF9R"/>
+            <observationCriteria classCode="OBS" moodCode="EVN">
+               <templateId>
+                  <item extension="2017-08-01" root="2.16.840.1.113883.10.20.28.4.42"/>
+               </templateId>
+               <id extension="AntiHepatitisBVirusSurfaceAb_LaboratoryTestPerformed"
+                   root="72f4e0e8-7794-4edb-a8e0-7a140af96de9"/>
+               <code valueSet="2.16.840.1.113883.3.464.1003.198.12.1073"/>
+               <title value="Laboratory Test, Performed"/>
+               <statusCode code="COMPLETED"/>
+            </observationCriteria>
+         </entry>
+         <entry typeCode="DRIV">
+            <localVariableName value="PneumococcalConjugateVaccineAdministered_ProcedurePerformed_x9rtS"/>
+            <procedureCriteria classCode="PROC" moodCode="EVN">
+               <templateId>
+                  <item extension="2018-05-01" root="2.16.840.1.113883.10.20.28.4.67"/>
+               </templateId>
+               <id extension="PneumococcalConjugateVaccineAdministered_ProcedurePerformed"
+                   root="e8794586-ac11-439d-9cea-71f833e8df12"/>
+               <code valueSet="2.16.840.1.113883.3.464.1003.110.12.1046"/>
+               <title value="Procedure, Performed"/>
+               <statusCode code="COMPLETED"/>
+            </procedureCriteria>
+         </entry>
+         <entry typeCode="DRIV">
+            <localVariableName value="RotavirusVaccine(2doseschedule)Administered_ProcedurePerformed_mUNhw"/>
+            <procedureCriteria classCode="PROC" moodCode="EVN">
+               <templateId>
+                  <item extension="2018-05-01" root="2.16.840.1.113883.10.20.28.4.67"/>
+               </templateId>
+               <id extension="RotavirusVaccine(2doseschedule)Administered_ProcedurePerformed"
+                   root="f76d07e5-8c46-4a2c-8ab5-37e1713a5b2a"/>
+               <code valueSet="2.16.840.1.113883.3.464.1003.110.12.1048"/>
+               <title value="Procedure, Performed"/>
+               <statusCode code="COMPLETED"/>
+            </procedureCriteria>
+         </entry>
+         <entry typeCode="DRIV">
+            <localVariableName value="VaricellaZosterAntibodyTest(IgGAntibodyPresence)_LaboratoryTestPerformed_biVDj"/>
+            <observationCriteria classCode="OBS" moodCode="EVN">
+               <templateId>
+                  <item extension="2017-08-01" root="2.16.840.1.113883.10.20.28.4.42"/>
+               </templateId>
+               <id extension="VaricellaZosterAntibodyTest(IgGAntibodyPresence)_LaboratoryTestPerformed"
+                   root="ef6a70f8-3674-42ec-aa2e-bb6671026646"/>
+               <code valueSet="2.16.840.1.113883.3.464.1003.198.12.1067"/>
+               <title value="Laboratory Test, Performed"/>
+               <statusCode code="COMPLETED"/>
+            </observationCriteria>
+         </entry>
+         <entry typeCode="DRIV">
+            <localVariableName value="VaricellaZosterVaccine(VZV)Administered_ProcedurePerformed_LLR7Q"/>
+            <procedureCriteria classCode="PROC" moodCode="EVN">
+               <templateId>
+                  <item extension="2018-05-01" root="2.16.840.1.113883.10.20.28.4.67"/>
+               </templateId>
+               <id extension="VaricellaZosterVaccine(VZV)Administered_ProcedurePerformed"
+                   root="40280381-3d61-56a7-013e-6224e2cd2633"/>
+               <code valueSet="2.16.840.1.113883.3.464.1003.110.12.1040"/>
+               <title value="Procedure, Performed"/>
+               <statusCode code="COMPLETED"/>
+            </procedureCriteria>
+         </entry>
+         <entry typeCode="DRIV">
+            <localVariableName value="Ethnicity_PatientCharacteristicEthnicity_iPMj9"/>
+            <observationCriteria classCode="OBS" moodCode="EVN">
+               <templateId>
+                  <item extension="2017-05-01" root="2.16.840.1.113883.10.20.28.4.56"/>
+               </templateId>
+               <id extension="Ethnicity_PatientCharacteristicEthnicity"
+                   root="81f20418-c296-41f7-9671-f115450ad32c"/>
+               <code code="54133-4" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC">
+                  <displayName value="Ethnicity"/>
+               </code>
+               <title value="Patient Characteristic Ethnicity"/>
+               <statusCode code="COMPLETED"/>
+               <value valueSet="2.16.840.1.114222.4.11.837" xsi:type="CD"/>
+            </observationCriteria>
+         </entry>
+         <entry typeCode="DRIV">
+            <localVariableName value="HIV_Diagnosis_OY2Dv"/>
+            <observationCriteria classCode="OBS" moodCode="EVN">
+               <templateId>
+                  <item extension="2017-08-01" root="2.16.840.1.113883.10.20.28.4.110"/>
+               </templateId>
+               <id extension="HIV_Diagnosis" root="40280381-3d61-56a7-013e-6224e2cc261e"/>
+               <code code="282291009" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT">
+                  <displayName value="Diagnosis"/>
+               </code>
+               <title value="Diagnosis"/>
+               <statusCode code="COMPLETED"/>
+               <value valueSet="2.16.840.1.113883.3.464.1003.120.12.1003" xsi:type="CD"/>
+            </observationCriteria>
+         </entry>
+         <entry typeCode="DRIV">
+            <localVariableName value="RotavirusVaccine(3doseschedule)_ImmunizationAdministered_vLMMG"/>
+            <substanceAdministrationCriteria classCode="SBADM" moodCode="EVN">
+               <templateId>
+                  <item extension="2018-05-01" root="2.16.840.1.113883.10.20.28.4.112"/>
+               </templateId>
+               <id extension="RotavirusVaccine(3doseschedule)_ImmunizationAdministered"
+                   root="71e109f9-1d56-4a80-b553-c4d513007a76"/>
+               <code code="416118004" codeSystem="2.16.840.1.113883.6.96">
+                  <displayName value="Administration"/>
+               </code>
+               <title value="Immunization, Administered"/>
+               <statusCode code="COMPLETED"/>
+			            <participation typeCode="CSM">
+                  <role classCode="MANU">
+                     <playingManufacturedMaterial classCode="MMAT" determinerCode="KIND">
+                        <code valueSet="2.16.840.1.113883.3.464.1003.196.12.1223"/>
+                     </playingManufacturedMaterial>
+                  </role>
+               </participation>
+		          </substanceAdministrationCriteria>
+         </entry>
+         <entry typeCode="DRIV">
+            <localVariableName value="SevereCombinedImmunodeficiency_Diagnosis_366MF"/>
+            <observationCriteria classCode="OBS" moodCode="EVN">
+               <templateId>
+                  <item extension="2017-08-01" root="2.16.840.1.113883.10.20.28.4.110"/>
+               </templateId>
+               <id extension="SevereCombinedImmunodeficiency_Diagnosis"
+                   root="0886e6f4-7e11-4b7b-ae1e-2ab6146aa26d"/>
+               <code code="282291009" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT">
+                  <displayName value="Diagnosis"/>
+               </code>
+               <title value="Diagnosis"/>
+               <statusCode code="COMPLETED"/>
+               <value valueSet="2.16.840.1.113883.3.464.1003.120.12.1007" xsi:type="CD"/>
+            </observationCriteria>
+         </entry>
+         <entry typeCode="DRIV">
+            <localVariableName value="MeaslesMumpsandRubella(MMR)VaccineAdministered_ProcedurePerformed_4QYKm"/>
+            <procedureCriteria classCode="PROC" moodCode="EVN">
+               <templateId>
+                  <item extension="2018-05-01" root="2.16.840.1.113883.10.20.28.4.67"/>
+               </templateId>
+               <id extension="MeaslesMumpsandRubella(MMR)VaccineAdministered_ProcedurePerformed"
+                   root="40280381-3d61-56a7-013e-6224e2cc2612"/>
+               <code valueSet="2.16.840.1.113883.3.464.1003.110.12.1031"/>
+               <title value="Procedure, Performed"/>
+               <statusCode code="COMPLETED"/>
+            </procedureCriteria>
+         </entry>
+         <entry typeCode="DRIV">
+            <localVariableName value="HepatitisA_Diagnosis_Iah30"/>
+            <observationCriteria classCode="OBS" moodCode="EVN">
+               <templateId>
+                  <item extension="2017-08-01" root="2.16.840.1.113883.10.20.28.4.110"/>
+               </templateId>
+               <id extension="HepatitisA_Diagnosis" root="40280381-3d61-56a7-013e-6224e2ce2646"/>
+               <code code="282291009" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT">
+                  <displayName value="Diagnosis"/>
+               </code>
+               <title value="Diagnosis"/>
+               <statusCode code="COMPLETED"/>
+               <value valueSet="2.16.840.1.113883.3.464.1003.110.12.1024" xsi:type="CD"/>
+            </observationCriteria>
+         </entry>
+         <entry typeCode="DRIV">
+            <localVariableName value="HepatitisB_Diagnosis_ZD8Cf"/>
+            <observationCriteria classCode="OBS" moodCode="EVN">
+               <templateId>
+                  <item extension="2017-08-01" root="2.16.840.1.113883.10.20.28.4.110"/>
+               </templateId>
+               <id extension="HepatitisB_Diagnosis" root="40280381-3d61-56a7-013e-6224e2cd262f"/>
+               <code code="282291009" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT">
+                  <displayName value="Diagnosis"/>
+               </code>
+               <title value="Diagnosis"/>
+               <statusCode code="COMPLETED"/>
+               <value valueSet="2.16.840.1.113883.3.464.1003.110.12.1025" xsi:type="CD"/>
+            </observationCriteria>
+         </entry>
+         <entry typeCode="DRIV">
+            <observationCriteria classCode="OBS" moodCode="EVN">
+               <templateId>
+                  <item extension="2017-08-01" root="2.16.840.1.113883.10.20.28.4.110"/>
+               </templateId>
+               <id extension="420113004_Diagnosis" root="3527B820-EE4C-467E-8D52-858646F7506C"/>
+               <code code="282291009" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT">
+                  <displayName value="Diagnosis"/>
+               </code>
+               <title value="Diagnosis"/>
+               <statusCode code="COMPLETED"/>
+               <value code="420113004" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMEDCT"
+                      xsi:type="CD"/>
+            </observationCriteria>
+         </entry>
+         <entry typeCode="DRIV">
+            <observationCriteria classCode="OBS" moodCode="EVN">
+               <templateId>
+                  <item extension="2017-08-01" root="2.16.840.1.113883.10.20.28.4.110"/>
+               </templateId>
+               <id extension="292992006_Diagnosis" root="69934B55-0F80-42E8-B24B-A2873C53CE91"/>
+               <code code="282291009" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT">
+                  <displayName value="Diagnosis"/>
+               </code>
+               <title value="Diagnosis"/>
+               <statusCode code="COMPLETED"/>
+               <value code="292992006" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMEDCT"
+                      xsi:type="CD"/>
+            </observationCriteria>
+         </entry>
+         <entry typeCode="DRIV">
+            <observationCriteria classCode="OBS" moodCode="EVN">
+               <templateId>
+                  <item extension="2017-08-01" root="2.16.840.1.113883.10.20.28.4.110"/>
+               </templateId>
+               <id extension="292927007_Diagnosis" root="F42DC372-892E-4249-AE72-93928223BB02"/>
+               <code code="282291009" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT">
+                  <displayName value="Diagnosis"/>
+               </code>
+               <title value="Diagnosis"/>
+               <statusCode code="COMPLETED"/>
+               <value code="292927007" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMEDCT"
+                      xsi:type="CD"/>
+            </observationCriteria>
+         </entry>
+         <entry typeCode="DRIV">
+            <observationCriteria classCode="OBS" moodCode="EVN">
+               <templateId>
+                  <item extension="2017-08-01" root="2.16.840.1.113883.10.20.28.4.110"/>
+               </templateId>
+               <id extension="293117006_Diagnosis" root="7C09FCD7-D60A-4C5D-A5E4-F9EA5AB5FC9A"/>
+               <code code="282291009" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT">
+                  <displayName value="Diagnosis"/>
+               </code>
+               <title value="Diagnosis"/>
+               <statusCode code="COMPLETED"/>
+               <value code="293117006" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMEDCT"
+                      xsi:type="CD"/>
+            </observationCriteria>
+         </entry>
+         <entry typeCode="DRIV">
+            <observationCriteria classCode="OBS" moodCode="EVN">
+               <templateId>
+                  <item extension="2017-08-01" root="2.16.840.1.113883.10.20.28.4.110"/>
+               </templateId>
+               <id extension="292925004_Diagnosis" root="79FB04C6-8101-4C37-8319-FA3B96BB4821"/>
+               <code code="282291009" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT">
+                  <displayName value="Diagnosis"/>
+               </code>
+               <title value="Diagnosis"/>
+               <statusCode code="COMPLETED"/>
+               <value code="292925004" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMEDCT"
+                      xsi:type="CD"/>
+            </observationCriteria>
+         </entry>
+         <entry typeCode="DRIV">
+            <observationCriteria classCode="OBS" moodCode="EVN">
+               <templateId>
+                  <item extension="2017-05-01" root="2.16.840.1.113883.10.20.28.4.54"/>
+               </templateId>
+               <id extension="21112-8_PatientCharacteristicBirthdate"
+                   root="B7313483-3A46-40FB-9CC0-C7C12420506D"/>
+               <code code="21112-8" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC"/>
+               <title value="Patient Characteristic Birthdate"/>
+               <statusCode code="COMPLETED"/>
+            </observationCriteria>
+         </entry>
+         <entry typeCode="DRIV">
+            <observationCriteria classCode="OBS" moodCode="EVN">
+               <templateId>
+                  <item extension="2017-08-01" root="2.16.840.1.113883.10.20.28.4.110"/>
+               </templateId>
+               <id extension="428331000124103_Diagnosis"
+                   root="103730F2-882E-488E-91D4-3050448B3525"/>
+               <code code="282291009" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT">
+                  <displayName value="Diagnosis"/>
+               </code>
+               <title value="Diagnosis"/>
+               <statusCode code="COMPLETED"/>
+               <value code="428331000124103" codeSystem="2.16.840.1.113883.6.96"
+                      codeSystemName="SNOMEDCT"
+                      xsi:type="CD"/>
+            </observationCriteria>
+         </entry>
+         <entry typeCode="DRIV">
+            <observationCriteria classCode="OBS" moodCode="EVN">
+               <templateId>
+                  <item extension="2017-08-01" root="2.16.840.1.113883.10.20.28.4.110"/>
+               </templateId>
+               <id extension="428321000124101_Diagnosis"
+                   root="468A2C5A-7191-486A-9DF3-E9EDFFFE7D20"/>
+               <code code="282291009" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT">
+                  <displayName value="Diagnosis"/>
+               </code>
+               <title value="Diagnosis"/>
+               <statusCode code="COMPLETED"/>
+               <value code="428321000124101" codeSystem="2.16.840.1.113883.6.96"
+                      codeSystemName="SNOMEDCT"
+                      xsi:type="CD"/>
+            </observationCriteria>
+         </entry>
+         <entry typeCode="DRIV">
+            <substanceAdministrationCriteria classCode="SBADM" moodCode="EVN">
+               <templateId>
+                  <item extension="2018-05-01" root="2.16.840.1.113883.10.20.28.4.112"/>
+               </templateId>
+               <id extension="119_ImmunizationAdministered"
+                   root="BA7C2AD7-FDA9-45C2-B56B-1A4F74127128"/>
+               <code code="416118004" codeSystem="2.16.840.1.113883.6.96">
+                  <displayName value="Administration"/>
+               </code>
+               <title value="Immunization, Administered"/>
+               <statusCode code="COMPLETED"/>
+			            <participation typeCode="CSM">
+                  <role classCode="MANU">
+                     <playingManufacturedMaterial classCode="MMAT" determinerCode="KIND">
+                        <code code="119" codeSystem="2.16.840.1.113883.12.292" codeSystemName="CVX"/>
+                     </playingManufacturedMaterial>
+                  </role>
+               </participation>
+		          </substanceAdministrationCriteria>
+         </entry>
+         <entry typeCode="DRIV">
+            <observationCriteria classCode="OBS" moodCode="EVN">
+               <templateId>
+                  <item extension="2017-08-01" root="2.16.840.1.113883.10.20.28.4.110"/>
+               </templateId>
+               <id extension="293116002_Diagnosis" root="15B089E5-8A2E-4EEE-A1FE-F8628089F300"/>
+               <code code="282291009" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT">
+                  <displayName value="Diagnosis"/>
+               </code>
+               <title value="Diagnosis"/>
+               <statusCode code="COMPLETED"/>
+               <value code="293116002" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMEDCT"
+                      xsi:type="CD"/>
+            </observationCriteria>
+         </entry>
+         <entry typeCode="DRIV">
+            <observationCriteria classCode="OBS" moodCode="EVN">
+               <templateId>
+                  <item extension="2017-08-01" root="2.16.840.1.113883.10.20.28.4.110"/>
+               </templateId>
+               <id extension="433621000124101_Diagnosis"
+                   root="C4A6917C-4527-430B-8AEC-CD1606E4A212"/>
+               <code code="282291009" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT">
+                  <displayName value="Diagnosis"/>
+               </code>
+               <title value="Diagnosis"/>
+               <statusCode code="COMPLETED"/>
+               <value code="433621000124101" codeSystem="2.16.840.1.113883.6.96"
+                      codeSystemName="SNOMEDCT"
+                      xsi:type="CD"/>
+            </observationCriteria>
+         </entry>
+      </dataCriteriaSection>
+   </component>
+   <component>
+      <populationCriteriaSection>
+         <templateId>
+            <item extension="2017-08-01" root="2.16.840.1.113883.10.20.28.2.7"/>
+         </templateId>
+         <id extension="PopulationCriteria1" root="55446FD0-C18B-4EE2-8C1C-D587CD0244A1"/>
+         <code code="57026-7" codeSystem="2.16.840.1.113883.6.1"/>
+         <title value="Population Criteria Section"/>
+         <text/>
+         <component typeCode="COMP">
+            <initialPopulationCriteria classCode="OBS" moodCode="EVN">
+               <id extension="initialPopulation" root="B78C6383-A669-4BF5-9258-DF63224E7A29"/>
+               <code code="IPOP" codeSystem="2.16.840.1.113883.5.4" codeSystemName="Act Code"/>
+               <precondition typeCode="PRCN">
+                  <criteriaReference classCode="OBS" moodCode="EVN">
+                     <id extension="ChildhoodImmunizationStatus.&quot;Initial Population&quot;"
+                         root="4D2E4A8A-40FC-4750-84B7-A16BCB6494F3"/>
+                  </criteriaReference>
+               </precondition>
+            </initialPopulationCriteria>
+         </component>
+         <component typeCode="COMP">
+            <denominatorCriteria classCode="OBS" moodCode="EVN">
+               <id extension="denominator" root="701B6FAC-F352-4AA6-A612-3447F2049BA6"/>
+               <code code="DENOM" codeSystem="2.16.840.1.113883.5.4" codeSystemName="Act Code"/>
+               <precondition typeCode="PRCN">
+                  <criteriaReference classCode="OBS" moodCode="EVN">
+                     <id extension="ChildhoodImmunizationStatus.&quot;Denominator&quot;"
+                         root="4D2E4A8A-40FC-4750-84B7-A16BCB6494F3"/>
+                  </criteriaReference>
+               </precondition>
+            </denominatorCriteria>
+         </component>
+         <component typeCode="COMP">
+            <denominatorExclusionCriteria classCode="OBS" moodCode="EVN">
+               <id extension="denominatorExclusions" root="0EF8BDCE-03FC-4430-8856-EE65D143DB10"/>
+               <code code="DENEX" codeSystem="2.16.840.1.113883.5.4" codeSystemName="Act Code"/>
+               <precondition typeCode="PRCN">
+                  <criteriaReference classCode="OBS" moodCode="EVN">
+                     <id extension="ChildhoodImmunizationStatus.&quot;Denominator Exclusions&quot;"
+                         root="4D2E4A8A-40FC-4750-84B7-A16BCB6494F3"/>
+                  </criteriaReference>
+               </precondition>
+            </denominatorExclusionCriteria>
+         </component>
+         <component typeCode="COMP">
+            <numeratorCriteria classCode="OBS" moodCode="EVN">
+               <id extension="numerator" root="DB617C11-2EA3-4936-94F6-A80D04C7B5C6"/>
+               <code code="NUMER" codeSystem="2.16.840.1.113883.5.4" codeSystemName="Act Code"/>
+               <precondition typeCode="PRCN">
+                  <criteriaReference classCode="OBS" moodCode="EVN">
+                     <id extension="ChildhoodImmunizationStatus.&quot;Numerator&quot;"
+                         root="4D2E4A8A-40FC-4750-84B7-A16BCB6494F3"/>
+                  </criteriaReference>
+               </precondition>
+            </numeratorCriteria>
+         </component>
+         <component typeCode="COMP">
+            <cql-ext:supplementalDataElement>
+               <id extension="Supplemental Data Elements"
+                   root="5D1CDD53-2F87-43BD-932D-40AE85D13ADA"/>
+               <code code="SDE" codeSystem="2.16.840.1.113883.5.4" codeSystemName="Act Code"/>
+               <precondition typeCode="PRCN">
+                  <criteriaReference classCode="OBS" moodCode="EVN">
+                     <id extension="ChildhoodImmunizationStatus.&quot;SDE Ethnicity&quot;"
+                         root="4D2E4A8A-40FC-4750-84B7-A16BCB6494F3"/>
+                  </criteriaReference>
+               </precondition>
+            </cql-ext:supplementalDataElement>
+         </component>
+         <component typeCode="COMP">
+            <cql-ext:supplementalDataElement>
+               <id extension="Supplemental Data Elements"
+                   root="48D642FC-E205-4534-9FCD-0E7CB9EF9DAE"/>
+               <code code="SDE" codeSystem="2.16.840.1.113883.5.4" codeSystemName="Act Code"/>
+               <precondition typeCode="PRCN">
+                  <criteriaReference classCode="OBS" moodCode="EVN">
+                     <id extension="ChildhoodImmunizationStatus.&quot;SDE Payer&quot;"
+                         root="4D2E4A8A-40FC-4750-84B7-A16BCB6494F3"/>
+                  </criteriaReference>
+               </precondition>
+            </cql-ext:supplementalDataElement>
+         </component>
+         <component typeCode="COMP">
+            <cql-ext:supplementalDataElement>
+               <id extension="Supplemental Data Elements"
+                   root="9F0BAF83-CBC8-497E-A534-0488E7BC2184"/>
+               <code code="SDE" codeSystem="2.16.840.1.113883.5.4" codeSystemName="Act Code"/>
+               <precondition typeCode="PRCN">
+                  <criteriaReference classCode="OBS" moodCode="EVN">
+                     <id extension="ChildhoodImmunizationStatus.&quot;SDE Race&quot;"
+                         root="4D2E4A8A-40FC-4750-84B7-A16BCB6494F3"/>
+                  </criteriaReference>
+               </precondition>
+            </cql-ext:supplementalDataElement>
+         </component>
+         <component typeCode="COMP">
+            <cql-ext:supplementalDataElement>
+               <id extension="Supplemental Data Elements"
+                   root="E8AEBD43-402F-4975-BFEB-7C7F0FD8F7E0"/>
+               <code code="SDE" codeSystem="2.16.840.1.113883.5.4" codeSystemName="Act Code"/>
+               <precondition typeCode="PRCN">
+                  <criteriaReference classCode="OBS" moodCode="EVN">
+                     <id extension="ChildhoodImmunizationStatus.&quot;SDE Sex&quot;"
+                         root="4D2E4A8A-40FC-4750-84B7-A16BCB6494F3"/>
+                  </criteriaReference>
+               </precondition>
+            </cql-ext:supplementalDataElement>
+         </component>
+      </populationCriteriaSection>
+   </component>
+</QualityMeasureDocument>
